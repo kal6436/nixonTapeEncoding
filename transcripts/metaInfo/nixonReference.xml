@@ -58,6 +58,10 @@
                 <person xml:id="nixon">
                     <occupation>President</occupation>
                     <persName>Richard M. Nixon</persName>
+                </person> 
+                <person xml:id="kissinger"> <!-- mrp: Added kissinger because it was not listed -->
+                    <occupation></occupation>
+                    <persName></persName>
                 </person>
                 <person xml:id="butterfield">
                     <occupation>Assistant to the President </occupation>
