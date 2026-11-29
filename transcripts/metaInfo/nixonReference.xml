@@ -85,62 +85,62 @@
                     <occupation>Operator</occupation>
                 </person>
                 <person xml:id="anderson">
-                    <occupation></occupation> <!--kal: unsure -->
+                    <occupation>Journalist</occupation> <!--kal: unsure --> <!--spb:updated occupation-->
                     <persName>Jackson Anderson</persName>
                 </person>
-                <!--kal: Found a Korry in 022-006 and need help defining -->
+                <!--kal: Found a Korry in 022-006 and need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="korry">
-                    <occupation></occupation>
-                    <persName></persName>
+                    <occupation>American Diplomat</occupation>
+                    <persName> Edward M. Korry</persName>
                 </person>
-                <!--kal: Found an Allende in 022-006, need help defining -->
+                <!--kal: Found an Allende in 022-006, need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="allende">
-                    <occupation></occupation>
-                    <persName></persName>
+                    <occupation> President of Chile</occupation>
+                    <persName> Salvadore Allende</persName>
                 </person>
-                <!--kal: Found an Al Haig in 022-006 and need help defining -->
+                <!--kal: Found an Al Haig in 022-006 and need help defining --><!--spb: Updated occupation-->
                 <person xml:id="haig">
-                    <occupation></occupation>
+                    <occupation> Cheif of Staff</occupation>
                     <persName>Al Haig</persName>
                 </person>
-                <!--kal: Found a Ron in 022-006 and need help defining -->
+                <!--kal: Found a Ron in 022-006 and need help defining --><!--spb: Fairly certain this is in reference to Ronald Zeiglar-->
                 <person xml:id="ron">
                     <occupation></occupation>
                     <persName></persName>
                 </person>
                 <person xml:id="dean">
-                    <occupation></occupation> <!-- kal: unsure, found in conv. 037-099-->
+                    <occupation>White House Council</occupation> <!-- kal: unsure, found in conv. 037-099--><!--spb: updated occupation-->
                     <persName>John W. Dean, III</persName>
                 </person>
                 <person xml:id="ehrlichman">
-                    <occupation></occupation> <!--kal: unsure of more details, found in conv. 037-099 -->
-                    <persName></persName>
+                    <occupation>Chief Domestic Advisor</occupation> <!--kal: unsure of more details, found in conv. 037-099 --><!--spb: Updated name and occupation-->
+                    <persName>John Ehrlichman</persName>
                 </person>
-                <person xml:id="colson">
-                    <occupation></occupation>
+                <person xml:id="colson"> <!--spb:Updated occupation-->
+                    <occupation>White House Council</occupation>
                     <persName>Chuck Colson</persName>
                 </person>
-                <person xml:id="ervin">
-                    <occupation></occupation>
+                <person xml:id="ervin"> <!--spb:updated occupation-->
+                    <occupation>United States Senator</occupation>
                     <persName>Sam Ervin</persName>
                 </person>
-                <person xml:id="dodd">
+                <person xml:id="dodd"> <!--spb: Unsure-->
                     <occupation></occupation>
                     <persName></persName>
                 </person>
-                <person xml:id="brewster">
-                    <occupation></occupation>
-                    <persName></persName>
+                <person xml:id="brewster"> <!--spb: Updated name and occupation, still unsure. I couldnt find his name in the file for context, but Charles Brewster is the most prominent "brewster" associated with the Nixon Admin. -->
+                    <occupation>Robert C. Brewster</occupation>
+                    <persName>United States Ambassador to Ecuador</persName>
                 </person>
-                <person xml:id="mollenhoff">
-                    <occupation></occupation>
-                    <persName></persName>
+                <person xml:id="mollenhoff"> <!--spb:updated occupation-->
+                    <occupation>White House Council</occupation>
+                    <persName>Clark R. Mollenhoff</persName>
                 </person>
-                <person xml:id="hunt">
-                    <occupation></occupation>
+                <person xml:id="hunt"> <!--spb:updated occupation-->
+                    <occupation>CIA officer</occupation>
                     <persName>Howard Hunt</persName>
                 </person>
-                <person xml:id="waiter">
+                <person xml:id="waiter"> <!--spb:-->
                     <occupation>Waiter</occupation>
                 </person>
             </listPerson>
