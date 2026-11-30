@@ -148,6 +148,32 @@
                     <persName>John Connally</persName>
                     <occupation>Secretary of the Treasury</occupation>
                 </person>
+                
+                <person>
+                    <persName xml:id="long"> Russel Long </persName> <!--spb: found in 303-009-->
+                    <occupation>    </occupation>
+                </person>
+                
+                <person>
+                    <persName xml:id="rogers"> Rogers </persName> <!--spb:Only mentioned by "rogers", unsure of who this is.-->
+                    <occupation>    </occupation>
+                </person>
+                
+                <person>
+                    <persName xml:id="bennett"> Wallace f. Bennett </persName> <!--spb: found in 303-009-->
+                    <occupation>Senator    </occupation>
+                </person>
+                
+                <person xml:id="schultz">
+                    <persName>Schultz  </persName> <!--spb: found in 303-009-->
+                    <occupation>    </occupation>
+                </person>
+                
+                <person xml:id="tung">
+                    <persName> Mao Tse-tung  </persName> <!--spb: found in 303-009-->
+                    <occupation>    </occupation>
+                </person>
+                
             </listPerson>
             <listOrg>
                 <org>
@@ -169,7 +195,9 @@
             <org  xml:id="UN">
                     <orgName>United Nations</orgName>
                 </org>
-
+            <org xml:id="press">
+                <orgName>The Press</orgName>
+            </org>
 
             </listOrg>
 

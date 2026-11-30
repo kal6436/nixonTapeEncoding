@@ -51,8 +51,8 @@ the United Nations.<note resp="#OE">1</note>
 bilateral basis: <q who="#connally">"The United States has got to look after its own interests on a country-by-country
 basis. The time of a great United States multilateral interest…we aid without conditions and all
 that; that’s gone. That is utterly gone".</q> <persName ref="#nixon">Nixon</persName> also expressed his support for an amendment
-proposed by Senator <persName>Russell Long</persName> (D-LA), which mandated that all U.S. aid to nations that
-expropriated American assets be cancelled (at the time, the <persName>Hickenlooper</persName> Amendment gave
+proposed by Senator <persName ref="#long">Russell Long</persName> (D-LA), which mandated that all U.S. aid to nations that
+expropriated American assets be cancelled (at the time, the Hickenlooper Amendment gave
 offending nations a six-month grace period to take “<q>appropriate steps… to discharge its
 obligations under international law”</q>).<note>2</note>
 Summarizing the foreign policy situation, <persName ref="#nixon">Nixon</persName> emphasized the need to continue the
@@ -60,13 +60,13 @@ policy of triangular diplomacy, and “<q who="#nixon">to stand up in various pa
 vigorously for its interests. And, whether it’s with Chile on their expropriation, or whether it’s a
 vote like this [on Taiwan’s expulsion from the United Nations], where we ask a lot of these
 goddamn stinkin’ Africans…to come with us, we’ve got to find ways where the United States can,
-frankly, throw its weight around in an effective way.</q>” <persName>Nixon</persName> calculated that such a message
+frankly, throw its weight around in an effective way.</q>” <persName ref="#nixon">Nixon</persName> calculated that such a message
 would resonate with the American public, which wanted the government to “<q who="#nixon">follow policies that</q>
 <note>1 Max Frankel, “End of China’s Isolation,” <orgName>New York Times</orgName> (26 October 26, 1971), 1.
 2 22 USC 2370.
 2</note>
 <q who="#nixon">keep us from getting kicked around, policies that will look after our selfish interests as against
-other countries.</q>” <persName>Connally</persName> shared <persName>Nixon’s</persName> instincts regarding the political utility of a punitive
+other countries.</q>” <persName ref="#connally">Connally</persName> shared <persName ref="#nixon">Nixon’s</persName> instincts regarding the political utility of a punitive
 program: “<q who="#connally">In a time of frustration and uncertainty and division within the country, you
 frequently, and more often than not, drive home a position and a feeling and a support—you
 arouse a support out of a negative position much quickly than you can out of an affirmative
@@ -80,19 +80,19 @@ People’s Republic of China¸ “<q who="#connally">Communism ought not to be y
 […]</note>
 <note resp="#OE">303-009_Clip1 (6.7m, 6:59)</note>
 <u who="#nixon"> What we really get down to here in the business factor, a point where we’ve made a
-convert out of <persName>Rogers</persName> is this damn thing here. He said to me last night, or yesterday, we
+convert out of <persName ref="#rogers">Rogers</persName> is this damn thing here. He said to me last night, or yesterday, we
 were—we were calling on all these countries. He met with 25 foreign ministers and heads-of-
 government at the <orgName ref="#UN">U.N</orgName>. over the past few weeks. He said he was now convinced that our plan,
 our program, of going forward with supporting multilateral financing agencies was not in the
 interest of the United States.</u>
 <u who ="#connally"> Yeah.</u>
-<u who="#nixon"> He said,<!--rogers--> “<q>We do not have any stroke with these people.</q>” He said, “<q>They don’t give us
-any credit when they get money from them.</q>” And he says, “<q>For example, the Chinese—the
+<u who="#nixon"> He said,<!--rogers--> “<q who="#rogers">We do not have any stroke with these people.</q>” He said, “<q who="#rogers">They don’t give us
+any credit when they get money from them.</q>” And he says, “<q who="#rogers">For example, the Chinese—the
 Communists, for example, and the goddamned French, who are working against us—they played
-off Mao Tse-tung; the French were lousy as hell—but they would come in with some pipsqueak,
+off <persName ref="#tung">Mao Tse-tung</persName>; the French were lousy as hell—but they would come in with some pipsqueak,
 little, you know, a tinhorn program, and these countries would think they’d be getting something
 from them. And when they get it from the international organization, where we furnish half the
-money, they didn’t they were getting anything from us.</q>” Now, this was <persName>Rogers</persName> talking. But, by
+money, they didn’t they were getting anything from us.</q>” Now, this was <persName ref="#rogers">Rogers</persName> talking. But, by
 God, I believe that, too. And I think we have got to start putting the screws on those damn things,
 
 and cutting back so that we can do it. Another thing <gap reason="unclear"/> <note resp="#OE">[the Latin monetary thing that]</note>
@@ -110,22 +110,22 @@ country-by-country basis. The time of a great United States multilateral interes
 aid without conditions and all that; that’s gone. That is utterly gone.</u>
 <u who="#connally"> It oughta be gone.</u>
 <u who="#nixon"> Now, another thing that came up—that came up. <vocal><desc>[Laughs]</desc> </vocal>He’ll tell you the same
-thing—<persName>Wally <note resp="#OE">[Wallace F.]</note> Bennett </persName>was in.<note resp="#OE">3</note> He’s a nice fellow.</u>
+thing—<persName ref="#bennett">Wally <note resp="#OE">[Wallace F.]</note> Bennett </persName>was in.<note resp="#OE">3</note> He’s a nice fellow.</u>
 <u who="#connally"> He sure is.</u>
 <u who="#nixon"> He’s a real gentleman, he is a real gentleman. He came in, and he told me about—He
-said that one thing that <note resp="#OE"><persName>[Senator Russell B.]</persName></note> Long wanted to put on this, on the tax bill, one thing
+said that one thing that [Senator <persName ref="#long">Russell B.] Long</persName> wanted to put on this, on the tax bill, one thing
 that he was going to put in is, possibly the main point of this, is an amendment on expropriation.<note resp="#OE">4</note>
-I said, “<q who="#nixon">Well, that wouldn’t bother me.</q>” And he said—and <persName>Wally</persName> said, “<q>Well, the difficulty is,</q>” he <!--ADD WALLY TO REF-->
-said, “<q>it would make it mandatory.</q>” And I said, “<q who="#nixon">Well, maybe right now, that might not be too
+I said, “<q who="#nixon">Well, that wouldn’t bother me.</q>” And he said—and <persName ref="#bennett">Wally</persName> said, “<q who="#bennett">Well, the difficulty is,</q>” he 
+said, “<q who="#bennett">it would make it mandatory.</q>” And I said, “<q who="#nixon">Well, maybe right now, that might not be too
 bad.</q>”</u>
 <u who="#connally"> Oh, sure.</u>
 <u who ="#nixon"> You know what I’m getting at?</u>
 <note resp="#OE">3 Senator (R-UT), 1951-1974.</note>
             <note resp="#OE">4 Senator (D-LA), 1948-1987.</note>
-            <note resp="#OE">5 <persName ref="#nixon">Nixon</persName> may be referring to the so-called <!--Maybe add gonzalez-->Gonzalez Amendment, which required that the U.S. delegation to any
+            <note resp="#OE">5 <persName ref="#nixon">Nixon</persName> may be referring to the so-called Gonzalez Amendment, which required that the U.S. delegation to any
 International Financial Institution vote against multilateral assistance to any nation that expropriated American
 assets. <persName ref="#nixon">Nixon</persName> signed the bill into law on March 10, 1972. See: “Editorial Note,” FRUS: 1969-1976, iv: Document
-148, and <persName>Shultz</persName> to <persName ref="#OE">Nixon</persName>, “…Contributions to International Financial Institutions,” ibid, Document 176.</note>
+148, and <persName ref="#schultz">Shultz</persName> to <persName ref="#OE">Nixon</persName>, “…Contributions to International Financial Institutions,” ibid, Document 176.</note>
 
             <u who="#connally"> Yeah—</u>
 <u who="#nixon"> As you know, presently, it is not mandatory; the expropriation <gap reason="unclear"/>. But, when we
@@ -145,7 +145,7 @@ to come with us. We’ve got to find ways where the United States can, frankly, 
 around in an effective way. Now, this, however, having stated that position, we’ve got to realize
 that you have the international clique—</u>
             <u who="#connally">That’s right.</u>
-            <u who="#nixon">—the press, and the rest, who are giving us hell now, because of the—They say, “<q>Well, <!--a quote from the "press"-->
+            <u who="#nixon">—the <orgName>press</orgName>, and the rest, who are giving us hell now, because of the—They say, “<q who="#press">Well, 
 look, maybe’s there’s going to be a depression in Europe, and we will have caused it. And we
 ought to get busy and immediately work out this monetary situation and go back to something
 <gap reason="unclear"/> where we take great responsibilities.</q>” And we—our concern, always—Well, we tend to
@@ -163,7 +163,7 @@ selfish interests as against us.</u>
  <note resp="#OE">[…]</note>
             <note resp="#OE">303-009_Clip2 (1.2m; 1:12)</note>
             <u who="#connally">But more than that, you’re going to have to pick. In a time of frustration and
-uncertainty and division within the country, you frequently, [and] more often than not, drive
+uncertainty and division within the country, you frequently, <note resp="#OE">[and] </note>more often than not, drive
 home a position and a feeling and a support—you arouse a support out of a negative position
 much quickly than you can out of, out of an affirmative position.</u>
             <u who="#nixon">Um-hmm.</u>
