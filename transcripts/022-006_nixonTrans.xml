@@ -35,7 +35,7 @@
     </teiHeader>
     <text>
         <body>
-            <note resp="#OE" place="top"><label>Conversation No. 022-006</label>
+            <note resp="#OE" place="top"><label type="convo">Conversation No. 022-006</label>
                 <date when="1972-03-23">March 23, 1972</date>
                 <time>5:33 - 5:34 p.m.</time>
                 <location>
@@ -55,10 +55,11 @@
                             >[intervention]</supplied>.</q>2 <persName ref="#korry"
                     >Korry</persName>’s great sin, in <persName ref="#nixon">Nixon</persName>’s
                     mind, was that, <q who="#nixon">he just failed, the son-of-a-bitch. That’s his
-                        main problem; he should have kept <persName>Allende</persName> from getting
+                        main problem; he should have kept <persName ref="#allende">Allende</persName> from getting
                         in.</q></p>
-                <label>022-006</label>
-                <time>(1.1m; 1:07)</time></note>
+                <!-- ebb: recommend to tuck this info into the time stamp. It's just marking that we're 1.1 minutes into the
+                    conversation. <label type="convo">022-006</label>-->
+                <time>022-006 (1.1m; 1:07)</time></note>
             <u who="#nixon">Yeah?</u>
             <u who="#operator">Mr. <persName ref="#ziegler">Ziegler</persName>.</u>
             <u who="#ziegler">Yes, sir? </u>
@@ -66,21 +67,23 @@
                 >Ron</persName>, with regard to the <orgName ref="#ITT">ITT</orgName> and Chile? How
                 did you handle it? </u>
             <u who="#ziegler">The State Department dealt with that today. </u>
-            <note resp="#OE">1 In a story published on March 21, 1972, columnist Jack Anderson <!--kal: this needs more encoding to it -->
+            <note resp="#OE">1 In a story published on <date when="1972-03-21">March 21, 1972</date>, columnist Jack Anderson <!--kal: this needs more encoding to it -->
                 referenced two confidential ITT memoranda, one of which stated that a CIA official
                 had tried unsuccessfully to get members of the Chilean military to stage an
                 “uprising,” while the other detailed a conspiracy between ITT executives to put
-                economic pressure on Chile, presumably because they feared that Allende would
-                nationalize ITT’s holdings in the Chilean Telephone and Telegraph Company. “Anderson
-                Alleges Plot Against Allende By I.T.T. and C.I.A.,” The New York Times (March 21,
-                1972), 23. (ITT’s interests in the CTT were, indeed, nationalized in September 1971.
-                Michael Jensen, “Chile Says it Will Nationalize I.T.T. Unit in Days,” New York Times
-                (September 16, 1971), 13.) In a follow-up story published on March 22 (“ITT Pledged
-                Funds in Chile”), Anderson claimed that ITT had approached both the CIA and the
+                economic pressure on <orgName ref="#govChile">Chile</orgName>, presumably because they feared that 
+                <persName ref="#allende">Allende</persName> would
+                nationalize ITT’s holdings in the <orgName ref="#cttc">Chilean Telephone and Telegraph Company</orgName>. 
+                <bibl>“<title level="a">Anderson
+                Alleges Plot Against Allende By I.T.T. and C.I.A.</title>,” <title level="s">The New York Times</title> (<date when="1972-03-21">March 21,
+                1972</date>), 23.</bibl> (ITT’s interests in the CTT were, indeed, nationalized in September 1971.
+                <bibl>Michael Jensen, “Chile Says it Will Nationalize I.T.T. Unit in Days,” New York Times
+                (September 16, 1971), 13.)</bibl> In a follow-up story published on <bibl>March 22 (“ITT Pledged
+                Funds in Chile”)</bibl>, Anderson claimed that ITT had approached both the CIA and the
                 Nixon White House with an offer to spend as much as “seven figures” to prevent
                 Allende’s election. Although the CIA had been receptive to ITT’s overtures, the
-                response from the White House had been “polite but cool.” Finally, Anderson
-                mentioned that, according to an ITT intelligence report, Ambassador Korry had
+                response from the White House had been “polite but cool.” Finally, <persName ref="#anderson">Anderson</persName>
+                mentioned that, according to an ITT intelligence report, <persName ref="#korry">Ambassador Korry</persName> had
                 “received a message from the State Department giving him the green light to move in
                 the name of President Nixon.” “I.T.T. Said to Seek Chile Coup in ’70,” New York
                 Times (March 22, 1972), 25; “I.T.T. is Accused of Having Tried to Influence U.S.
@@ -115,7 +118,7 @@
             <u who="#nixon">Well, he was. He was instructed to.</u>
             <u who="#ziegler">Well, but</u>
             <u who="#nixon">I hoped that—But he just failed, the son-of-a-bitch. That’s his main
-                problem. He should have kept <persName>Allende</persName> from getting in. Well, in
+                problem. He should have kept <persName ref="#allende">Allende</persName> from getting in. Well, in
                 any event, State has denied today—</u>
             <u who="#nixon"><gap reason="unclear"/></u>
             <u who="#ziegler">—and they referred to your comments about Latin America and Chile.</u>
