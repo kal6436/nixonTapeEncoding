@@ -163,17 +163,17 @@
                 </person>
                 
                 <person xml:id="bennett">
-                    <persName> Wallace f. Bennett </persName> <!--spb: found in 303-009-->
+                    <persName> Wallace F. Bennett </persName> <!--spb: found in 303-009-->
                     <occupation>Senator    </occupation>
                 </person>
                 
                 <person xml:id="schultz">
-                    <persName>Schultz  </persName> <!--spb: found in 303-009-->
+                    <persName>Schultz</persName> <!--spb: found in 303-009-->
                     <occupation>    </occupation>
                 </person>
                 
                 <person xml:id="tung">
-                    <persName> Mao Tse-tung  </persName> <!--spb: found in 303-009-->
+                    <persName>Mao Tse-tung  </persName> <!--spb: found in 303-009-->
                     <occupation>    </occupation>
                 </person>
                 <person xml:id="frankel">
@@ -182,12 +182,12 @@
                 
             </listPerson>
             <listOrg>
-                <org>
+                <org xml:id="USSS">
                     <!--kal: will need to figure out the xml:id="" for this org-->
-                    <orgName>The Secret Service</orgName>
+                    <orgName>The United States Secret Service</orgName>
                 </org>
                 <org xml:id="CIA">
-                    <orgName> Central Intellgience Agency </orgName>
+                    <orgName> Central Intelligence Agency </orgName>
                 </org>
                 <org xml:id="ITT">
                     <orgName>International Telephone &amp; Telegraph (IT&amp;T) Company</orgName>
@@ -211,13 +211,16 @@
 
 
                 <org xml:id="govTaiwan">
-                    <orgName>Taiwans government</orgName>
+                    <orgName>Taiwan's government</orgName>
                 </org>
 
                 <org xml:id="govChile" >
-                    <orgName>Chiles government</orgName>
+                    <orgName>Chile's government</orgName>
                 </org>
-                <org xml:id="NYT" >
+                <org xml:id="cttc">
+                    <orgName>Chilean Telephone and Telegraph Company</orgName>
+                </org>
+                <org xml:id="NYT">
                     <orgName>New York Times</orgName>
                 </org>
                 <org xml:id="govChina">
@@ -225,7 +228,7 @@
                 </org>
                 
                 <org xml:id="govFrance" >
-                    <orgName>Frances government</orgName>
+                    <orgName>France's government</orgName>
                 </org>
                 
                 <org xml:id="govUSSR" >
