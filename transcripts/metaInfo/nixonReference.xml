@@ -143,6 +143,11 @@
                 <person xml:id="waiter"> <!--spb:-->
                     <occupation>Waiter</occupation>
                 </person>
+                
+                <person xml:id="connally" > <!--spb: found in 303-009-->
+                    <persName>John Connally</persName>
+                    <occupation>Secretary of the Treasury</occupation>
+                </person>
             </listPerson>
             <listOrg>
                 <org>
@@ -161,6 +166,10 @@
                 <org xml:id="ervinecomittee">
                     <orgName>Ervin Committee</orgName>
                 </org>
+            <org  xml:id="UN">
+                    <orgName>United Nations</orgName>
+                </org>
+
 
             </listOrg>
 

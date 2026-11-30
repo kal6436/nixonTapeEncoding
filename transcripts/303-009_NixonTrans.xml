@@ -1,0 +1,183 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+<teiHeader>
+    <fileDesc>
+        <titleStmt>
+            <title>Conversation No 303-009</title>
+            <editor ref ="#spb">Story Buchanan</editor>
+        </titleStmt>
+        <publicationStmt>
+            <p>PDF transcript collected from nixontapes.org <ref
+                    target="https://www.nixontapes.org/"/></p>
+            
+        </publicationStmt>
+        <sourceDesc>
+            <recordingStmt>
+                <recording>
+                    <date when="1971-10-16">Date:October 26, 1971</date>
+                </recording>
+            </recordingStmt>
+            <bibl>
+                <orig><ref target="https://www.nixontapes.org/"/>ORIGINAL <!--Finish-->
+                    SOURCE FILE</orig>
+            </bibl>
+       
+            
+        </sourceDesc>
+    </fileDesc>
+</teiHeader>
+    <text>
+        <body>
+            <note resp="#OE" place="top"><label type="convo">Conversation No 303-009</label>
+   <date when="1971-10-16">October 26, 1971</date>
+<time>2:49 - 5:55 p.m.</time>
+<location><placeName>Executive Office Building</placeName></location>
+<label type="participants">Participants: Nixon and Connally </label></note>
+            
+            
+<note type="head" resp="#OE"><persName ref="#nixon">Nixon’s</persName> anger at nations that expropriated U.S. businesses often boiled over. <q who="#nixon">"I think we
+have got to start putting the screws on those damn things",</q> he exclaimed to <persName ref="#connally">John Connally</persName>
+    during a meeting at his hideaway office in the <location><placeName>Executive Office Building</placeName></location>. <persName ref="#nixon">Nixon</persName> was tired of
+working with multinational organizations such as <orgName ref="#UN">United Nations</orgName> (<q who="#nixon">“a total pain in the ass for
+us”</q>). Despite the fact that the United States effectively bankrolled the <orgName ref="#UN">U.N</orgName>., <persName ref="#nixon">Nixon</persName> contended, it
+never received any credit from nations that received international aid. Rather, these nations
+expressed their gratitude by, for example, defying the United States and expelling Taiwan from
+the United Nations.<note resp="#OE">1</note>
+    By then, <persName ref="#nixon">Nixon</persName> had clearly warmed to <persName ref="#connally">Connally</persName>’s advice to restructure U.S. relations on a
+bilateral basis: <q who="#connally">"The United States has got to look after its own interests on a country-by-country
+basis. The time of a great United States multilateral interest…we aid without conditions and all
+that; that’s gone. That is utterly gone".</q> <persName ref="#nixon">Nixon</persName> also expressed his support for an amendment
+proposed by Senator <persName>Russell Long</persName> (D-LA), which mandated that all U.S. aid to nations that
+expropriated American assets be cancelled (at the time, the <persName>Hickenlooper</persName> Amendment gave
+offending nations a six-month grace period to take “<q>appropriate steps… to discharge its
+obligations under international law”</q>).<note>2</note>
+Summarizing the foreign policy situation, <persName ref="#nixon">Nixon</persName> emphasized the need to continue the
+policy of triangular diplomacy, and “<q who="#nixon">to stand up in various parts of the world, and stand up very
+vigorously for its interests. And, whether it’s with Chile on their expropriation, or whether it’s a
+vote like this [on Taiwan’s expulsion from the United Nations], where we ask a lot of these
+goddamn stinkin’ Africans…to come with us, we’ve got to find ways where the United States can,
+frankly, throw its weight around in an effective way.</q>” <persName>Nixon</persName> calculated that such a message
+would resonate with the American public, which wanted the government to “<q who="#nixon">follow policies that</q>
+<note>1 Max Frankel, “End of China’s Isolation,” <orgName>New York Times</orgName> (26 October 26, 1971), 1.
+2 22 USC 2370.
+2</note>
+<q who="#nixon">keep us from getting kicked around, policies that will look after our selfish interests as against
+other countries.</q>” <persName>Connally</persName> shared <persName>Nixon’s</persName> instincts regarding the political utility of a punitive
+program: “<q who="#connally">In a time of frustration and uncertainty and division within the country, you
+frequently, and more often than not, drive home a position and a feeling and a support—you
+arouse a support out of a negative position much quickly than you can out of an affirmative
+position.</q>”
+Ironically, <persName ref="#connally">Connally</persName> then advised <persName ref="#nixon">Nixon</persName> to run on a platform of “<q>change</q>”: “<q who="#connally">No point in
+you trying to defend what all is happening. No point in trying to run on your record, so to speak.
+You got to run in terms of how you’re going to change things. You’re going to kick the hell out of
+the Chileans, or you’re going to, you’re going to denounce the <orgName ref="#UN">U.N</orgName>….</q>” Connally advised that
+the President to find “<q who="#connally">some real enemies,</q>” since, in the wake of détente and the opening to the
+People’s Republic of China¸ “<q who="#connally">Communism ought not to be your battle.</q>”
+[…]</note>
+<note resp="#OE">303-009_Clip1 (6.7m, 6:59)</note>
+<u who="#nixon"> What we really get down to here in the business factor, a point where we’ve made a
+convert out of <persName>Rogers</persName> is this damn thing here. He said to me last night, or yesterday, we
+were—we were calling on all these countries. He met with 25 foreign ministers and heads-of-
+government at the <orgName ref="#UN">U.N</orgName>. over the past few weeks. He said he was now convinced that our plan,
+our program, of going forward with supporting multilateral financing agencies was not in the
+interest of the United States.</u>
+<u who ="#connally"> Yeah.</u>
+<u who="#nixon"> He said,<!--rogers--> “<q>We do not have any stroke with these people.</q>” He said, “<q>They don’t give us
+any credit when they get money from them.</q>” And he says, “<q>For example, the Chinese—the
+Communists, for example, and the goddamned French, who are working against us—they played
+off Mao Tse-tung; the French were lousy as hell—but they would come in with some pipsqueak,
+little, you know, a tinhorn program, and these countries would think they’d be getting something
+from them. And when they get it from the international organization, where we furnish half the
+money, they didn’t they were getting anything from us.</q>” Now, this was <persName>Rogers</persName> talking. But, by
+God, I believe that, too. And I think we have got to start putting the screws on those damn things,
+
+and cutting back so that we can do it. Another thing <gap reason="unclear"/> <note resp="#OE">[the Latin monetary thing that]</note>
+may affect your own trip to the countries, I am utterly convinced that, that we—that first, as far
+as the United Nations is concerned, we
+are—I don’t think it’s ever been worth a damn.</u>
+<u who="#connally"> Oh, I agree.</u>
+<u who="#nixon"> I don’t think it’s worth a damn. I think that as we continue to—as you can, as you
+continue to admit these small countries, it becomes less and less an organization of any
+significance in the world. It’s just a total pain in the ass for us. Second, it’s going to get its budget
+cut, and I can tell you, I am not going to try to stop them. <note resp="#OE">[I’m fed up with them and now]</note> we’re
+just gonna go through the goddamn motion. Understand? On that. But the third thing is that it
+brings us back to the point that the United States has got to look after its own interests on a
+country-by-country basis. The time of a great United States multilateral interest, we don’t—we
+aid without conditions and all that; that’s gone. That is utterly gone.</u>
+<u who="#connally"> It oughta be gone.</u>
+<u who="#nixon"> Now, another thing that came up—that came up. <vocal><desc>[Laughs]</desc> </vocal>He’ll tell you the same
+thing—<persName>Wally <note resp="#OE">[Wallace F.]</note> Bennett </persName>was in.<note resp="#OE">3</note> He’s a nice fellow.</u>
+<u who="#connally"> He sure is.</u>
+<u who="#nixon"> He’s a real gentleman, he is a real gentleman. He came in, and he told me about—He
+said that one thing that <note resp="#OE"><persName>[Senator Russell B.]</persName></note> Long wanted to put on this, on the tax bill, one thing
+that he was going to put in is, possibly the main point of this, is an amendment on expropriation.<note resp="#OE">4</note>
+I said, “<q who="#nixon">Well, that wouldn’t bother me.</q>” And he said—and <persName>Wally</persName> said, “<q>Well, the difficulty is,</q>” he <!--ADD WALLY TO REF-->
+said, “<q>it would make it mandatory.</q>” And I said, “<q who="#nixon">Well, maybe right now, that might not be too
+bad.</q>”</u>
+<u who="#connally"> Oh, sure.</u>
+<u who ="#nixon"> You know what I’m getting at?</u>
+<note resp="#OE">3 Senator (R-UT), 1951-1974.</note>
+            <note resp="#OE">4 Senator (D-LA), 1948-1987.</note>
+            <note resp="#OE">5 <persName ref="#nixon">Nixon</persName> may be referring to the so-called <!--Maybe add gonzalez-->Gonzalez Amendment, which required that the U.S. delegation to any
+International Financial Institution vote against multilateral assistance to any nation that expropriated American
+assets. <persName ref="#nixon">Nixon</persName> signed the bill into law on March 10, 1972. See: “Editorial Note,” FRUS: 1969-1976, iv: Document
+148, and <persName>Shultz</persName> to <persName ref="#OE">Nixon</persName>, “…Contributions to International Financial Institutions,” ibid, Document 176.</note>
+
+            <u who="#connally"> Yeah—</u>
+<u who="#nixon"> As you know, presently, it is not mandatory; the expropriation <gap reason="unclear"/>. But, when we
+come down to it, it seems to me that we are at one of those rather critical points where, where, on
+the one side—Well, let’s separate—let’s sort out the problems. First, there is the much bigger
+game we’ve got to play. We’ve got to play the game with the Soviet, and the game with the
+Chinese, for reasons that those who favor our going don’t really understand, and those who
+oppose it don’t understand. We’ve got to play one, because it irritates the hell out of the other.
+And it allows us to open the game up with the Japanese, and open up the game with a helluva lot
+of other people. Now, we play that game, however, with no illusions; they’re both our enemies,
+and they will continue to be. But that’s the way that’s going to be. Second, having moved that
+far, in other words, in terms of our relations with other countries in the world, the United States,
+now, has got to, has got to stand up in various parts of the world, and stand up very vigorously
+for its interests. And, whether it’s with Chile on their expropriation, or whether it’s a vote like
+this, where we ask a lot of these goddamn stinkin’ Africans, whose—who we’ve given <gap reason="unclear"/>
+to come with us. We’ve got to find ways where the United States can, frankly, throw its weight
+around in an effective way. Now, this, however, having stated that position, we’ve got to realize
+that you have the international clique—</u>
+            <u who="#connally">That’s right.</u>
+            <u who="#nixon">—the press, and the rest, who are giving us hell now, because of the—They say, “<q>Well, <!--a quote from the "press"-->
+look, maybe’s there’s going to be a depression in Europe, and we will have caused it. And we
+ought to get busy and immediately work out this monetary situation and go back to something
+<gap reason="unclear"/> where we take great responsibilities.</q>” And we—our concern, always—Well, we tend to
+put the blame on the United States for everything that goes wrong everyplace in the world.
+<vocal><desc>[Sighs]</desc></vocal> Somewhere in between there, there’s a—there may be nothing in between, but currently,
+there’s got be an answer. But I think—I think that, in the context of what we have to discuss now,
+that domestically the American people very much want the United States to stand up for its
+interests around the world. Second, the American people are fed to the teeth with international
+institutions, too; with multilateral organizations; political organizations like the <orgName ref="#UN">U.N.</orgName>; and
+multilateral—multilateral finance organizations. And third, the American people not only want us
+
+to take, but follow policies that keep us from getting kicked around, policies that will look after
+our selfish interests as against other countries. All of them maintain—are looking after their
+selfish interests as against us.</u>
+ <note resp="#OE">[…]</note>
+            <note resp="#OE">303-009_Clip2 (1.2m; 1:12)</note>
+            <u who="#connally">But more than that, you’re going to have to pick. In a time of frustration and
+uncertainty and division within the country, you frequently, [and] more often than not, drive
+home a position and a feeling and a support—you arouse a support out of a negative position
+much quickly than you can out of, out of an affirmative position.</u>
+            <u who="#nixon">Um-hmm.</u>
+            <u who="#connally"> No point in you trying to defend what all is happening. No point in trying to run on
+your record, so to speak. You got to run in terms of how you’re going to change things. You’re
+going to kick the hell out of the Chileans, or you’re going to denounce, uh, the <orgName ref="#UN">U.N.</orgName>, or—You
+got to get you some real enemies, here.</u>
+            <u who="#nixon">Haven’t I?</u>
+            <u who="#connally"> China you can’t have; Russia you can’t have; ‘cause they’re not your enemies.
+Communism ought not to be your battle.</u>
+            <u who="#nixon"> Not at this point.</u>
+            <u who="#connally"> Not at this point. And that’s going to be true for most of next year.</u>
+            <u who="#nixon"> Yeah, because, basically, that’s something that we can, sort of, have going for us in a
+way, because it’s so big that people understand it.</u>
+<note resp="#OE">[…]</note></body>
+    </text>
+</TEI>
