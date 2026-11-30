@@ -173,6 +173,9 @@
                     <persName> Mao Tse-tung  </persName> <!--spb: found in 303-009-->
                     <occupation>    </occupation>
                 </person>
+                <person xml:id="frankel">
+                    <persName>Max Frankel</persName>
+                </person>
                 
             </listPerson>
             <listOrg>
@@ -199,6 +202,36 @@
                 <orgName>The Press</orgName>
             </org>
 
+            <org xml:id="govUSA">
+                <orgName>The United States</orgName>
+            </org>
+
+
+                <org xml:id="govTaiwan">
+                    <orgName>Taiwans government</orgName>
+                </org>
+
+                <org xml:id="govChile" >
+                    <orgName>Chiles government</orgName>
+                </org>
+                <org xml:id="NYT" >
+                    <orgName>New York Times</orgName>
+                </org>
+                <org xml:id="govChina">
+                    <orgName>Peoples Republic of China</orgName>
+                </org>
+                
+                <org xml:id="govFrance" >
+                    <orgName>Frances government</orgName>
+                </org>
+                
+                <org xml:id="govUSSR" >
+                    <orgName>USSR</orgName>
+                </org>
+                
+                <org xml:id="govJapan">
+                    <orgName>Jqpans government</orgName>
+                </org>
             </listOrg>
 
 
