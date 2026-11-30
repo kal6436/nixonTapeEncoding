@@ -2,7 +2,7 @@
 <schema xmlns="http://purl.oclc.org/dsdl/schematron" queryBinding="xslt3"
     xmlns:tei="http://www.tei-c.org/ns/1.0"
     xmlns:sqf="http://www.schematron-quickfix.com/validator/process">
-    
+    <ns uri="http://www.tei-c.org/ns/1.0" prefix="tei"/>  
     <!-- ebb: Suggestion: write new rules inside other <pattern> elements and keep this one distinct. -->
 
     <pattern id="check-ids-and-refs">
@@ -12,6 +12,12 @@
         
         <let name="nixonRefIds"
             value="doc('../metaInfo/nixonReference.xml')//@xml:id => distinct-values()"/>
+
+        <rule context="person">
+            <assert test="@xml:id">
+                Every person listed MUST have an id.
+            </assert>
+        </rule>
 
         <rule context="@who | @ref | @resp" role="info">
             <!-- Keep the raw tokens (with their #) so we know exactly which piece to replace. -->
@@ -72,6 +78,4 @@
             </sqf:fix>
         </rule>
     </pattern>
-    
-    
 </schema>

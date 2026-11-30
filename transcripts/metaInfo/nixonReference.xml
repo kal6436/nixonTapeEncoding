@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
+<?xml-model href="../schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <!--rough-->
@@ -43,7 +46,7 @@
                 <!-- Original Editor List -->
                 <person xml:id="OE">
                     <persName>???</persName>
-                    <note resp="ebb">The original editors of the Nixon Transcripts whoever they are.
+                    <note resp="#ebb">The original editors of the Nixon Transcripts whoever they are.
                         Does this belong in the listOrg?</note>
                 </person>
                 <org xml:id="IIS">
@@ -149,18 +152,18 @@
                     <occupation>Secretary of the Treasury</occupation>
                 </person>
                 
-                <person>
-                    <persName xml:id="long"> Russel Long </persName> <!--spb: found in 303-009-->
+                <person xml:id="long">
+                    <persName> Russel Long </persName> <!--spb: found in 303-009-->
                     <occupation>    </occupation>
                 </person>
                 
-                <person>
-                    <persName xml:id="rogers"> Rogers </persName> <!--spb:Only mentioned by "rogers", unsure of who this is.-->
+                <person xml:id="rogers">
+                    <persName> Rogers </persName> <!--spb:Only mentioned by "rogers", unsure of who this is.-->
                     <occupation>    </occupation>
                 </person>
                 
-                <person>
-                    <persName xml:id="bennett"> Wallace f. Bennett </persName> <!--spb: found in 303-009-->
+                <person xml:id="bennett">
+                    <persName> Wallace f. Bennett </persName> <!--spb: found in 303-009-->
                     <occupation>Senator    </occupation>
                 </person>
                 
