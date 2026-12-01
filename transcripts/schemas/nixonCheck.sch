@@ -30,7 +30,7 @@
     <pattern>
         <rule context="tei:title">
             <assert test="normalize-space(.)">
-                Every title must contain text.
+                Every title must contain text. Title elements can not be empty. 
             </assert>
         </rule>
     </pattern> 
@@ -51,7 +51,7 @@
     <pattern>
         <rule context="tei:persName[not(parent::tei:person)] | tei:orgName[not(parent::tei:org)]">
             <assert test="@ref">
-                Every persName must have a ref attribute. 
+                Every persName AND orgName must have a ref attribute. 
             </assert>
         </rule>
     </pattern> 
