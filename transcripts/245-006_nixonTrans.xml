@@ -1,0 +1,149 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            
+            <titleStmt>
+                <title>Conversation Number 245-006</title>
+                <editor ref="#jlb">Jenn Baxter</editor>
+            </titleStmt>
+            
+            <publicationStmt>
+                <p>PDF transcript collected from nixontapes.org <ref
+                        target="https://www.nixontapes.org/"/></p>
+            </publicationStmt>
+            <sourceDesc>
+                <recordingStmt>
+                    <recording>
+                        <date when="1971-04-06">Date: April 6, 1971</date>
+                    </recording>
+                </recordingStmt>
+                <bibl>
+                    <orig><ref target="https://www.nixontapes.org/chile/022-006.pdf"/>ORIGINAL
+                        SOURCE FILE</orig>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change when="2026-11-10" resp="#kal">Encoded file, need to come back to refine #OE
+                notes</change>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <note resp="#OE" place="top"><label type="convo">Conversation No. 245-006</label>
+                <date when="1971-04-06">April 6, 1971</date>
+                <time>10:05 - 11:03 a.m.</time>
+                <location>
+                    <placeName>#d3dutive Office Building </placeName>
+                </location>
+                <label type="participants">Richard M. Nixon, Henry A. Kissinger</label></note>
+            
+            
+            <note resp = "#OE">
+            Following the resounding victory of the Allende bloc in the Chilean municipal elections 
+            (49.5% of the total vote), Nixon and Kissinger surveyed the damage and ruminated on future 
+            developments.1 Although Allende had come to power legally, Kissinger opined that he would 
+            follow the “German strategy” of gradually eliminating dissent in order to create a “fascist” 
+            state. Kissinger then lamented the position of the State Department, which had doggedly 
+            supported the Christian Democrats at the expense of conservative candidate (former President 
+            Jorge Alessandri), even though the only thing that distinguished Allende from his predecessor, 
+            Eduardo Frei, was that the latter was a Catholic, i.e. a Christian Democrat. Nixon concurred 
+            and laid some of the blame for Allende’s election on the U.S. Ambassador to Chile, Edward 
+            Korry, who, Nixon charged, had allowed his “liberal Democrat” biases to color his judgment in 
+            favor of Frei.2 Ironically, although Korry had played no role in the CIA operation to prevent 
+            Allende’s election, the Ambassador was fanatically opposed to Allende, cabling Washington after 
+            the election that, “There is a graveyard smell to Chile, the fumes of democracy in decomposition. 
+            They stank in my nostrils in Czechoslovakia in 1948, and they are no less sickening today.”3 
+            Rather than risk having Korry (a former journalist) speaking out, however, Nixon advised buying 
+            his silence by reappointing him to another ambassadorial post.
+            […]</note>
+            <note resp ="#OE"><label type = "convolength">245-006_Clip1
+            (2.2m, 2:16)</label></note>
+            <u who = "nixon"> What’d you think of the Chilean election? The local election strengthened Allende. </u>
+            <u who = "kissinger"> Exactly what I thought. It shows how crooked, you know—</u>
+            <u who = "nixon"> Well, I think he’s fixed them, too [unclear]—</u>
+           <label type = "unknown"> 1 Juan de Onis, “Allende’s Coalition Victor in Local Elections in Chile,” New York Times (April 5, 1971), 1. 
+            2 Eduardo Frei was allegedly assassinated during the regime of Augusto Pinochet, who took over after the 11 
+            September 1973 coup d’état against Allende. Alexei Barrionuevo, “6 Accused in 1982 Poisoning Death of Chilean 
+            Leader,” New York Times (December 7, 2009), A6.
+            3 David Stout, “Edward Korry, 81, is Dead; Falsely Tied to Chile Coup,” New York Times (January 30, 2003), B9. </label>
+            <u who = "kissinger">No, but he has—This is like the German strategy.</u>
+            <u who = "nixon"> He’s been playing it smart. </u>
+            <u who = "kissinger">: He controls all the media now.</u>
+            <u who = "nixon"> Oh, yeah. Yeah, yeah, yeah. Good.</u>
+            <u who = "kissinger"> He’s got the television; he’s got the press—</u>
+            <u who = "nixon">I know. I got it. There’s no press. There’s no opposition press [unclear] —</u>
+            <u who = "kissinger"> And—And the left-wing of his—</u>
+            <u who = "nixon"> You, you, you—You’re way ahead of me. I didn’t realize that. Of course. Of course. It’s a 
+            fascist state.</u>
+            <u who = "kissinger"> And the left-wing of the Catholic is distinguished from him only because they’re 
+         Catholic. And this is—You had Frei pegged all along. I, uh—</u>
+            <u who = "nixon"> Has he joined him?</u>
+            <u who = "kissinger"> No, he hasn’t joined him, but he has almost the same program, except that he’s a 
+            Catholic, so that—</u>
+            <u who = "nixon"> [Unclear]—</u>
+            <u who = "kissinger"> —Frei is now on the right-wing of his party. The left-wing of Frei’s party [unclear] is 
+            practically on the Allende-side. But, last year, when the State Department was trying to keep us 
+            from joining his side—I don’t mean [Secretary of State] Bill [Rogers], because he was 
+            addressing this through Charlie Meyer4—that time they were telling us if we could string Allende 
+            along ‘til the provincial elections, they could knock him down then, because the economy would 
+            be bad by then. </u>
+            <u who = "nixon"> Yeah. Incidentally, [I put down this argument] to give him a year. We’re still keeping our 
+            tough policy with regard to Chile, aren’t we?</u>
+            <u who = "kissinger">: Yeah.</u>
+            <u who = "nixon">: Are we? </u>
+            <u who = "kissinger"> In a way.</u>
+            <u who = "nixon">: Yeah. </u>
+            <u who = "kissinger"> But there’s no enthusiastic support. Are we doing enough? </u>
+           <note> 4Assistant Secretary of State for Inter-American Affairs, 1969-1973.</note>
+            <u who = "nixon"> [Unclear]. </u>
+            <u who = "kissinger"> They’re not getting any loans [through the Paris Club yet]. He’s played a masterful 
+            game, that Allende— </u>
+           <u> [Unclear exchange] </u>
+            <u who = "kissinger">: I—I don’t know. I can have my staff pull together all the [papers and recommend that 
+            to the Committee][unclear]— </u>
+          <u>  [Unclear exchange] </u>
+            <u who = "kissinger"> Because our people were almost as opposed to Alessandri as they were to Allende. </u>
+            <u who = "nixon">Oh, sure. </u>
+            <u who = "kissinger"> And if the Soviets turned them— </u>
+           <u> WITHDRAWN ITEM
+            [National Security]
+            [Duration:13s  
+            ]
+            FOREIGN AFFAIRS
+            END WITHDRAWN ITEM NO. 2
+            245-006_Clip2
+            (389k, 0:23)</u>
+            <u who = "nixon"> Well, wasn’t that the guy—the ambassador [Korry]? </u>
+            <u who = "kissinger"> That was [necessary at the time]—</u>
+            <u who = "nixon"> Where’s the ambassador? Look, he was for Frei, wasn’t he? </u>
+            <u who = "kissinger"> He was for Frei. </u>
+            <u who = "nixon">: Well, I know. That’s why I never had any confidence in him. I—With all of his damn 
+            riding around, goddamnit, he was for Frei, because he’s, basically, a liberal Democrat. </u>
+            <u who = "kissinger"> He’s been—</u>
+            <u who = "nixon"> He’s still there? </u>
+            <u who = "kissinger"> He’s being pulled out. </u>
+            <u who = "nixon"> Is he? </u>
+           <note> BEGIN WITHDRAWN ITEM NO. 4
+            [National Security]
+            [Duration:26s  
+            ]
+            FOREIGN AFFAIRS
+            END WITHDRAWN ITEM NO. 4
+            245-006_Clip3
+            (262k, 0:16)</note>
+            <u who = "nixon"> Maybe he’ll write a bestseller. </u>
+            <u who = "kissinger">He writes well.</u>
+            <u who = "nixon"> Well—Oh, right. I’ll say. All right, tell him you’ll give him another post. Tell— </u>
+         <u who = "kissinger">   Kissinger: [Unclear]—</u>
+            <u who = "nixon"> Tell Flanigan to find any post that he can, preferably one in Asia.5</u>
+        </body>
+    </text>
+</TEI>
+
