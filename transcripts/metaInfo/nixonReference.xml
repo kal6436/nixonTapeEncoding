@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-
+<?xml-model href="../schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="../schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="../schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <!--rough-->
@@ -43,7 +46,7 @@
                 <!-- Original Editor List -->
                 <person xml:id="OE">
                     <persName>???</persName>
-                    <note resp="ebb">The original editors of the Nixon Transcripts whoever they are.
+                    <note resp="#ebb">The original editors of the Nixon Transcripts whoever they are.
                         Does this belong in the listOrg?</note>
                 </person>
                 <org xml:id="IIS">
@@ -58,6 +61,10 @@
                 <person xml:id="nixon">
                     <occupation>President</occupation>
                     <persName>Richard M. Nixon</persName>
+                </person> 
+                <person xml:id="kissinger"> <!-- mrp: Added kissinger because it was not listed -->
+                    <occupation></occupation>
+                    <persName></persName>
                 </person>
                 <person xml:id="butterfield">
                     <occupation>Assistant to the President </occupation>
@@ -81,72 +88,106 @@
                     <occupation>Operator</occupation>
                 </person>
                 <person xml:id="anderson">
-                    <occupation></occupation> <!--kal: unsure -->
+                    <occupation>Journalist</occupation> <!--kal: unsure --> <!--spb:updated occupation-->
                     <persName>Jackson Anderson</persName>
                 </person>
-                <!--kal: Found a Korry in 022-006 and need help defining -->
+                <!--kal: Found a Korry in 022-006 and need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="korry">
-                    <occupation></occupation>
-                    <persName></persName>
+                    <occupation>American Diplomat</occupation>
+                    <persName> Edward M. Korry</persName>
                 </person>
-                <!--kal: Found an Allende in 022-006, need help defining -->
+                <!--kal: Found an Allende in 022-006, need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="allende">
-                    <occupation></occupation>
-                    <persName></persName>
+                    <occupation> President of Chile</occupation>
+                    <persName> Salvadore Allende</persName>
                 </person>
-                <!--kal: Found an Al Haig in 022-006 and need help defining -->
+                <!--kal: Found an Al Haig in 022-006 and need help defining --><!--spb: Updated occupation-->
                 <person xml:id="haig">
-                    <occupation></occupation>
+                    <occupation> Cheif of Staff</occupation>
                     <persName>Al Haig</persName>
                 </person>
-                <!--kal: Found a Ron in 022-006 and need help defining -->
+                <!--kal: Found a Ron in 022-006 and need help defining --><!--spb: Fairly certain this is in reference to Ronald Zeiglar-->
                 <person xml:id="ron">
                     <occupation></occupation>
                     <persName></persName>
                 </person>
                 <person xml:id="dean">
-                    <occupation></occupation> <!-- kal: unsure, found in conv. 037-099-->
+                    <occupation>White House Council</occupation> <!-- kal: unsure, found in conv. 037-099--><!--spb: updated occupation-->
                     <persName>John W. Dean, III</persName>
                 </person>
                 <person xml:id="ehrlichman">
-                    <occupation></occupation> <!--kal: unsure of more details, found in conv. 037-099 -->
-                    <persName></persName>
+                    <occupation>Chief Domestic Advisor</occupation> <!--kal: unsure of more details, found in conv. 037-099 --><!--spb: Updated name and occupation-->
+                    <persName>John Ehrlichman</persName>
                 </person>
-                <person xml:id="colson">
-                    <occupation></occupation>
+                <person xml:id="colson"> <!--spb:Updated occupation-->
+                    <occupation>White House Council</occupation>
                     <persName>Chuck Colson</persName>
                 </person>
-                <person xml:id="ervin">
-                    <occupation></occupation>
+                <person xml:id="ervin"> <!--spb:updated occupation-->
+                    <occupation>United States Senator</occupation>
                     <persName>Sam Ervin</persName>
                 </person>
-                <person xml:id="dodd">
+                <person xml:id="dodd"> <!--spb: Unsure-->
                     <occupation></occupation>
                     <persName></persName>
                 </person>
-                <person xml:id="brewster">
-                    <occupation></occupation>
-                    <persName></persName>
+                <person xml:id="brewster"> <!--spb: Updated name and occupation, still unsure. I couldnt find his name in the file for context, but Charles Brewster is the most prominent "brewster" associated with the Nixon Admin. -->
+                    <occupation>Robert C. Brewster</occupation>
+                    <persName>United States Ambassador to Ecuador</persName>
                 </person>
-                <person xml:id="mollenhoff">
-                    <occupation></occupation>
-                    <persName></persName>
+                <person xml:id="mollenhoff"> <!--spb:updated occupation-->
+                    <occupation>White House Council</occupation>
+                    <persName>Clark R. Mollenhoff</persName>
                 </person>
-                <person xml:id="hunt">
-                    <occupation></occupation>
+                <person xml:id="hunt"> <!--spb:updated occupation-->
+                    <occupation>CIA officer</occupation>
                     <persName>Howard Hunt</persName>
                 </person>
-                <person xml:id="waiter">
+                <person xml:id="waiter"> <!--spb:-->
                     <occupation>Waiter</occupation>
                 </person>
+                
+                <person xml:id="connally" > <!--spb: found in 303-009-->
+                    <persName>John Connally</persName>
+                    <occupation>Secretary of the Treasury</occupation>
+                </person>
+                
+                <person xml:id="long">
+                    <persName> Russel Long </persName> <!--spb: found in 303-009-->
+                    <occupation>    </occupation>
+                </person>
+                
+                <person xml:id="rogers">
+                    <persName> Rogers </persName> <!--spb:Only mentioned by "rogers", unsure of who this is.-->
+                    <occupation>    </occupation>
+                </person>
+                
+                <person xml:id="bennett">
+                    <persName> Wallace F. Bennett </persName> <!--spb: found in 303-009-->
+                    <occupation>Senator    </occupation>
+                </person>
+                
+                <person xml:id="schultz">
+                    <persName>Schultz</persName> <!--spb: found in 303-009-->
+                    <occupation>    </occupation>
+                </person>
+                
+                <person xml:id="tung">
+                    <persName>Mao Tse-tung  </persName> <!--spb: found in 303-009-->
+                    <occupation>    </occupation>
+                </person>
+                <person xml:id="frankel">
+                    <persName>Max Frankel</persName>
+                </person>
+                
             </listPerson>
             <listOrg>
-                <org>
+                <org xml:id="USSS">
                     <!--kal: will need to figure out the xml:id="" for this org-->
-                    <orgName>The Secret Service</orgName>
+                    <orgName>The United States Secret Service</orgName>
                 </org>
                 <org xml:id="CIA">
-                    <orgName> Central Intellgience Agency </orgName>
+                    <orgName> Central Intelligence Agency </orgName>
                 </org>
                 <org xml:id="ITT">
                     <orgName>International Telephone &amp; Telegraph (IT&amp;T) Company</orgName>
@@ -157,7 +198,46 @@
                 <org xml:id="ervinecomittee">
                     <orgName>Ervin Committee</orgName>
                 </org>
+            <org  xml:id="UN">
+                    <orgName>United Nations</orgName>
+                </org>
+            <org xml:id="press">
+                <orgName>The Press</orgName>
+            </org>
 
+            <org xml:id="govUSA">
+                <orgName>The United States</orgName>
+            </org>
+
+
+                <org xml:id="govTaiwan">
+                    <orgName>Taiwan's government</orgName>
+                </org>
+
+                <org xml:id="govChile" >
+                    <orgName>Chile's government</orgName>
+                </org>
+                <org xml:id="cttc">
+                    <orgName>Chilean Telephone and Telegraph Company</orgName>
+                </org>
+                <org xml:id="NYT">
+                    <orgName>New York Times</orgName>
+                </org>
+                <org xml:id="govChina">
+                    <orgName>Peoples Republic of China</orgName>
+                </org>
+                
+                <org xml:id="govFrance" >
+                    <orgName>France's government</orgName>
+                </org>
+                
+                <org xml:id="govUSSR" >
+                    <orgName>USSR</orgName>
+                </org>
+                
+                <org xml:id="govJapan">
+                    <orgName>Jqpans government</orgName>
+                </org>
             </listOrg>
 
 

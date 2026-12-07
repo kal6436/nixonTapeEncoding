@@ -1,5 +1,12 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 
+=======
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+>>>>>>> b3b4aa3b39e9cecb941a89fd31339e78a8691ebf
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
@@ -35,7 +42,11 @@
                 
                 <label type="convo">Conversation No. 044-027</label>
                 
+<<<<<<< HEAD
                 <time> 4:20pm - 4:57pm</time>
+=======
+                <time>4:20pm - 4:57pm</time>
+>>>>>>> b3b4aa3b39e9cecb941a89fd31339e78a8691ebf
                 <location><placeName>White House Telephone </placeName> </location>
                 <label type="participants">H.R. Haldeman, John W. Dean, III </label>
             </note>

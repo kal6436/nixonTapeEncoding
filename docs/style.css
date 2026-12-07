@@ -1,0 +1,78 @@
+body {
+  max-width: 50rem;
+  margin: 0 auto;
+  padding: 5px 2px 4px;
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 18px;
+  line-height: 1.65;
+  color: #222;
+  background: #fafaf7;
+}
+
+/* ---------- Headings ---------- */
+h1, h2, h3 {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.25;
+  color: #1f4e79;
+}
+
+h2 {
+  font-size: 1.75rem;
+  margin: 0 0 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 3px solid #1f4e79;
+}
+
+h3 {
+  font-size: 1.25rem;
+  margin: 2rem 0 0.5rem;
+}
+
+/* ---------- Links ---------- */
+a {
+  color: #1f4e79;
+  text-underline-offset: 1px;
+}
+
+a:hover,
+a:focus {
+  color: #0d2a47;
+  text-decoration-thickness: 2px;
+}
+
+/* ---------- Table of contents ---------- */
+#toc {
+  margin-bottom: 5px;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 16px;
+  line-height: 1.4;
+  background: #fff;
+  margin-bottom:-50px;
+}
+
+th, td {
+  padding: 2px 4px 1px;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #d8d8d0;
+}
+
+th {
+  background: #1f4e79;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+tr:nth-child(even) td {
+  background: #f6f6f1;
+}
+
+tr:hover td {
+  background: #e9eef4;
+}

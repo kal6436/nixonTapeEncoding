@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
 	schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<?xml-model href="transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
   <teiHeader>  <!--rough-->
       <fileDesc>
         <titleStmt>
           <title>450-10</title>
-          <editor ref ="#sjb">Story Buchanan</editor>
+          <editor ref ="#spb">Story Buchanan</editor>
         </titleStmt> 
         
          <publicationStmt>
@@ -56,7 +58,7 @@
            </note>  
             This new system of recording meetings and phone calls was to replace the old practice of
             having a note-taker sit in on every meeting and prepare a memorandum for the
-            president’s files. <persName>Nixon</persName> considered this former practice too distracting, and now that he
+            president’s files. <persName ref="#nixon">Nixon</persName> considered this former practice too distracting, and now that he
             had the capability of surreptitiously recording every meeting, <persName>Nixon</persName> said “I’m for
             it”…“…let’s just…forget the note taker business.” <persName>Haldeman</persName> added “just don’t tell
             anybody you’ve got it.”

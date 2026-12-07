@@ -34,7 +34,7 @@
     </teiHeader>
     <text>
         <body>
-            <note resp="#OE" place="top"><label> Conversation No. 044-080 </label>
+            <note resp="#OE" place="top"><label type = "convo"> Conversation No. 044-080 </label>
                 <date when="1973-03-29">March 29, 1973</date>
                 <time> 5:35 pm - 6-24 pm .</time>
                 <location>
@@ -51,7 +51,7 @@
             <u who="dean"> Yes. </u>
             <u who="ehrlichman"> Returning your call. </u>
             <u who="dean">  You’re in with the Boss right now? </u>
-            <u> Ehrlichman: Well, I just stepped out right now. </u>
+            <u who="ehrlichman"> : Well, I just stepped out right now. </u>
             <u who="dean">: Oh, ok. What I wanted to bring you up to date on is, first of all, how would
                 you handle the question, if called: “Were you aware, either before or after the fact
                 [unclear] meetings in the Attorney-General’s office?” </u>
@@ -69,7 +69,7 @@
             <u who="ehrlichman">  Oh, well I, I would never suggest to you that if you went, you would
                 anything but say what’s true. </u>
             <u who="dean">  I understand, I understand. But— </u>
-            <u><unclear> [Unclear exchange] </unclear></u>
+            <u who = "unknown"><unclear> [Unclear exchange] </unclear></u>
             <u who="ehrlichman">  Well, that was what I was trying to explore with you on the phone
                 earlier. </u>
             <u who="dean">  Well, what I was—I was talking to O’Brien about it a little bit further. </u>
