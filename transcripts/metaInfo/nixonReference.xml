@@ -179,7 +179,10 @@
                 <person xml:id="frankel">
                     <persName>Max Frankel</persName>
                 </person>
-                
+              
+                <person xml:id="obrien">
+                    <persName>O'Brien</persName>  <!-- mentioned in 044-080 -->
+                </person>
             </listPerson>
             <listOrg>
                 <org xml:id="USSS">

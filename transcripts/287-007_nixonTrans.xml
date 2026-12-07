@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            
+            <titleStmt>
+                <title>Conversation Number 287-007</title>
+                <editor ref="#jlb">Jenn Baxter</editor>
+            </titleStmt>
+            
+            <publicationStmt>
+                <p>PDF transcript collected from nixontapes.org <ref
+                        target="https://www.nixontapes.org/"/></p>
+            </publicationStmt>
+            <sourceDesc>
+                <recordingStmt>
+                    <recording>
+                        <date when="1971-10-11">Date: October 11, 1971</date>
+                    </recording>
+                </recordingStmt>
+                <bibl>
+                    <orig><ref target="https://www.nixontapes.org/chile/022-006.pdf"/>ORIGINAL
+                        SOURCE FILE</orig>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change when="2026-12-07" resp="#jlb">Encoded file, need to come back to refine labels for unknown
+                notes</change>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <note resp="#OE" place="top"><label type="convo">Conversation No. 287-007</label>
+                <date when="1971-10-11">October 11, 1971</date>
+                <time>10:28 - 11:25 a.m.</time>
+                <location>
+                    <placeName>Executive Office Building </placeName>
+                </location>
+                <label type="participants">Richard M. Nixon, Henry A. Kissinger</label></note>
+            
+          
+           
+        
+         <note>   Following the <orgName ref="#govChile">Chilean Government’s</orgName> decision to levy a retroactive excess profit tax on 
+            the American companies, <persName ref="#kissinger">Kissinger</persName> informed the Chilean Ambassador that “certain 
+            consequences” would follow if the Chileans refused to be “reasonable.”
+            […] 
+            287-007_Clip1
+            (1.3m, 1:18)</note>
+            <u who= "#nixon"> Do you mind if I take a tough line on <placeName>Chile?</placeName> </u>
+            <u who="#kissinger"> No. But, let me tell you: I saw the Chilean Foreign Minister at the embassy, and I 
+            took a very tough line with him.</u>
+            <u who= "#nixon"> Yeah. </u>
+            <u who="#kissinger"> He then said, “Now, look, our process is completed here, we’ve made our point, and 
+            what we may do is to split up the excess profits between the government, which owns 
+            51—almost 51 percent, and you.<q who= "#kissinger">” Now, I said, ‘Well—?’</q> The way I would take a tough line is to 
+                say, <q who= "#kissinger">“The process isn’t completed yet. We’ll be prepared—We are prepared to be reasonable. But 
+            if they go through with it, then certain consequences follow.”</q> </u>
+            <u who= "#nixon">: It is not fair compensation being offered here—</u>
+            <u who="#kissinger"> That’s right. If I leave them the escape-hatch while still making—See, so far, what 
+            they’ve done is they’ve grouped the excess profits into—in—they’ve just determined excess 
+            profits in a way that makes it very, in practice, confiscatory, and they assessed them all against 
+            the companies. Now, if they were to, say, to split them up 51 percent to the government, 49 
+            percent to the companies, it might be something for conversation. </u>
+          <label type= "withdrawn">  BEGIN WITHDRAWN ITEM NO. 16
+            [Privacy]
+            [Duration:30s  
+            ]
+            END WITHDRAWN ITEM NO. 16
+            […</label>
+        </body>
+    </text>
+</TEI>
+
+
