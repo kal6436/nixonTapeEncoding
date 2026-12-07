@@ -30,7 +30,7 @@
             </sourceDesc>
         </fileDesc>
         <revisionDesc>
-            <change when="2026-11-10" resp="#kal">Encoded file, need to come back to refine #OE
+            <change when="2026-12-07" resp="#jlb">Encoded file, need to come back to refine labels for unknown
                 notes</change>
         </revisionDesc>
     </teiHeader>
@@ -40,7 +40,7 @@
                 <date when="1971-04-06">April 6, 1971</date>
                 <time>10:05 - 11:03 a.m.</time>
                 <location>
-                    <placeName>#d3dutive Office Building </placeName>
+                    <placeName>Executive Office Building </placeName>
                 </location>
                 <label type="participants">Richard M. Nixon, Henry A. Kissinger</label></note>
             
@@ -67,7 +67,7 @@
             (2.2m, 2:16)</label></note>
             <u who = "#nixon"> What’d you think of the Chilean election? The local election strengthened Allende. </u>
             <u who = "#kissinger"> Exactly what I thought. It shows how crooked, you know—</u>
-            <u who = "#nixon"> Well, I think he’s fixed them, too [unclear]—</u>
+            <u who = "#nixon"> Well, I think he’s fixed them, too <unclear>[unclear]</unclear>—</u>
            <label type = "unknown"> 1 Juan de Onis, “Allende’s Coalition Victor in Local Elections in Chile,” New York Times (April 5, 1971), 1. 
             2 Eduardo Frei was allegedly assassinated during the regime of Augusto Pinochet, who took over after the 11 
             September 1973 coup d’état against Allende. Alexei Barrionuevo, “6 Accused in 1982 Poisoning Death of Chilean 
@@ -78,48 +78,48 @@
             <u who = "#kissinger">: He controls all the media now.</u>
             <u who = "#nixon"> Oh, yeah. Yeah, yeah, yeah. Good.</u>
             <u who = "#kissinger"> He’s got the television; he’s got the press—</u>
-            <u who = "#nixon">I know. I got it. There’s no press. There’s no opposition press [unclear] —</u>
+            <u who = "#nixon">I know. I got it. There’s no press. There’s no opposition press<unclear> [unclear] </unclear>—</u>
             <u who = "#kissinger"> And—And the left-wing of his—</u>
             <u who = "#nixon"> You, you, you—You’re way ahead of me. I didn’t realize that. Of course. Of course. It’s a 
             fascist state.</u>
             <u who = "#kissinger"> And the left-wing of the Catholic is distinguished from him only because they’re 
-         Catholic. And this is—You had Frei pegged all along. I, uh—</u>
+         Catholic. And this is—You had <persName ref="#frei">Frei </persName>pegged all along. I, uh—</u>
             <u who = "#nixon"> Has he joined him?</u>
             <u who = "#kissinger">No, he hasn’t joined him, but he has almost the same program, except that he’s a 
             Catholic, so that—</u>
             <u who = "#nixon"> [Unclear]—</u>
-            <u who = "#kissinger"> —Frei is now on the right-wing of his party. The left-wing of Frei’s party [unclear] is 
+            <u who = "#kissinger"> —<persName ref = "#frei">Frei </persName>is now on the right-wing of his party. The left-wing of <persName ref="#frei">Frei’s</persName> party<unclear> [unclear]</unclear> is 
             practically on the Allende-side. But, last year, when the State Department was trying to keep us 
-            from joining his side—I don’t mean [Secretary of State] Bill [Rogers], because he was 
-            addressing this through Charlie Meyer4—that time they were telling us if we could string Allende 
+            from joining his side—I don’t mean [Secretary of State] <persName ref="#rogers">Bill [Rogers]</persName>, because he was 
+            addressing this through <persName ref="meyer">Charlie Meyer</persName>—that time they were telling us if we could string Allende 
             along ‘til the provincial elections, they could knock him down then, because the economy would 
             be bad by then. </u>
             <u who = "#nixon"> Yeah. Incidentally, [I put down this argument] to give him a year. We’re still keeping our 
-            tough policy with regard to Chile, aren’t we?</u>
+            tough policy with regard to <placeName>Chile</placeName>, aren’t we?</u>
             <u who = "#kissinger">: Yeah.</u>
             <u who = "#nixon">: Are we? </u>
             <u who = "#kissinger"> In a way.</u>
             <u who = "#nixon">: Yeah. </u>
             <u who = "#kissinger"> But there’s no enthusiastic support. Are we doing enough? </u>
-           <note> 4Assistant Secretary of State for Inter-American Affairs, 1969-1973.</note>
-            <u who = "#nixon"> [Unclear]. </u>
+           <note> Assistant Secretary of State for Inter-American Affairs, 1969-1973.</note>
+            <u who = "#nixon"> <unclear>[Unclear]</unclear>. </u>
             <u who = "#kissinger">They’re not getting any loans [through the Paris Club yet]. He’s played a masterful 
             game, that Allende— </u>
-           <u who = "unknown"> [Unclear exchange] </u>
+          <label type = "unknown"> <unclear>[Unclear exchange] </unclear></label>
             <u who = "#kissinger">: I—I don’t know. I can have my staff pull together all the [papers and recommend that 
-            to the Committee][unclear]— </u>
-          <u who = "unknown">  [Unclear exchange] </u>
-            <u who = "#kissinger"> Because our people were almost as opposed to Alessandri as they were to Allende. </u>
+            to the Committee]<unclear>[unclear]</unclear>— </u>
+          <label type = "unknown"> <unclear> [Unclear exchange]</unclear> </label>
+            <u who = "#kissinger"> Because our people were almost as opposed to <persName>Alessandri</persName> as they were to<persName> Allende</persName>. </u>
             <u who = "#nixon">Oh, sure. </u>
             <u who = "#kissinger"> And if the Soviets turned them— </u>
-           <u who ="unknown"> WITHDRAWN ITEM
+         <label type = "withdrawn"> WITHDRAWN ITEM
             [National Security]
             [Duration:13s  
             ]
             FOREIGN AFFAIRS
             END WITHDRAWN ITEM NO. 2
             245-006_Clip2
-            (389k, 0:23)</u>
+            (389k, 0:23)</label>
             <u who = "#nixon"> Well, wasn’t that the guy—the ambassador [Korry]? </u>
             <u who = "#kissinger"> That was [necessary at the time]—</u>
             <u who = "#nixon"> Where’s the ambassador? Look, he was for Frei, wasn’t he? </u>
@@ -130,14 +130,14 @@
             <u who = "#nixon"> He’s still there? </u>
             <u who = "#kissinger">> He’s being pulled out. </u>
             <u who = "#nixon"> Is he? </u>
-           <note> BEGIN WITHDRAWN ITEM NO. 4
+           <label type ="withdrawn"> BEGIN WITHDRAWN ITEM NO. 4
             [National Security]
             [Duration:26s  
             ]
             FOREIGN AFFAIRS
             END WITHDRAWN ITEM NO. 4
             245-006_Clip3
-            (262k, 0:16)</note>
+            (262k, 0:16)</label>
             <u who = "#nixon"> Maybe he’ll write a bestseller. </u>
             <u who = "#kissinger">He writes well.</u>
             <u who = "#nixon"> Well—Oh, right. I’ll say. All right, tell him you’ll give him another post. Tell— </u>

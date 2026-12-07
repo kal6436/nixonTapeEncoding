@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+
+<TEI xmlns="http://www.tei-c.org/ns/1.0">
+    <teiHeader>
+        <fileDesc>
+            
+            <titleStmt>
+                <title>Conversation Number 262-005</title>
+                <editor ref="#jlb">Jenn Baxter</editor>
+            </titleStmt>
+            
+            <publicationStmt>
+                <p>PDF transcript collected from nixontapes.org <ref
+                        target="https://www.nixontapes.org/"/></p>
+            </publicationStmt>
+            <sourceDesc>
+                <recordingStmt>
+                    <recording>
+                        <date when="1971-07-19">Date: Jully 19, 1971</date>
+                    </recording>
+                </recordingStmt>
+                <bibl>
+                    <orig><ref target="https://www.nixontapes.org/chile/022-006.pdf"/>ORIGINAL
+                        SOURCE FILE</orig>
+                </bibl>
+            </sourceDesc>
+        </fileDesc>
+        <revisionDesc>
+            <change when="2026-12-07" resp="#jlb">Encoded file, need to come back to refine labels for unknown
+                notes</change>
+        </revisionDesc>
+    </teiHeader>
+    <text>
+        <body>
+            <note resp="#OE" place="top"><label type="convo">Conversation No. 262-005</label>
+                <date when="1971-04-06">July 19, 1971</date>
+                <time>3:00 - 5:05 p.m..</time>
+                <location>
+                    <placeName>Executive Office Building </placeName>
+                </location>
+                <label type="participants">Richard M. Nixon, John Connally</label></note>
+            
+            
+           
+<note resp = "#OE">            In order to facilitate <persName ref = "#nixon">Nixon’s </persName>policy of handling “friends” in Latin America differently 
+            than recreants such as<placeName> Chile</placeName> and <placeName>Bolivia</placeName>, <persName ref= "#connally">Connally</persName> suggested that<persName ref="#nixon"> Nixon </persName>eventually consider a 
+            policy of divide-and-rule, whereby the <placeName>United States</placeName> would withdraw from the <orgName ref = "#OAS">Organization of 
+            American States [OAS]</orgName> in favor of establishing stronger bilateral ties with individual republics. 
+            That way, the <placeName>United States</placeName> could “put the screws” on expropriating nations such as<placeName> Peru</placeName>,<placeName> Chile, </placeName>
+            and <placeName>Bolivia</placeName>, without <q who = "#connally">“offending”</q> other nations.
+            […]
+            262-005_Clip1
+            (1.7m, 1:44)</note>
+           <u who ="#connally">  I think you probably ought to, as soon as this <placeName>China </placeName>thing is behind you, and the 
+            <placeName>Vietnam</placeName> thing, you probably ought to come with an announcement that you’re withdrawing from 
+            the <orgName ref = "#OAS">Organization of American States.</orgName> And maybe I wouldn’t put it that bluntly, but, in effect, say 
+            to all the <placeName>Latin American countries</placeName> that you’re no longer going to deal with them as being under 
+            one umbrella. And this does them no great service; it’s not in their best interests; they’re great 
+            nations; and, that you’re gonna develop a series of bilateral arrangements between us, and so 
+            forth. That, now, we’ve in effect, put all the <placeName>Latin American countries</placeName> in one box. </u>
+            <u who ="#nixon"> Hmm. </u>
+            <u who ="#connally">  And what you do to one, you do to all. When you rebuff one, you rebuff them all, 
+            because—It’s because of the mechanism through which we deal with them, the Latin American 
+            policy, is through the <orgName ref = "#OAS">Organization of American States</orgName>. Well, <placeName>Panama’s</placeName> interested in the Canal. 
+            You’ve got a crazy little colonel that runs around with a goddamn pistol on his hip down there.
+            He’s extremely powerful. Well, their problems with <placeName>Costa Rica </placeName>and <placeName>Honduras</placeName> are totally 
+            different from <placeName>Brazil’s</placeName>. We ought to be really dealing directly with <placeName>Brazil</placeName>, directly with 
+            <placeName>Argentina</placeName>. Then we can—Then we can put the screws on <placeName>Peru</placeName> and <placeName>Brazil</placeName>—</u>
+            <u who ="#nixon"> <unclear>[Unclear]—</unclear></u>
+            <note>1 Omar Torrijos, Commander of the Panamanian National Guard and de facto dictator of Panama, 1968-1981.</note>
+            <u who ="#connally"> : We can put ‘em on <placeName>Chile</placeName> and not offend <placeName>Argentina</placeName>.</u>
+            <u who ="#nixon">: And put ‘em on <placeName>Bolivia </placeName><unclear>[unclear]</unclear>—</u>
+            <u who ="#connally">  Right. And put ‘em on <placeName>Bolivia</placeName>. So—But we’ve got to divorce, we got to start 
+            separating those countries. </u>
+            <u who ="#nixon"> Good idea. Good idea. And, have you talked to anybody about this?</u>
+            <u who ="#connally">  No, this is, uh— </u>
+            <u who ="#nixon">: I like it. I like it. </u>
+            <u who ="#connally"> : But it’s—</u>
+            <u who ="#nixon">: I like it. I like it.</u>
+            <u who ="#connally"> [It lets us] please the <placeName>South American countries</placeName>. We got to.</u>
+            <u who ="#nixon">The <orgName ref="#OAS">OAS</orgName>, I mean, it’s obviously behind the times; really, an anachronism. </u>
+            <u who ="#connally">  So, yeah, we can move on that.</u>
+        <note>    […]</note>
+        </body>
+    </text>
+</TEI>
+
+

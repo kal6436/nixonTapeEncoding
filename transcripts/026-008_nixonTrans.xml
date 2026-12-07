@@ -29,7 +29,7 @@
             </sourceDesc>
         </fileDesc>
         <revisionDesc>
-            <change when="2026-11-10" resp="#kal">Encoded file, need to come back to refine #OE
+            <change when="2026-12-07" resp="#jlb">Encoded file, need to come back to refine orgnames and ref
                 notes</change>
         </revisionDesc>
     </teiHeader>
@@ -43,16 +43,16 @@
                 </location>
                 <label type="participants">Participants: Nixon and George P. shultz</label></note>
                
-            <p><note resp="#OE" place="top"><persName ref = "shultz">George P. Shultz </persName>became the secretary of the treasury after <persName ref ="connally">John Connally</persName> stepped down in May 
-                1972 to head the <q who = "OE">Democrats for <persName ref = "nixon">Nixon</persName></q> campaign. In this phone conversation, <persName ref = "nixon">Nixon</persName> brought 
-                    his new treasury secretary, <persName ref= "shultz">Shultz</persName>, up to speed that his agency should <q who = "OE">oppose loans to any 
-                        country that expropriates</q> and <q who = "OE">any country that has kicked us around.</q> <persName ref = "shultz">Shultz </persName>and <persName ref="Nixon">Nixon </persName>
-                lamented the <orgName ref = "SD">State Department’s</orgName> noncompliance or <q>claws</q>against <persName ref = "nixon">Nixon’s</persName> preferred policy of 
+            <p><note resp="#OE" place="top"><persName ref = "#schultz">George P. Shultz </persName>became the secretary of the treasury after <persName ref ="#connally">John Connally</persName> stepped down in May 
+                1972 to head the <q who = "#OE">Democrats for <persName ref = "#nixon">Nixon</persName></q> campaign. In this phone conversation, <persName ref = "#nixon">Nixon</persName> brought 
+                    his new treasury secretary, <persName ref= "#schultz">Shultz</persName>, up to speed that his agency should <q who = "#OE">oppose loans to any 
+                        country that expropriates</q> and <q who = "#OE">any country that has kicked us around.</q> <persName ref = "#schultz">Shultz </persName>and <persName ref="#nixon">Nixon </persName>
+                lamented the <orgName ref = "#stateDEPT">State Department’s</orgName> noncompliance or <q who = "#OE">claws</q>against <persName ref = "#nixon">Nixon’s</persName> preferred policy of 
                 dealing toughly with countries that did not fall into line with U.S. interests.</note></p>
          <label type = "convoLength">   026-008.mp3
                 (1m; 1:19)</label>
-               <u who = "shultz"> Good morning, Mr. President.</u>
-                <u who = "nixon"> Just a—I’ll just take a second, George, ‘cause <persName ref="flanigan">Pete Flanigan</persName> can fill you in. I wanted to 
+               <u who = "#schultz"> Good morning, Mr. President.</u>
+                <u who = "#nixon"> Just a—I’ll just take a second, George, ‘cause <persName ref="#flanigan">Pete Flanigan</persName> can fill you in. I wanted to 
                 tell you that I’ve asked him to talk to you about this situation with regard to the votes in the 
                 World Bank, where McNamara is, you know, is taking the position of making loans to Chile, to 
                 Iraq, to India after they’ve just kicked us around—she [Indira Gandhi] has—and so forth and so 
@@ -60,23 +60,23 @@
                 Department—whoever you have—to take that line unless I give other instructions. In other 
                 words, the United States is to oppose loans to any country that expropriates. It is to oppose loans 
                 to any country that has kicked us around, as Mrs. Gandhi has. Is that clear?</u>
-                <u who = "shultz"> I’m just delighted to have that instruction—</u>
-            <u who = "nixon"> Yeah. Yeah. </u>
-            <u who = "shultz">: That is the position we have been on—</u>
-               <u who = "nixon">: Well I thought so—</u>
-            <u who = "shultz"> —and the State Department has been clawing at us—</u>
-            <u who = "nixon"> Yeah.</u>
-            <u who = "shultz"> —and we just say, “No, we don’t see any evidence here—”</u>
-            <u who = "nixon"> All right, when the State Department claws, good. I know that that’s—I know John 
+                <u who = "#schultz"> I’m just delighted to have that instruction—</u>
+            <u who = "#nixon"> Yeah. Yeah. </u>
+            <u who = "#schultz">: That is the position we have been on—</u>
+               <u who = "#nixon">: Well I thought so—</u>
+            <u who = "#schultz"> —and the State Department has been clawing at us—</u>
+            <u who = "#nixon"> Yeah.</u>
+            <u who = "#schultz"> —and we just say, “No, we don’t see any evidence here—”</u>
+            <u who = "#nixon"> All right, when the State Department claws, good. I know that that’s—I know John 
                 [Connally] felt that way, but I know—and I know that you do, [of course, but] I just wanted you 
                 to know so that—I told John that at one time, but I’m—now, I’m telling you, and Pete has also 
                 talked about the organization of the thing, and he will talk to you about that—about us setting up 
                 an executive committee. Pete and Henry and I are talking here now, but Pete will fill you in on 
                 the whole thing, and you work it out. Ok?</u>
-            <u who = "shultz">: Ok, sir. </u>
-            <u who = "nixon"> All right. Fine.</u>
-            <u who = "shultz">Yup.</u>
-            <u who = "nixon"> All right. </u>
+            <u who = "#schultz">: Ok, sir. </u>
+            <u who = "#nixon"> All right. Fine.</u>
+            <u who = "#schultz">Yup.</u>
+            <u who = "#nixon"> All right. </u>
                      
             <note resp="#OE" place="bottom">[End of Conversation]</note>
         </body>

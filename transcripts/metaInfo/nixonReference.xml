@@ -236,8 +236,18 @@
                 </org>
                 
                 <org xml:id="govJapan">
-                    <orgName>Jqpans government</orgName>
+                    <orgName>Japans government</orgName>
                 </org>
+                
+                <org xml:id="OAS">
+                    <orgName>Organization of 
+                        American Statest</orgName>
+                </org>
+                
+                <org xml:id="stateDEPT">
+                    <orgName>department of state</orgName>
+                </org>
+                
             </listOrg>
 
 

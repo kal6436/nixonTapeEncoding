@@ -46,120 +46,120 @@
 
             <note resp="#OE"> [Begin audio] </note>
 
-            <u who="ehrlichman">
-                <persName ref="dean">John? </persName></u>
-            <u who="dean"> Yes. </u>
-            <u who="ehrlichman"> Returning your call. </u>
-            <u who="dean">  You’re in with the Boss right now? </u>
-            <u who="ehrlichman"> : Well, I just stepped out right now. </u>
-            <u who="dean">: Oh, ok. What I wanted to bring you up to date on is, first of all, how would
+            <u who="#ehrlichman">
+                <persName ref="#dean">John? </persName></u>
+            <u who="#dean"> Yes. </u>
+            <u who="#ehrlichman"> Returning your call. </u>
+            <u who="#dean">  You’re in with the Boss right now? </u>
+            <u who="#ehrlichman"> : Well, I just stepped out right now. </u>
+            <u who="#dean">: Oh, ok. What I wanted to bring you up to date on is, first of all, how would
                 you handle the question, if called: “Were you aware, either before or after the fact
-                [unclear] meetings in the Attorney-General’s office?” </u>
-            <u who="ehrlichman">  Well, you’d have to answer that, well, flat-out, I would think. </u>
-            <u who="dean">  I mean, how would you answer it? </u>
-            <u who="ehrlichman"> : Oh, you mean on the basis of hearsay? </u>
-            <u who="dean"> Yeah. </u>
-            <u who="ehrlichman"> Oh, I’d have to say I was aware that there had been some. I had been told
+               <unclear> [unclear] </unclear>meetings in the Attorney-General’s office?” </u>
+            <u who="#ehrlichman">  Well, you’d have to answer that, well, flat-out, I would think. </u>
+            <u who="#dean">  I mean, how would you answer it? </u>
+            <u who="#ehrlichman"> : Oh, you mean on the basis of hearsay? </u>
+            <u who="#dean"> Yeah. </u>
+            <u who="#ehrlichman"> Oh, I’d have to say I was aware that there had been some. I had been told
                 of one. </u>
-            <u who="dean"> Ok. Bob’s in the same situation, right? </u>
-            <u who="ehrlichman">  Yeah, you, you told me about one. </u>
-            <u who="dean">  [Unclear] these arguments that I should [unclear] you know, I’m getting a lot
-                of pressure to go down and do something I’m not capable of doing. And [unclear] as
+            <u who="#dean"> Ok. Bob’s in the same situation, right? </u>
+            <u who="#ehrlichman">  Yeah, you, you told me about one. </u>
+            <u who="#dean">  <unclear>[Unclear] </unclear>these arguments that I should <unclear>[unclear]</unclear> you know, I’m getting a lot
+                of pressure to go down and do something I’m not capable of doing. And <unclear>[unclear] </unclear>as
                 to why it’s infeasible to even consider it. </u>
-            <u who="ehrlichman">  Oh, well I, I would never suggest to you that if you went, you would
+            <u who="#ehrlichman">  Oh, well I, I would never suggest to you that if you went, you would
                 anything but say what’s true. </u>
-            <u who="dean">  I understand, I understand. But— </u>
-            <u who = "unknown"><unclear> [Unclear exchange] </unclear></u>
-            <u who="ehrlichman">  Well, that was what I was trying to explore with you on the phone
+            <u who="#dean">  I understand, I understand. But— </u>
+            <u who = "#unknown"><unclear> [Unclear exchange] </unclear></u>
+            <u who="#ehrlichman">  Well, that was what I was trying to explore with you on the phone
                 earlier. </u>
-            <u who="dean">  Well, what I was—I was talking to O’Brien about it a little bit further. </u>
-            <u who="ehrlichman">  Um-hmm? </u>
-            <u who="dean">   And what it’ll do is open a open war pissing-match between Magruder, Mitchell
-                [unclear] Dean, and the White House. </u>
-            <u who="ehrlichman">  [Laughs] </u>
-            <u who="dean"> The ultimate solution to this thing is—I mean, to, to deal with the problems
+            <u who="#dean">  Well, what I was—I was talking to <persName ref = "#obrien">O’Brien</persName> about it a little bit further. </u>
+            <u who="#ehrlichman">  Um-hmm? </u>
+            <u who="#dean">   And what it’ll do is open a open war pissing-match between Magruder, Mitchell
+                <unclear>[unclear]</unclear> Dean, and the White House. </u>
+            <u who="#ehrlichman">  [Laughs] </u>
+            <u who="#dean"> The ultimate solution to this thing is—I mean, to, to deal with the problems
                 from [ex] post [facto], as well as— </u>
-            <u who="ehrlichman">  Um-hmm? </u>
-            <u who="dean"> —anything pre-[ceding] is the argument [unclear] Mitchell’s unwilling to face,
+            <u who="#ehrlichman">  Um-hmm? </u>
+            <u who="#dean"> —anything pre-[ceding] is the argument <unclear>[unclear]</unclear> Mitchell’s unwilling to face,
                 if he has this lingering hope that he can pull this out. </u>
-            <u who="ehrlichman">  Um-hmm? </u>
-            <u who="dean"> And it occurred to me—I don’t know. Has, has the President ever talked this
-                over with John? </u>
-            <u who="ehrlichman"> : Not that I know of. </u>
-            <u who="dean">Well, it’s a thought. I, I’ve mentioned this to Bob, too. That that might be
+            <u who="#ehrlichman">  Um-hmm? </u>
+            <u who="#dean"> And it occurred to me—I don’t know. Has, has the President ever talked this
+                over with  John? </u>
+            <u who="#ehrlichman"> : Not that I know of. </u>
+            <u who="#dean">Well, it’s a thought. I, I’ve mentioned this to Bob, too. That that might be
                 the ultimate solution. </u>
 
-            <u who="ehrlichman"> : Well, my, my thought here is, is this: That regardless of what, you know,
-                his— Mitchell’s [unclear; feral?] mind is, that, sooner or later, you’re going to be
+            <u who="#ehrlichman"> : Well, my, my thought here is, is this: That regardless of what, you know,
+                his— Mitchell’s <unclear>[unclear; feral?]</unclear> mind is, that, sooner or later, you’re going to be
                 subpoenaed to that grand jury. Maybe you don’t agree with that? </u>
-            <u who="dean"> : Well, that’s what O’Brien is saying. That, maybe, it won’t happen. He’s
+            <u who="#dean"> : Well, that’s what <persName ref="#obrien">O’Brien</persName> is saying. That, maybe, it won’t happen. He’s
                 following pretty closely the tidbits that are coming out in the press on McCord. </u>
-            <u who="ehrlichman">  Yeah? </u>
-            <u who="dean"> McCord, apparently, and upon close reading, has said that he understood that
-                Liddy was going to a meeting [unclear; in the Oval Office?]. He would not just say
+            <u who="#ehrlichman">  Yeah? </u>
+            <u who="#dean"> McCord, apparently, and upon close reading, has said that he understood that
+          Liddy was going to a meeting <unclear>[unclear; in the Oval Office?]</unclear>. He would not just say
                 that he was at a meeting. </u>
-            <u who="ehrlichman"> : Um-hmm. </u>
-            <u who="dean">: I think we’re reading too much into that press report. We haven’t seen any— </u>
-            <u who="ehrlichman"> Um-hmm? </u>
-            <u who="dean">  —any transcripts of that nature. </u>
-            <u who="ehrlichman">  Um-hmm. </u>
-            <u who="dean">  The other thing I want to know: Did you—Were you aware of Weicker’s press
+            <u who="#ehrlichman"> : Um-hmm. </u>
+            <u who="#dean">: I think we’re reading too much into that press report. We haven’t seen any— </u>
+            <u who="#ehrlichman"> Um-hmm? </u>
+            <u who="#dean">  —any transcripts of that nature. </u>
+            <u who="#ehrlichman">  Um-hmm. </u>
+            <u who="#dean">  The other thing I want to know: Did you—Were you aware of Weicker’s press
                 conference? </u>
-            <u who="ehrlichman">  No. </u>
-            <u who="dean">  Ha! He’s supposed to go out and criticize the press for their leaks and
-                [unclear]— </u>
-            <u who="ehrlichman"> : Yeah. Yeah. </u>
-            <u who="dean"> On the contrary, he went out and praised them for the beautiful, diligent job
+            <u who="#ehrlichman">  No. </u>
+            <u who="#dean">  Ha! He’s supposed to go out and criticize the press for their leaks and
+                <unclear>[unclear]</unclear>— </u>
+            <u who="#ehrlichman"> : Yeah. Yeah. </u>
+            <u who="#dean"> On the contrary, he went out and praised them for the beautiful, diligent job
                 they’re doing on this whole thing. And that the, the fact of the matter was that the
                 man that, ultimately, is responsible for this is sitting in the White House today. </u>
-            <u who="ehrlichman">  My word! Meaning whom? </u>
-            <u who="dean"> Dean: I don’t know. [Unclear]— </u>
-            <u who="ehrlichman">  Oh, they, they didn’t ask him? </u>
-            <u who="dean">Dean: They didn’t; he wouldn’t reveal anything, but he’s done this independent
+            <u who="#ehrlichman">  My word! Meaning whom? </u>
+            <u who="#dean">  I don’t know. <unclear>[Unclear]</unclear>— </u>
+            <u who="#ehrlichman">  Oh, they, they didn’t ask him? </u>
+            <u who="#dean"> They didn’t; he wouldn’t reveal anything, but he’s done this independent
                 investigation— it’s a kind of a McCarthy-type style of thing— </u>
-            <u who="ehrlichman">  Well, yeah, because, you know, we had Kleindienst and then Gray get a
+            <u who="#ehrlichman">  Well, yeah, because, you know, we had Kleindienst and then Gray get a
                 hold of him and say, “What evidence do you have?” And he says, “Oh, I was just
                 talking about the Segretti business.” </u>
-            <u who="dean">: Well, that’s his latest. </u>
-            <u who="ehrlichman"> Hmm. </u>
-            <u who="dean"> : It’s, and it’s—Apparently, it was not—you know, it did not infer Dean. It was
+            <u who="#dean">: Well, that’s his latest. </u>
+            <u who="#ehrlichman"> Hmm. </u>
+            <u who="#dean"> : It’s, and it’s—Apparently, it was not—you know, it did not infer <persName ref= "#dean">Dean</persName>. It was
                 more of a— </u>
-            <u who="ehrlichman">  Hmm? </u>
-            <u who="dean">  Fielding, who, who picked this up from [unclear] men, said it was more like
-                Haldeman. </u>
-            <u who="ehrlichman">  Um-hmm. Hmm. Well, I, I think that, really, the basic question here is,
+            <u who="#ehrlichman">  Hmm? </u>
+            <u who="#dean">  Fielding, who, who picked this up from <unclear>[unclear]</unclear> men, said it was more like
+                <unclear>Haldeman.</unclear> </u>
+            <u who="#ehrlichman">  Um-hmm. Hmm. Well, I, I think that, really, the basic question here is,
                 is a—one of prophecy, as to whether or not you’re going to be called or not. But if
                 you are, then, obviously, the best, the best position to be in is that you
-                volunteered. If you aren’t, then O’Brien’s— </u>
-            <u who="dean"> That’s the thing: If you volunteer, it’s sort of like you’ve—Well, I, I can
-                appreciate the fact you want to go down and cleanse your name [unclear] willing to
+                volunteered. If you aren’t, then<persName ref= "#obrien"> O’Brien’s</persName>— </u>
+            <u who="#dean"> That’s the thing: If you volunteer, it’s sort of like you’ve—Well, I, I can
+                appreciate the fact you want to go down and cleanse your name <unclear>[unclear]</unclear> willing to
                 do that anytime. But, however, the grand jury has charged me with nothing right now
-                [unclear]— </u>
-            <u who="ehrlichman">  I understand. Well, obviously, the angle would be: One can’t expect
+               <unclear> [unclear]</unclear>— </u>
+            <u who="#ehrlichman">  I understand. Well, obviously, the angle would be: One can’t expect
                 probity, fairness, and guarantees of, of rights before a committee of the, of the
                 Senate that does the kinds of things this committee’s done in the last couple of
                 days. My safe refuge is with the grand jury. </u>
-            <u who="dean">: Well, and the thing is, I really wonder if now is the time to volunteer that. </u>
-            <u who="ehrlichman">  Well, of course, that’s the question. That’s the basic question. And, I,
-                I gather you and O’Brien feel that it is not. </u>
-            <u who="dean"> : I think we ought to wait and see how—There’s always the chance I won’t be
+            <u who="#dean">: Well, and the thing is, I really wonder if now is the time to volunteer that. </u>
+            <u who="#ehrlichman">  Well, of course, that’s the question. That’s the basic question. And, I,
+                I gather you and <persName ref= "#obrien">O’Brien</persName> feel that it is not. </u>
+            <u who="#dean"> : I think we ought to wait and see how—There’s always the chance I won’t be
                 called. </u>
-            <u who="ehrlichman"> Yeah, I see. </u>
-            <u who="dean"> ‘Cause they’re working on about third-hand hearsay. </u>
-            <u who="ehrlichman">  But if you are, then, it’ll be too late. </u>
-            <u who="dean">  Uh [coughs]— </u>
-            <u who="ehrlichman">  They just won’t care. </u>
-            <u who="dean"> [Pause] That’s right, but they— </u>
-            <u who="ehrlichman">  The question is whether it’s worth the trade. </u>
-            <u who="dean"> That’s right. </u>
-            <u who="ehrlichman"> Yeah. </u>
-            <u who="dean">  The—And [unclear] how we go. </u>
-            <u who="ehrlichman"> Well, obviously, we’re not in the position [laughs] to say you
+            <u who="#ehrlichman"> Yeah, I see. </u>
+            <u who="#dean"> ‘Cause they’re working on about third-hand hearsay. </u>
+            <u who="#ehrlichman">  But if you are, then, it’ll be too late. </u>
+            <u who="#dean">  Uh [coughs]— </u>
+            <u who="#ehrlichman">  They just won’t care. </u>
+            <u who="#dean"> [Pause] That’s right, but they— </u>
+            <u who="#ehrlichman">  The question is whether it’s worth the trade. </u>
+            <u who="#dean"> That’s right. </u>
+            <u who="#ehrlichman"> Yeah. </u>
+            <u who="#dean">  The—And<unclear> [unclear] </unclear>how we go. </u>
+            <u who="#ehrlichman"> Well, obviously, we’re not in the position [laughs] to say you
                 volunteered, unless  you are. So, why don’t we sleep on it, see where we are in the morning. </u>
-            <u who="dean"> Dean: Ok. </u>
-            <u who="ehrlichman">  Ok, good. </u>
-            <u who="dean"> Bye-bye. </u>
-            <note resp="OE"> [End audio] </note>
+            <u who="#dean"> Dean: Ok. </u>
+            <u who="#ehrlichman">  Ok, good. </u>
+            <u who="#dean"> Bye-bye. </u>
+            <note resp="#OE"> [End audio] </note>
         </body>
     </text>
 </TEI>
