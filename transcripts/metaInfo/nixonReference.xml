@@ -63,7 +63,7 @@
                     <persName>Richard M. Nixon</persName>
                 </person> 
                 <person xml:id="kissinger"> <!-- mrp: Added kissinger because it was not listed -->
-                    <occupation></occupation>
+                    <occupation>Nixon's National Security Advisor and Secretary of State</occupation>
                     <persName>Henry Kissinger</persName>
                 </person>
                 <person xml:id="butterfield">
