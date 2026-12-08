@@ -1,7 +1,10 @@
+/* Google Font Imports */
+@import url('https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&family=Special+Elite&display=swap');
+
 body {
   max-width: 50rem;
   margin: 0 auto;
-  padding: 5px 2px 4px;
+  padding: 5px 10px 4px;
   font-family: Georgia, "Times New Roman", serif;
   font-size: 18px;
   line-height: 1.65;
@@ -20,7 +23,6 @@ h2 {
   font-size: 1.75rem;
   margin: 0 0 1rem;
   padding-bottom: 0.4rem;
-  border-bottom: 3px solid #1f4e79;
 }
 
 h3 {
@@ -28,10 +30,31 @@ h3 {
   margin: 2rem 0 0.5rem;
 }
 
+/* Brand Styling */
+.branding {
+  font-size: 30px;
+  font-family: "Special Elite", system-ui;
+  font-weight:400;
+
+}
+
+/* Nav Styling */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0px 10px;
+}
+
+.nav {
+  display: flex;
+  gap: 10px;
+}
+
 /* ---------- Links ---------- */
 a {
   color: #1f4e79;
-  text-underline-offset: 1px;
+  text-underline-offset: 2px;
 }
 
 a:hover,
@@ -47,6 +70,7 @@ a:focus {
 
 table {
   width: 100%;
+  table-layout: fixed;
   border-collapse: collapse;
   font-family: "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
@@ -60,6 +84,8 @@ th, td {
   text-align: left;
   vertical-align: top;
   border-bottom: 1px solid #d8d8d0;
+  overflow-wrap: break-word;
+  word-wrap: break-word;
 }
 
 th {
@@ -75,4 +101,34 @@ tr:nth-child(even) td {
 
 tr:hover td {
   background: #e9eef4;
+}
+
+/* Footer Styling */
+footer {
+  margin-top: 32px;
+  padding: 16px 0px;
+  border-top: 1px solid #d8d8d0;
+  text-align: center;
+  font-size: 14px;
+  display:flex;
+  justify-content:center;
+  align-content:center;
+  gap: 10rem;
+}
+
+footer div {
+  display:flex;
+  flex-direction:column;
+  gap: 5px;
+}
+
+footer .branding {
+  font-size: 25px;
+  padding-top: 10%;
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+footer .github {
+  font-size: 18px;
 }
