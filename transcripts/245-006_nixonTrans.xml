@@ -88,10 +88,10 @@
             <u who = "#kissinger">No, he hasn’t joined him, but he has almost the same program, except that he’s a 
             Catholic, so that—</u>
             <u who = "#nixon"> [Unclear]—</u>
-            <u who = "#kissinger"> —<persName ref = "#frei">Frei </persName>is now on the right-wing of his party. The left-wing of <persName ref="#frei">Frei’s</persName> party<unclear> [unclear]</unclear> is 
+            <u who = "#kissinger"> —<persName ref = "#frei">Frei</persName> is now on the right-wing of his party. The left-wing of <persName ref="#frei">Frei’s</persName> party<unclear> [unclear]</unclear> is 
             practically on the Allende-side. But, last year, when the State Department was trying to keep us 
             from joining his side—I don’t mean [Secretary of State] <persName ref="#rogers">Bill [Rogers]</persName>, because he was 
-            addressing this through <persName ref="meyer">Charlie Meyer</persName>—that time they were telling us if we could string Allende 
+            addressing this through <persName ref="#meyer">Charlie Meyer</persName>—that time they were telling us if we could string <persName ref="#allende">Allende </persName>
             along ‘til the provincial elections, they could knock him down then, because the economy would 
             be bad by then. </u>
             <u who = "#nixon"> Yeah. Incidentally, [I put down this argument] to give him a year. We’re still keeping our 
@@ -101,15 +101,15 @@
             <u who = "#kissinger"> In a way.</u>
             <u who = "#nixon">: Yeah. </u>
             <u who = "#kissinger"> But there’s no enthusiastic support. Are we doing enough? </u>
-           <note> Assistant Secretary of State for Inter-American Affairs, 1969-1973.</note>
+           <note>Assistant Secretary of State for Inter-American Affairs, 1969-1973.</note>
             <u who = "#nixon"> <unclear>[Unclear]</unclear>. </u>
             <u who = "#kissinger">They’re not getting any loans [through the Paris Club yet]. He’s played a masterful 
-            game, that Allende— </u>
+            game, that <persName ref="#allende">Allende</persName>— </u>
           <label type = "unknown"> <unclear>[Unclear exchange] </unclear></label>
             <u who = "#kissinger">: I—I don’t know. I can have my staff pull together all the [papers and recommend that 
             to the Committee]<unclear>[unclear]</unclear>— </u>
           <label type = "unknown"> <unclear> [Unclear exchange]</unclear> </label>
-            <u who = "#kissinger"> Because our people were almost as opposed to <persName>Alessandri</persName> as they were to<persName> Allende</persName>. </u>
+            <u who = "#kissinger"> Because our people were almost as opposed to <persName ref="#alessandri">Alessandri</persName> as they were to <persName ref="#allende">Allende</persName>. </u>
             <u who = "#nixon">Oh, sure. </u>
             <u who = "#kissinger"> And if the Soviets turned them— </u>
          <label type = "withdrawn"> WITHDRAWN ITEM
@@ -120,12 +120,12 @@
             END WITHDRAWN ITEM NO. 2
             245-006_Clip2
             (389k, 0:23)</label>
-            <u who = "#nixon"> Well, wasn’t that the guy—the ambassador [Korry]? </u>
+            <u who = "#nixon"> Well, wasn’t that the guy—<persName ref="#korry">the ambassador [Korry]</persName>? </u>
             <u who = "#kissinger"> That was [necessary at the time]—</u>
-            <u who = "#nixon"> Where’s the ambassador? Look, he was for Frei, wasn’t he? </u>
-            <u who = "#kissinger"> He was for Frei. </u>
+            <u who = "#nixon"> Where’s the ambassador? Look, he was for <persName ref="#frei">Frei</persName>, wasn’t he? </u>
+            <u who = "#kissinger"> He was for <persName ref="#frei">Frei</persName>. </u>
             <u who = "#nixon">: Well, I know. That’s why I never had any confidence in him. I—With all of his damn 
-            riding around, goddamnit, he was for Frei, because he’s, basically, a liberal Democrat. </u>
+            riding around, goddamnit, he was for <persName ref="#frei">Frei</persName>, because he’s, basically, a liberal Democrat. </u>
             <u who = "#kissinger"> He’s been—</u>
             <u who = "#nixon"> He’s still there? </u>
             <u who = "#kissinger">> He’s being pulled out. </u>
@@ -141,8 +141,8 @@
             <u who = "#nixon"> Maybe he’ll write a bestseller. </u>
             <u who = "#kissinger">He writes well.</u>
             <u who = "#nixon"> Well—Oh, right. I’ll say. All right, tell him you’ll give him another post. Tell— </u>
-         <u who = "#kissinger">   Kissinger: [Unclear]—</u>
-            <u who = "#nixon"> Tell Flanigan to find any post that he can, preferably one in Asia.5</u>
+         <u who = "#kissinger">[Unclear]—</u>
+            <u who = "#nixon"> Tell <persName ref="#flanigan">Flanigan</persName> to find any post that he can, preferably one in Asia.5</u>
         </body>
     </text>
 </TEI>

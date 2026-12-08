@@ -52,7 +52,7 @@
             […] 
             287-007_Clip1
             (1.3m, 1:18)</note>
-            <u who= "#nixon"> Do you mind if I take a tough line on <placeName>Chile?</placeName> </u>
+            <u who= "#nixon"> Do you mind if I take a tough line on <orgName ref="#govChile">Chile?</orgName> </u>
             <u who="#kissinger"> No. But, let me tell you: I saw the Chilean Foreign Minister at the embassy, and I 
             took a very tough line with him.</u>
             <u who= "#nixon"> Yeah. </u>

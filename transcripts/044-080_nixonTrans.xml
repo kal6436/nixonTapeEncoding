@@ -74,13 +74,14 @@
                 earlier. </u>
             <u who="#dean">  Well, what I was—I was talking to <persName ref = "#obrien">O’Brien</persName> about it a little bit further. </u>
             <u who="#ehrlichman">  Um-hmm? </u>
-            <u who="#dean">   And what it’ll do is open a open war pissing-match between Magruder, Mitchell
-                <unclear>[unclear]</unclear> Dean, and the White House. </u>
+            <u who="#dean">   And what it’ll do is open a open war pissing-match between <persName ref="#magruder">Magruder</persName>, 
+                <persName ref="#mitchell">Mitchell</persName>
+                <unclear>[unclear]</unclear> <persName ref="#dean">Dean</persName>, and the White House. </u>
             <u who="#ehrlichman">  [Laughs] </u>
             <u who="#dean"> The ultimate solution to this thing is—I mean, to, to deal with the problems
                 from [ex] post [facto], as well as— </u>
             <u who="#ehrlichman">  Um-hmm? </u>
-            <u who="#dean"> —anything pre-[ceding] is the argument <unclear>[unclear]</unclear> Mitchell’s unwilling to face,
+            <u who="#dean"> —anything pre-[ceding] is the argument <unclear>[unclear]</unclear> <persName ref="#mitchell">Mitchell</persName>’s unwilling to face,
                 if he has this lingering hope that he can pull this out. </u>
             <u who="#ehrlichman">  Um-hmm? </u>
             <u who="#dean"> And it occurred to me—I don’t know. Has, has the President ever talked this
@@ -90,12 +91,12 @@
                 the ultimate solution. </u>
 
             <u who="#ehrlichman"> : Well, my, my thought here is, is this: That regardless of what, you know,
-                his— Mitchell’s <unclear>[unclear; feral?]</unclear> mind is, that, sooner or later, you’re going to be
+                his— <persName ref="#mitchell">Mitchell</persName>’s <unclear>[unclear; feral?]</unclear> mind is, that, sooner or later, you’re going to be
                 subpoenaed to that grand jury. Maybe you don’t agree with that? </u>
             <u who="#dean"> : Well, that’s what <persName ref="#obrien">O’Brien</persName> is saying. That, maybe, it won’t happen. He’s
-                following pretty closely the tidbits that are coming out in the press on McCord. </u>
+                following pretty closely the tidbits that are coming out in the press on <persName ref="#mccord">McCord</persName>. </u>
             <u who="#ehrlichman">  Yeah? </u>
-            <u who="#dean"> McCord, apparently, and upon close reading, has said that he understood that
+            <u who="#dean"> <persName ref="#mccord">McCord</persName>, apparently, and upon close reading, has said that he understood that
           Liddy was going to a meeting <unclear>[unclear; in the Oval Office?]</unclear>. He would not just say
                 that he was at a meeting. </u>
             <u who="#ehrlichman"> : Um-hmm. </u>
@@ -103,7 +104,7 @@
             <u who="#ehrlichman"> Um-hmm? </u>
             <u who="#dean">  —any transcripts of that nature. </u>
             <u who="#ehrlichman">  Um-hmm. </u>
-            <u who="#dean">  The other thing I want to know: Did you—Were you aware of Weicker’s press
+            <u who="#dean">  The other thing I want to know: Did you—Were you aware of <persName ref="#weicker">Weicker</persName>’s press
                 conference? </u>
             <u who="#ehrlichman">  No. </u>
             <u who="#dean">  Ha! He’s supposed to go out and criticize the press for their leaks and
@@ -119,7 +120,7 @@
                 investigation— it’s a kind of a McCarthy-type style of thing— </u>
             <u who="#ehrlichman">  Well, yeah, because, you know, we had Kleindienst and then Gray get a
                 hold of him and say, “What evidence do you have?” And he says, “Oh, I was just
-                talking about the Segretti business.” </u>
+                talking about the <persName ref="#segretti">Segretti</persName> business.” </u>
             <u who="#dean">: Well, that’s his latest. </u>
             <u who="#ehrlichman"> Hmm. </u>
             <u who="#dean"> : It’s, and it’s—Apparently, it was not—you know, it did not infer <persName ref= "#dean">Dean</persName>. It was
