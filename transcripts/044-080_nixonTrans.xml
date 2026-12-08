@@ -69,7 +69,9 @@
             <u who="#ehrlichman">  Oh, well I, I would never suggest to you that if you went, you would
                 anything but say what’s true. </u>
             <u who="#dean">  I understand, I understand. But— </u>
-            <u who = "#unknown"><unclear> [Unclear exchange] </unclear></u>
+            <note>
+                <unclear> [Unclear exchange] </unclear>
+            </note>
             <u who="#ehrlichman">  Well, that was what I was trying to explore with you on the phone
                 earlier. </u>
             <u who="#dean">  Well, what I was—I was talking to <persName ref = "#obrien">O’Brien</persName> about it a little bit further. </u>
