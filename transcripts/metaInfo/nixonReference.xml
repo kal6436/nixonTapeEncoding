@@ -119,15 +119,15 @@
                     <occupation>Chief Domestic Advisor</occupation> <!--kal: unsure of more details, found in conv. 037-099 --><!--spb: Updated name and occupation-->
                     <persName>John Ehrlichman</persName>
                 </person>
-                <person xml:id="colson"> <!--spb:Updated occupation-->
+                <person xml:id="colson">
                     <occupation>White House Council</occupation>
                     <persName>Chuck Colson</persName>
                 </person>
-                <person xml:id="ervin"> <!--spb:updated occupation-->
+                <person xml:id="ervin"> 
                     <occupation>United States Senator</occupation>
                     <persName>Sam Ervin</persName>
                 </person>
-                <person xml:id="dodd"> <!--spb: Unsure-->
+                <person xml:id="dodd"> 
                     <occupation></occupation>
                     <persName></persName>
                 </person>
@@ -135,19 +135,19 @@
                     <occupation>Robert C. Brewster</occupation>
                     <persName>United States Ambassador to Ecuador</persName>
                 </person>
-                <person xml:id="mollenhoff"> <!--spb:updated occupation-->
+                <person xml:id="mollenhoff"> 
                     <occupation>White House Council</occupation>
                     <persName>Clark R. Mollenhoff</persName>
                 </person>
-                <person xml:id="hunt"> <!--spb:updated occupation-->
+                <person xml:id="hunt"> 
                     <occupation>CIA officer</occupation>
                     <persName>Howard Hunt</persName>
                 </person>
-                <person xml:id="waiter"> <!--spb:-->
+                <person xml:id="waiter"> 
                     <occupation>Waiter</occupation>
                 </person>
                 
-                <person xml:id="connally" > <!--spb: found in 303-009-->
+                <person xml:id="connally" >
                     <persName>John Connally</persName>
                     <occupation>Secretary of the Treasury</occupation>
                 </person>
@@ -163,7 +163,7 @@
                 </person>
                 
                 <person xml:id="bennett">
-                    <persName> Wallace F. Bennett </persName> <!--spb: found in 303-009-->
+                    <persName> Wallace F. Bennett </persName> 
                     <occupation>Senator    </occupation>
                 </person>
                 
@@ -252,7 +252,14 @@
                 </org>
                 
             </listOrg>
-
+        <listPlace> <!--spb:lmk what yall think of this for places-->
+            
+            <place xml:id="EU"> 
+               
+              <placeName>Europe</placeName>
+            </place>
+            
+        </listPlace>
 
         </body>
     </text>

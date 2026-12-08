@@ -53,7 +53,7 @@ basis. The time of a great United States multilateral interest…we aid without 
 that; that’s gone. That is utterly gone".</q> <persName ref="#nixon">Nixon</persName> also expressed his support for an amendment
 proposed by Senator <persName ref="#long">Russell Long</persName> (D-LA), which mandated that all U.S. aid to nations that
 expropriated American assets be cancelled (at the time, the Hickenlooper Amendment gave
-offending nations a six-month grace period to take “<q>appropriate steps… to discharge its
+offending nations a six-month grace period to take “<q who="#govUSA">appropriate steps… to discharge its
 obligations under international law”</q>).<note>2</note>
 Summarizing the foreign policy situation, <persName ref="#nixon">Nixon</persName> emphasized the need to continue the
 policy of triangular diplomacy, and “<q who="#nixon">to stand up in various parts of the world, and stand up very
@@ -71,7 +71,7 @@ program: “<q who="#connally">In a time of frustration and uncertainty and divi
 frequently, and more often than not, drive home a position and a feeling and a support—you
 arouse a support out of a negative position much quickly than you can out of an affirmative
 position.</q>”
-Ironically, <persName ref="#connally">Connally</persName> then advised <persName ref="#nixon">Nixon</persName> to run on a platform of “<q>change</q>”: “<q who="#connally">No point in
+Ironically, <persName ref="#connally">Connally</persName> then advised <persName ref="#nixon">Nixon</persName> to run on a platform of “<q who="#connally">change</q>”: “<q who="#connally">No point in
 you trying to defend what all is happening. No point in trying to run on your record, so to speak.
 You got to run in terms of how you’re going to change things. You’re going to kick the hell out of
 the <orgName ref="#govChile">Chileans</orgName>, or you’re going to, you’re going to denounce the <orgName ref="#UN">U.N</orgName>….</q>” <persName ref="#connally">Connally </persName>advised that
@@ -131,7 +131,7 @@ assets. <persName ref="#nixon">Nixon</persName> signed the bill into law on Marc
 <u who="#nixon"> As you know, presently, it is not mandatory; the expropriation <gap reason="unclear"/>. But, when we
 come down to it, it seems to me that we are at one of those rather critical points where, where, on
 the one side—Well, let’s separate—let’s sort out the problems. First, there is the much bigger
-game we’ve got to play. We’ve got to play the game with the <orgName xml:base="#govUSSR">Soviet</orgName>, and the game with the
+game we’ve got to play. We’ve got to play the game with the <orgName ref="#govUSSR">Soviet</orgName>, and the game with the
 <orgName ref="#govChina">Chinese</orgName>, for reasons that those who favor our going don’t really understand, and those who
 oppose it don’t understand. We’ve got to play one, because it irritates the hell out of the other.
 And it allows us to open the game up with the <orgName ref="#govJapan">Japanese</orgName>, and open up the game with a helluva lot
@@ -146,7 +146,7 @@ around in an effective way. Now, this, however, having stated that position, we�
 that you have the international clique—</u>
             <u who="#connally">That’s right.</u>
             <u who="#nixon">—the <orgName ref="#press">press</orgName>, and the rest, who are giving us hell now, because of the—They say, “<q who="#press">Well, 
-look, maybe’s there’s going to be a depression in Europe<!--add europe to ref, location not org-->, and we will have caused it. And we
+look, maybe’s there’s going to be a depression in <placeName ref="#EU">Europe</placeName><!--add europe to ref, location not org-->, and we will have caused it. And we
 ought to get busy and immediately work out this monetary situation and go back to something
 <gap reason="unclear"/> where we take great responsibilities.</q>” And we—our concern, always—Well, we tend to
 put the blame on the United States for everything that goes wrong everyplace in the world.
