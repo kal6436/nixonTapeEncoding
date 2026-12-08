@@ -35,8 +35,8 @@
             <note resp="#OE" place="top"><label type="convo">Conversation No 303-009</label>
    <date when="1971-10-16">October 26, 1971</date>
 <time>2:49 - 5:55 p.m.</time>
-<location><placeName>Executive Office Building</placeName></location>
-<label type="participants">Participants: Nixon and Connally </label></note>
+<location><placeName ref="#EOB">Executive Office Building</placeName></location>
+<label type="participants">Participants: <persName ref="#nixon">Nixon</persName> and <persName ref="#connally">Connally</persName> </label></note>
             
             
 <note type="head" resp="#OE"><persName ref="#nixon">Nixon’s</persName> anger at nations that expropriated U.S. businesses often boiled over. <q who="#nixon">"I think we
@@ -146,13 +146,13 @@ around in an effective way. Now, this, however, having stated that position, we�
 that you have the international clique—</u>
             <u who="#connally">That’s right.</u>
             <u who="#nixon">—the <orgName ref="#press">press</orgName>, and the rest, who are giving us hell now, because of the—They say, “<q who="#press">Well, 
-look, maybe’s there’s going to be a depression in <placeName ref="#EU">Europe</placeName><!--add europe to ref, location not org-->, and we will have caused it. And we
+look, maybe’s there’s going to be a depression in <placeName ref="#EU">Europe</placeName><!---->, and we will have caused it. And we
 ought to get busy and immediately work out this monetary situation and go back to something
 <gap reason="unclear"/> where we take great responsibilities.</q>” And we—our concern, always—Well, we tend to
 put the blame on the United States for everything that goes wrong everyplace in the world.
 <vocal><desc>[Sighs]</desc></vocal> Somewhere in between there, there’s a—there may be nothing in between, but currently,
 there’s got be an answer. But I think—I think that, in the context of what we have to discuss now,
-that domestically the American people very much want the United States to stand up for its
+that domestically the American people very much want the <orgName ref="#govUSA">United States</orgName> to stand up for its
 interests around the world. Second, the American people are fed to the teeth with international
 institutions, too; with multilateral organizations; political organizations like the <orgName ref="#UN">U.N.</orgName>; and
 multilateral—multilateral finance organizations. And third, the American people not only want us
@@ -169,10 +169,10 @@ much quickly than you can out of, out of an affirmative position.</u>
             <u who="#nixon">Um-hmm.</u>
             <u who="#connally"> No point in you trying to defend what all is happening. No point in trying to run on
 your record, so to speak. You got to run in terms of how you’re going to change things. You’re
-going to kick the hell out of the Chileans, or you’re going to denounce, uh, the <orgName ref="#UN">U.N.</orgName>, or—You
+going to kick the hell out of the <orgName ref="#govChile">Chileans</orgName>, or you’re going to denounce, uh, the <orgName ref="#UN">U.N.</orgName>, or—You
 got to get you some real enemies, here.</u>
             <u who="#nixon">Haven’t I?</u>
-            <u who="#connally"> China you can’t have; Russia you can’t have; ‘cause they’re not your enemies.
+            <u who="#connally"> <orgName ref="#govChina">China</orgName> you can’t have; <orgName ref="#govUSSR">Russia</orgName> you can’t have; ‘cause they’re not your enemies.
 Communism ought not to be your battle.</u>
             <u who="#nixon"> Not at this point.</u>
             <u who="#connally"> Not at this point. And that’s going to be true for most of next year.</u>

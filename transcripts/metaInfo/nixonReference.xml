@@ -259,6 +259,8 @@
               <placeName>Europe</placeName>
             </place>
             
+           <place xml:id="EOB"> 
+            <placeName>Executive Office Building</placeName></place>
         </listPlace>
 
         </body>
