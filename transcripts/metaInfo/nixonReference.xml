@@ -61,40 +61,48 @@
                 <person xml:id="nixon">
                     <occupation>President</occupation>
                     <persName>Richard M. Nixon</persName>
+                    <ref target="https://en.wikipedia.org/wiki/Richard_Nixon">Wikipedia: Richard Nixon</ref>
                 </person> 
                 <person xml:id="kissinger"> <!-- mrp: Added kissinger because it was not listed -->
                     <occupation>Nixon's National Security Advisor and Secretary of State</occupation>
                     <persName>Henry Kissinger</persName>
+                    <ref target="https://en.wikipedia.org/wiki/Henry_Kissinger#">Wikipedia: Henry Kissingers </ref> <!---->
                 </person>
                 <person xml:id="butterfield">
                     <occupation>Assistant to the President </occupation>
                     <persName>Alexander P. Butterfield</persName>
+                    <ref target="https://www.nixonlibrary.gov/finding-aids/alexander-p-butterfield-white-house-special-files-staff-member-and-office-files">Butterfields page in the Nixon Library</ref>
                 </person>
                 <person xml:id="haldeman">
                     <!--kal: fixed the incorrect spelling here -->
                     <occupation>Chief of Staff</occupation>
                     <persName>H.R. Haldeman</persName>
+                    <ref target="https://en.wikipedia.org/wiki/H._R._Haldeman">Wikipedia: H.R "Bob" Haldemans </ref>
                 </person>
                 <person xml:id="taylor">
                     <occupation>Secret Service special agent in charge of the White House details
                         for Presidents Johnson and Nixon</occupation>
                     <persName>Robert H. Taylor</persName>
+                    <ref target="https://www.upi.com/Archives/1981/03/13/Robert-H-Taylor-a-retired-Secret-Service-agent-who/2675353307600/">Robert Taylors obituary from the UPI Archives</ref>
                 </person>
                 <person xml:id="ziegler">
                     <occupation>Press Secretary</occupation>
                     <persName>Ronald L. Ziegler</persName>
+                    <ref target="https://en.wikipedia.org/wiki/Ron_Ziegler">Wikipedia: Ron Ziegler</ref>
                 </person>
-                <person xml:id="operator">
+                <person xml:id="operator"> 
                     <occupation>Operator</occupation>
                 </person>
                 <person xml:id="anderson">
                     <occupation>Journalist</occupation> <!--kal: unsure --> <!--spb:updated occupation-->
                     <persName>Jackson Anderson</persName>
+                    <ref target="https://en.wikipedia.org/wiki/Jack_Anderson_(columnist)">Wikipedia: Jackson Anderson</ref>
                 </person>
                 <person xml:id="ervin">
                     <persName>Sam Ervin</persName>
                     <occupation>Chair of the Senate Select Committee to Investigate Campaign Practices (known as the "Senate Watergate Committee")
                         investigating the Nixon administration.</occupation>
+                    <ref target ="https://en.wikipedia.org/wiki/Sam_Ervin"> Wikipedia: Sam Ervin</ref>
                 </person>
                 <person xml:id="gray">
                     <persName>Louis Patrick Gray</persName>
@@ -105,6 +113,7 @@
                     <persName>Howard Baker</persName>
                     <occupation>Republican who served on the Senate Watergate Committee investigating the Nixon administration. Famously asked, 
                     "What did the president know, and when did he know it"</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/Howard_Baker">Wikipedia: Howard Baker</ref>
                 </person>
                 <person xml:id="weicker">
                     <persName>Lowell Weicker</persName>
@@ -114,34 +123,41 @@
                 <person xml:id="kleindeinst">
                     <persName>Richard Kleindeinst</persName>
                     <occupation>Nixon's Attorney General involved in the Watergate cover-up.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/Richard_Kleindienst">Wikipedia: Richard Kleindeinst</ref>
                 </person>
                 <!--kal: Found a Korry in 022-006 and need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="korry">
                     <occupation>American Diplomat</occupation>
                     <persName> Edward M. Korry</persName>
+                    <ref target="https://en.wikipedia.org/wiki/Edward_M._Korry">Wikipedia: Edward M. Korry</ref>
                 </person>
                 <!--kal: Found an Allende in 022-006, need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="allende">
                     <occupation>President of Chile, won the presidency in a coup d'etat in 1970</occupation>
                     <persName>Salvadore Allende</persName>
+                    <ref target="https://en.wikipedia.org/wiki/Salvador_Allende">Wikipedia: Salvadore Allende</ref>
                 </person>
                 <person xml:id="alessandri">
                     <persName>Jorge Alessandri Rodríguez</persName>
                     <occupation>losing conservative candidate for presidency of Chile in 1970, backed by Nixon admininstration. Previously
                     president of Chile from 1958–1964.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/Jorge_Alessandri">Wikipedia: Jorge Alessandri</ref>
                 </person>
                 <person xml:id="frei">
                     <persName>Eduardo Frei Montalva</persName>
                     <occupation>President of Chile from 1964 to 1970, not eligible for re-election in 1970.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/Eduardo_Frei_Montalva">Wikipedia: Eduardo Frei Montalva</ref>
                 </person>
                 <person xml:id="meyer">
                     <persName>Charles A. Meyer</persName>
                     <occupation>Appointed by Presidents Eisenhower and Nixon to advisory posts on Latin America, and Nixon's 
                         Assistant Secretary of State for Inter-American Affairs. Previously a representative of the department store Sears in Latin America.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/Charles_A._Meyer">Wikipedia: Charles A. Meyer</ref>
                 </person>
                 <person xml:id="flanigan">
                     <persName>Peter Flanigan</persName>
                     <occupation>US investment banker, aided and fundraised for Richard Nixon.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/Peter_Flanigan">Wikipedia: Peter Flanigan</ref>
                 </person>
                 <person xml:id="mccord">
                     <persName>James Walter McCord, Jr.</persName>
