@@ -261,6 +261,24 @@
                     <ref target="https://en.wikipedia.org/wiki/John_F._Kennedy">Wikipedia: John F. Kennedy</ref> 
                 </person>    
                 
+                <person xml:id="mccracken" > <!--mrp: added mccracken. Found in 450-010-->
+                    <persName>Paul McCracken</persName>
+                    <occupation>Chairman of President Nixon's Council of Economic Advisers</occupation> 
+                    <ref target="https://en.wikipedia.org/wiki/Paul_McCracken_(economist)">Wikipedia: Paul McCracken</ref> 
+                </person>    
+                
+                <person xml:id="ldt" > <!--mrp: added Le Duc Tho. Found in 388-017-->
+                    <persName>Le Duc Tho</persName>
+                    <occupation>Negotiated ceasefire with vietnam in 1973</occupation> 
+                    <ref target="https://www.nobelprize.org/prizes/peace/1973/tho/facts/">Nobel Prize: Le Duc Tho</ref> 
+                </person>    
+                
+                <person xml:id="thieu" > <!--mrp: Nguyen Van Thieu. Found in 388-017-->
+                    <persName>Nguyen Van Thieu</persName>
+                    <occupation>During Nixon era, he is the President of South Vietnam</occupation> 
+                    <ref target="https://www.history.com/this-day-in-history/january-5/nixon-threatens-president-thieu">History.com: President Nixon Threathens President Thieu</ref> 
+                </person>
+                
                 <person xml:id="long">
                     <persName> RusselL B. Long </persName> <!--spb: found in 303-009-->
                     <occupation>Chair of Senate Finance Committee</occupation>
