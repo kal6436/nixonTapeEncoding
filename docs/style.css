@@ -4,25 +4,28 @@
 body {
   max-width: 50rem;
   margin: 0 auto;
-  padding: 5px 10px 4px;
-  font-family: Georgia, "Times New Roman", serif;
+  padding-top: 5px;
+  font-family: "Solway";
   font-size: 18px;
-  line-height: 1.65;
-  color: #222;
-  background: #fafaf7;
+  line-height: 1.40;
+  color: #323232;
+  background: linear-gradient(200deg, rgba(255,0,0,0), #ebebeb);
+  background-image: url('images/paperTexture.png');
 }
 
 /* ---------- Headings ---------- */
 h1, h2, h3 {
-  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-family: "Solway";
   line-height: 1.25;
-  color: #1f4e79;
+  color: #0f0f0f;
 }
 
 h2 {
   font-size: 1.75rem;
   margin: 0 0 1rem;
   padding-bottom: 0.4rem;
+  border-bottom: 2px solid #c1c1c1;
+
 }
 
 h3 {
@@ -32,10 +35,14 @@ h3 {
 
 /* Brand Styling */
 .branding {
-  font-size: 30px;
+  font-size: 40px;
   font-family: "Special Elite", system-ui;
   font-weight:400;
+}
 
+hr {
+  width:100%;
+  border-top: 3px solid #0f0f0f;
 }
 
 /* Nav Styling */
@@ -43,24 +50,158 @@ nav {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-direction:column;
   padding: 10px 0px 10px;
 }
 
 .nav {
   display: flex;
-  gap: 10px;
+  gap: 20px;
 }
+
+.content {
+  border-top: 3px solid #0f0f0f;
+  padding: 20px 20px 40px;
+}
+
+/* Intro Section Styling */
+.intro {
+  display: flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items: center;
+}
+
+.intro img {
+  max-width: 200px;
+}
+
+.intro .emphasis {
+  font-weight: bold;
+  font-size: 30px;
+  font-family: "Special Elite", system-ui;
+  border-bottom: 2px solid #ddd;
+
+}
+
+.intro p {
+  display: flex;
+  flex-direction:column;
+  align-items:center;
+}
+
+.imgLeft {
+  display:flex;
+  flex-direction: row;
+  gap: 10px;
+  align-items:center;
+}
+
+.textBlock {
+  border-top: 2px solid #ddd;
+}
+
+.imgLeft img {
+  width: 250px;
+}
+
+button {
+  font-size: 20px;
+  background-color: #3c3c3c;
+  cursor: pointer;
+  font-weight: 600;
+  border: none;
+  padding: 12px 50px;
+  border-radius: 5px;
+}
+
+button a {
+  color: #ebebeb;
+}
+
+button:hover a{
+  color: #c0d0ff;
+}
+
+button:active {
+  transform: scale(0.95);
+}
+
+/* About Styling */
+.teamName {
+  font-weight: bold;
+  font-size: 20px;
+  word-spacing: 2px;
+  position: relative;
+  display: inline-block;
+  z-index:1;
+  padding:0 6px;
+}
+
+.teamName::before {
+  content: '';
+  position:absolute;
+  inset: 0;
+  background-color: #d7d7d7;
+  transform:skewX(-10deg);
+  z-index: -1;
+}
+
+ul {
+  list-style: none;
+}
+
+pre {
+  background-color:#fafafa;
+  border: 1px solid #ddd;
+  padding: 12px;
+  overflow-x:auto;
+}
+
+code {
+  color:#333;
+}
+
+code .attribute {
+  color: #ce952c;
+}
+
+code .attValue {
+  color: #df5c1a;
+}
+
+.about h2{
+  padding-top: 40px;
+}
+
+.about img {
+  width: 100%;
+}
+
+/* Social Media Icons */
+.fa {
+  padding: 20px;
+  font-size: 20px;
+  width: 50px;
+}
+
+.fa:hover {
+  opacity: 0.7;
+}
+
+
 
 /* ---------- Links ---------- */
 a {
-  color: #1f4e79;
-  text-underline-offset: 2px;
+  color: #3452b3;
+  text-decoration: none;
 }
 
 a:hover,
 a:focus {
-  color: #0d2a47;
+  color: #1e8bda;
   text-decoration-thickness: 2px;
+  text-decoration: underline;
 }
 
 /* ---------- Table of contents ---------- */
@@ -107,13 +248,19 @@ tr:hover td {
 footer {
   margin-top: 32px;
   padding: 16px 0px;
-  border-top: 1px solid #d8d8d0;
+  border-top: 3px solid #0f0f0f;
   text-align: center;
   font-size: 14px;
   display:flex;
   justify-content:center;
   align-content:center;
   gap: 10rem;
+  background-color:#323232;
+  color:#d7d7d7;
+}
+
+footer a {
+  color:#c0d0ff;
 }
 
 footer div {
@@ -131,4 +278,21 @@ footer .branding {
 
 footer .github {
   font-size: 18px;
+}
+
+footer .highlight {
+  color:#0f0f0f;
+  position: relative;
+  display: inline-block;
+  z-index:1;
+  padding:0 6px;
+}
+
+footer .highlight::before {
+  content: '';
+  position:absolute;
+  inset: 0;
+  background-color: #d7d7d7;
+  transform:skewX(-10deg);
+  z-index: -1;
 }
