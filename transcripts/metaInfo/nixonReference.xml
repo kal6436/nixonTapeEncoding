@@ -127,7 +127,7 @@
                 </person>
                 <!--kal: Found a Korry in 022-006 and need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="korry">
-                    <occupation>American Diplomat</occupation>
+                    <occupation>American Diplomat. Appointed US Ambassador to Ethiopia in 1963 by President John F. Kennedy. Also served as Ambassador to Chile in 1967-1971. </occupation> <!-- mrp: added more to korry's occupation -->
                     <persName> Edward M. Korry</persName>
                     <ref target="https://en.wikipedia.org/wiki/Edward_M._Korry">Wikipedia: Edward M. Korry</ref>
                 </person>
@@ -242,12 +242,24 @@
                 <person xml:id="waiter"> 
                     <occupation>Waiter</occupation>
                 </person>
+                <person xml:id="buckley">
+                    <persName>William F. Buckley</persName>
+                    <occupation>Founder of the conservative journal, <title level="j">The National Review</title> in 1955 and host of the conservative talk show <title level="j">The Firing Line</title>, 
+                    but also a critic of Richard Nixon.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/William_F._Buckley_Jr.">Wikipedia: William F. Buckley</ref> 
+                </person>
                 
                 <person xml:id="connally" >
                     <persName>John Connally</persName>
                     <occupation>Secretary of the Treasury</occupation>
                     <ref target="https://en.wikipedia.org/wiki/John_Connally">Wikipedia: John Connally</ref>
-                </person>
+                </person> 
+                
+                <person xml:id="jfk" > <!--mrp: added jfk. Found in 313-021-->
+                    <persName>John F. Kennedy</persName>
+                    <occupation>35th President of the USA to 1961-1963 </occupation> 
+                    <ref target="https://en.wikipedia.org/wiki/John_F._Kennedy">Wikipedia: John F. Kennedy</ref> 
+                </person>    
                 
                 <person xml:id="long">
                     <persName> RusselL B. Long </persName> <!--spb: found in 303-009-->
