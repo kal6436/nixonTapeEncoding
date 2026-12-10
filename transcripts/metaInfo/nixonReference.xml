@@ -289,26 +289,49 @@
                     <occupation>Chair of the Democratic National Committee. His office was the target of the Watergate break-in.</occupation>
                     <ref target="https://en.wikipedia.org/wiki/Larry_O%27Brien">Wikipedia: Larry O'Brien</ref>
                 </person>
+                
+                <person xml:id="buckley">
+                    <persName>Bill Buckley</persName>
+                    <occupation>Influential conservative writer, journalist</occupation>
+                    <ref target="https://www.nixonfoundation.org/2008/02/buckley-nixon-and-mao-1972/"></ref>
+                </person>
+                
+                <person xml:id="kennedy">
+                    <persName>John F. Kennedy</persName> <!--spb:found 313-021, unsure if its John-->
+                </person>
+                
+                <person xml:id="stevenson">
+                    <persName>Adlai Stevenson II</persName> 
+                    <ref target="https://en.wikipedia.org/wiki/Adlai_Stevenson_II">Wikipedia: Adlai Stevenson II</ref>
+                </person>
+                
             </listPerson>
             <listOrg>
                 <org xml:id="USSS">
                     <!--kal: will need to figure out the xml:id="" for this org-->
                     <orgName>The United States Secret Service</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/United_States_Secret_Service">Wikipedia: United States Secret Service
+                    </ref>
                 </org>
                 <org xml:id="CIA">
                     <orgName> Central Intelligence Agency </orgName>
+                    <ref target="https://en.wikipedia.org/wiki/Central_Intelligence_Agency">Wikipedia: Central Intelligence Agency</ref>
                 </org>
                 <org xml:id="ITT">
                     <orgName>International Telephone &amp; Telegraph (IT&amp;T) Company</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/ITT_Inc.#1972_Republican_National_Convention">Wikipedia: ITT Inc.</ref>
                 </org>
                 <org xml:id="FBI">
                     <orgName>Federal Bureau of Investigation</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/Federal_Bureau_of_Investigation">Wikipedia: Federal Bureau of Investigation</ref>
                 </org>
                 <org xml:id="ervinecomittee">
                     <orgName>Ervin Committee</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/United_States_Senate_Watergate_Committee">Wikipedia: United States Senate Watergate Committee     </ref>
                 </org>
             <org  xml:id="UN">
                     <orgName>United Nations</orgName>
+                <ref target="https://history.state.gov/historicaldocuments/frus1969-76v01/d78"> Address by Nixon to U.N.    </ref>
                 </org>
             <org xml:id="press">
                 <orgName>The Press</orgName>
@@ -328,9 +351,11 @@
                 </org>
                 <org xml:id="cttc">
                     <orgName>Chilean Telephone and Telegraph Company</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/Telecommunications_in_Chile">Wikipedia: Telecommunications in Chile    </ref>
                 </org>
                 <org xml:id="NYT">
                     <orgName>New York Times</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/The_New_York_Times">Wikipedia: The New York Times     </ref>
                 </org>
                 <org xml:id="govChina">
                     <orgName>Peoples Republic of China</orgName>
@@ -351,13 +376,48 @@
                 <org xml:id="OAS">
                     <orgName>Organization of 
                         American Statest</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/Organization_of_American_States">Wikipedia: Organization of American States     </ref>
                 </org>
                 
                 <org xml:id="stateDEPT">
                     <orgName>department of state</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/United_States_Department_of_State">Wikipedia: United States Department of State     </ref>
                 </org>
                 
+                <org>
+                    <orgName xml:id="nixAd">Nixon Administration</orgName>
+                    <ref target="https://millercenter.org/president/nixon/richard-nixon-administration">Miller Center: Richard Nixon - Administration </ref>
+                </org>
+                <org>
+                    <orgName xml:id="HEW"> Department of Health, Education, and Welfare</orgName>
+                    <ref target="https://simple.wikipedia.org/wiki/United_States_Department_of_Health,_Education,_and_Welfare">Wikipedia: United States Department of Health, Education, and Welfare</ref>
+                </org>
+                
+                <org>
+                    <orgName xml:id="com40">40 Committee</orgName>
+                    <ref target="https://www.cia.gov/readingroom/docs/CIA-RDP09T00207R001000020065-2.pdf">Washington Star: Inside the '40 Committee'</ref>
+                </org>
+                
+                <org xml:id="USIA">
+                    <orgName>United States Information Agency advisory</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/United_States_Information_Agency">Wikipedia: United States Information Agency</ref>
+                </org>
+                
+                <org xml:id="natRev">
+                    <orgName>National review</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/National_Review">Wikipedia: National Review</ref>
+                </org>
+                
+                <org xml:id="look">
+                    <orgName>LOOK magazine</orgName>
+                    <ref target="https://en.wikipedia.org/wiki/Look_(American_magazine)">Wikipedia: Look (American magazine)</ref>
+                </org>
+                
+                
+                
             </listOrg>
+            
+            
         <listPlace> <!--spb:lmk what yall think of this for places-->
             
             <place xml:id="EU"> 
@@ -367,6 +427,7 @@
             
            <place xml:id="EOB"> 
             <placeName>Executive Office Building</placeName></place>
+            
         </listPlace>
 
         </body>

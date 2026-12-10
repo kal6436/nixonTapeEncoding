@@ -36,7 +36,7 @@
    <date when="1971-10-16">October 26, 1971</date>
 <time>2:49 - 5:55 p.m.</time>
 <location><placeName ref="#EOB">Executive Office Building</placeName></location>
-<label type="participants">Participants: <persName ref="#nixon">Nixon</persName> and <persName ref="#connally">Connally</persName> </label></note>
+<label type="participants">Participants: Nixon and Connally </label></note>
             
             
 <note type="head" resp="#OE"><persName ref="#nixon">Nixon’s</persName> anger at nations that expropriated U.S. businesses often boiled over. <q who="#nixon">"I think we
@@ -62,7 +62,7 @@ vote like this [on <orgName ref="#govTaiwan">Taiwan’s</orgName> expulsion from
 goddamn stinkin’ Africans…to come with us, we’ve got to find ways where the <orgName ref="#govUSA">United States</orgName> can,
 frankly, throw its weight around in an effective way.</q>” <persName ref="#nixon">Nixon</persName> calculated that such a message
 would resonate with the American public, which wanted the <orgName ref="#govUSA">government</orgName> to “<q who="#nixon">follow policies that</q>
-<note>1 <persName ref="#frankel">Max Frankel</persName>, “End of China’s Isolation,” <orgName ref="#NYT">New York Times</orgName> (26 October 26, 1971), 1.
+    <note>1 <persName ref="#frankel">Max Frankel</persName>, “End of China’s Isolation,” <orgName ref="#NYT">New York Times</orgName> (<date when="1971-10-26">26 October 26, 1971</date>), 1.
 2 22 USC 2370.
 2</note>
 <q who="#nixon">keep us from getting kicked around, policies that will look after our selfish interests as against
@@ -84,12 +84,12 @@ convert out of <persName ref="#rogers">Rogers</persName> is this damn thing here
 were—we were calling on all these countries. He met with 25 foreign ministers and heads-of-
 government at the <orgName ref="#UN">U.N</orgName>. over the past few weeks. He said he was now convinced that our plan,
 our program, of going forward with supporting multilateral financing agencies was not in the
-interest of the United States.</u>
+interest of the <orgName ref="#govUSA">United States</orgName>.</u>
 <u who ="#connally"> Yeah.</u>
 <u who="#nixon"> He said, “<q who="#rogers">We do not have any stroke with these people.</q>” He said, “<q who="#rogers">They don’t give us
 any credit when they get money from them.</q>” And he says, “<q who="#rogers">For example, the <orgName ref="#govChina">Chinese</orgName>—the
 Communists, for example, and the goddamned <orgName ref="#govFrance">French</orgName>, who are working against us—they played
-off <persName ref="#tung">Mao Tse-tung</persName>; the French were lousy as hell—but they would come in with some pipsqueak,
+off <persName ref="#tung">Mao Tse-tung</persName>; the <orgName ref="#govFrance">French</orgName> were lousy as hell—but they would come in with some pipsqueak,
 little, you know, a tinhorn program, and these countries would think they’d be getting something
 from them. And when they get it from the international organization, where we furnish half the
 money, they didn’t they were getting anything from us.</q>” Now, this was <persName ref="#rogers">Rogers</persName> talking. But, by
