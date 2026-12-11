@@ -58,190 +58,255 @@
 
 
             <listPerson type="transcripts">
+                
                 <person xml:id="nixon">
                     <occupation>President</occupation>
                     <persName>Richard M. Nixon</persName>
+                    <note>37th president of the united states, he served from 1969 to 1974. 
+                        His presidency was ultimately dominated bu the Watergate scandal. </note>
                     <ref target="https://en.wikipedia.org/wiki/Richard_Nixon">Wikipedia: Richard Nixon</ref>
                 </person> 
+                
                 <person xml:id="kissinger"> <!-- mrp: Added kissinger because it was not listed -->
                     <occupation>Nixon's National Security Advisor and Secretary of State</occupation>
-                    <persName>Henry Kissinger</persName>
+                    <persName>Henry Kissinger</persName>                 
+                    <note> He was the Secretary of State under Presidents nixon and Ford. He serves as the Secretary of State from 1973-1977.</note>
                     <ref target="https://en.wikipedia.org/wiki/Henry_Kissinger#">Wikipedia: Henry Kissingers </ref> <!---->
                 </person>
+                
                 <person xml:id="butterfield">
                     <occupation>Assistant to the President </occupation>
                     <persName>Alexander P. Butterfield</persName>
+                    <note>Serving from 1969-1974, He joined the administration after a 20 year U.S. 
+                        Air Force career and was responsible for managing the Oval Offices recording system</note>
                     <ref target="https://www.nixonlibrary.gov/finding-aids/alexander-p-butterfield-white-house-special-files-staff-member-and-office-files">Butterfields page in the Nixon Library</ref>
                 </person>
+                
                 <person xml:id="haldeman">
                     <!--kal: fixed the incorrect spelling here -->
                     <occupation>Chief of Staff</occupation>
                     <persName>H.R. Haldeman</persName>
+                    <note>American political aide and businessman, best known as White House Chief of Staff to President Richard Nixon. </note>
                     <ref target="https://en.wikipedia.org/wiki/H._R._Haldeman">Wikipedia: H.R "Bob" Haldemans </ref>
                 </person>
+                
                 <person xml:id="taylor">
                     <occupation>Secret Service special agent in charge of the White House details
                         for Presidents Johnson and Nixon</occupation>
                     <persName>Robert H. Taylor</persName>
+                    <note>Robert H. Taylor was a retired U.S. Secret Service agent who served as White House details for Presidents Johnson and Nixon</note>
+                    <note></note>
                     <ref target="https://www.upi.com/Archives/1981/03/13/Robert-H-Taylor-a-retired-Secret-Service-agent-who/2675353307600/">Robert Taylors obituary from the UPI Archives</ref>
-                </person>
+             </person>
+                
                 <person xml:id="ziegler">
                     <occupation>Press Secretary</occupation>
                     <persName>Ronald L. Ziegler</persName>
+                    <note>13th White House Press Secretary in the United States, serving under President Richard Nixon 1969-1974</note>
                     <ref target="https://en.wikipedia.org/wiki/Ron_Ziegler">Wikipedia: Ron Ziegler</ref>
                 </person>
+                
                 <person xml:id="operator"> 
                     <occupation>Operator</occupation>
                 </person>
+                
                 <person xml:id="anderson">
                     <occupation>Journalist</occupation> <!--kal: unsure --> <!--spb:updated occupation-->
                     <persName>Jackson Anderson</persName>
                     <ref target="https://en.wikipedia.org/wiki/Jack_Anderson_(columnist)">Wikipedia: Jackson Anderson</ref>
                 </person>
+                
                 <person xml:id="ervin">
                     <persName>Sam Ervin</persName>
                     <occupation>Chair of the Senate Select Committee to Investigate Campaign Practices (known as the "Senate Watergate Committee")
                         investigating the Nixon administration.</occupation>
+                    <note>Sam Ervin was a U.S. Senator from North Carolina best known for chairing the Senate’s Watergate Committee, which investigated President Richard Nixon’s administration and ultimately helped lead to Nixon’s resignation.</note>
                     <ref target ="https://en.wikipedia.org/wiki/Sam_Ervin"> Wikipedia: Sam Ervin</ref>
                 </person>
+                
                 <person xml:id="gray">
                     <persName>Louis Patrick Gray</persName>
                     <occupation>Acting director of the FBI from 1972–1973.</occupation>
+                    <note>American lawyer, U.S. Navy officer, and Acting Director of the Federal Bureau of Investigation (FBI) from May 3, 1972, to April 27, 1973, during the height of the Watergate scandal</note>
                     <ref target="https://en.wikipedia.org/wiki/L._Patrick_Gray">Wikipedia: L. Patrick Gray</ref>
                 </person>
+              
                 <person xml:id="baker">
                     <persName>Howard Baker</persName>
                     <occupation>Republican who served on the Senate Watergate Committee investigating the Nixon administration. Famously asked, 
                     "What did the president know, and when did he know it"</occupation>
+                    <note>Republican U.S. Senator from Tennessee and one of the most prominent figures in the Watergate investigation,</note>
                     <ref target="https://en.wikipedia.org/wiki/Howard_Baker">Wikipedia: Howard Baker</ref>
                 </person>
+                
                 <person xml:id="weicker">
                     <persName>Lowell Weicker</persName>
                     <occupation>Republican Senator from Connecticut, vocal critic of Nixon. Served with Howard Baker on the senate committee investigating Nixon.</occupation>
+                    <note>85th Governor of Connecticut.He is best remembered for being one of the first Republican members of Congress to publicly criticize President Richard Nixon’s role in the Watergate scandal.</note>
                     <ref target="https://www.nytimes.com/2023/06/28/us/politics/lowell-weicker-dead.html">NYT obituary for Lowell Weicker</ref>
                 </person>
+                
                 <person xml:id="kleindeinst">
                     <persName>Richard Kleindeinst</persName>
                     <occupation>Nixon's Attorney General involved in the Watergate cover-up.</occupation>
+                    <note>68th United States Attorney General under President Richard Nixon, serving from June 1972 until his resignation in April 1973</note>
                     <ref target="https://en.wikipedia.org/wiki/Richard_Kleindienst">Wikipedia: Richard Kleindeinst</ref>
                 </person>
+                
                 <!--kal: Found a Korry in 022-006 and need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="korry">
                     <occupation>American Diplomat. Appointed US Ambassador to Ethiopia in 1963 by President John F. Kennedy. Also served as Ambassador to Chile in 1967-1971. </occupation> <!-- mrp: added more to korry's occupation -->
                     <persName> Edward M. Korry</persName>
+                    <note> Edward M. Korry was a prominent U.S. diplomat and journalist whose career spanned high‑profile ambassadorships and a controversial role in U.S. policy toward Chile, later overshadowed by disputes over his knowledge of the 1973 coup.</note>
                     <ref target="https://en.wikipedia.org/wiki/Edward_M._Korry">Wikipedia: Edward M. Korry</ref>
                 </person>
+                
                 <!--kal: Found an Allende in 022-006, need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="allende">
                     <occupation>President of Chile, won the presidency in a coup d'etat in 1970</occupation>
                     <persName>Salvadore Allende</persName>
+                    <note>Salvador Allende (1908–1973) was a Chilean physician, socialist politician, and the 29th President of Chile, serving from 1970 until his death during the military coup led by Augusto Pinochet on 11 September 1973.</note>
                     <ref target="https://en.wikipedia.org/wiki/Salvador_Allende">Wikipedia: Salvadore Allende</ref>
                 </person>
+                
                 <person xml:id="alessandri">
                     <persName>Jorge Alessandri Rodríguez</persName>
                     <occupation>losing conservative candidate for presidency of Chile in 1970, backed by Nixon admininstration. Previously
                     president of Chile from 1958–1964.</occupation>
                     <ref target="https://en.wikipedia.org/wiki/Jorge_Alessandri">Wikipedia: Jorge Alessandri</ref>
                 </person>
+                
                 <person xml:id="frei">
                     <persName>Eduardo Frei Montalva</persName>
                     <occupation>President of Chile from 1964 to 1970, not eligible for re-election in 1970.</occupation>
                     <ref target="https://en.wikipedia.org/wiki/Eduardo_Frei_Montalva">Wikipedia: Eduardo Frei Montalva</ref>
                 </person>
+                
                 <person xml:id="meyer">
                     <persName>Charles A. Meyer</persName>
                     <occupation>Appointed by Presidents Eisenhower and Nixon to advisory posts on Latin America, and Nixon's 
                         Assistant Secretary of State for Inter-American Affairs. Previously a representative of the department store Sears in Latin America.</occupation>
                     <ref target="https://en.wikipedia.org/wiki/Charles_A._Meyer">Wikipedia: Charles A. Meyer</ref>
                 </person>
+                
                 <person xml:id="flanigan">
                     <persName>Peter Flanigan</persName>
                     <occupation>US investment banker, aided and fundraised for Richard Nixon.</occupation>
                     <ref target="https://en.wikipedia.org/wiki/Peter_Flanigan">Wikipedia: Peter Flanigan</ref>
                 </person>
+                
                 <person xml:id="mccord">
                     <persName>James Walter McCord, Jr.</persName>
                     <occupation>Security officer for Nixon's re-election campaign who led the burglary of the  Democratic National Committee's headquarters at the Watergate complex on June 17, 1972</occupation>
                     <ref target="https://en.wikipedia.org/wiki/James_W._McCord_Jr.">Wikipedia: James W. McCord Jr.</ref>
                 </person>
+                
                 <!--kal: Found an Al Haig in 022-006 and need help defining --><!--spb: Updated occupation--><!--ebb: Added more detail re dates/occupations. -->
                 <person xml:id="haig">
                     <occupation>US National Security Advisor from 1970–1973. Chief of Staff after the Watergate scandale in 1973</occupation>
                     <persName>Alexander Haig</persName>
                     <ref target="https://en.wikipedia.org/wiki/Alexander_Haig">Wikipedia: Alexander Haig</ref>
                 </person>
+                
                 <!--kal: Found a Ron in 022-006 and need help defining --><!--spb: Fairly certain this is in reference to Ronald Zeiglar-->
                 <person xml:id="ron">
                     <occupation></occupation>
                     <persName></persName>
                 </person>
+                
                 <person xml:id="dean">
                     <occupation>White House Council</occupation> <!-- kal: unsure, found in conv. 037-099--><!--spb: updated occupation-->
                     <persName>John W. Dean, III</persName>
+                    <note>American attorney who served as White House Counsel to President Richard Nixon from July 1970 to April 1973 </note>
                     <ref target="https://en.wikipedia.org/wiki/John_Dean">Wikipedia: John Dean</ref>
                 </person>
+                
                 <person xml:id="petersen">
                     <persName>Henry E. Petersen</persName>
                     <occupation>Assistant US Attorney General to Richard Nixon</occupation>
+                    <note>Henry E. Petersen was a high‑ranking DOJ official whose legal career spanned decades, but whose Watergate role as Criminal Division head became a focal point in the scandal’s early stages, both for his prosecutorial work and for controversial actions perceived as shielding the Nixon administration.</note>
                     <ref target="https://en.wikipedia.org/wiki/Henry_E._Petersen">Wikipedia: Henry E. Petersen</ref>
                 </person>
+                
                 <person xml:id="ehrlichman">
                     <occupation>Chief Domestic Advisor</occupation> <!--kal: unsure of more details, found in conv. 037-099 --><!--spb: Updated name and occupation-->
                     <persName>John Ehrlichman</persName>
+                    <note>John D. Ehrlichman was Nixon’s Chief Domestic Advisor, a key policy and political figure in the early Nixon administration, but also one of the most prominent figures in the Watergate scandal</note>
                     <ref target="https://en.wikipedia.org/wiki/John_Ehrlichman">Wikipedia: John Ehrlichman</ref>
                 </person>
+                
                 <person xml:id="chapin">
                     <persName>Dwight Lee Chapin</persName>
                     <occupation>Deputy Assistant to President Nixon during the Watergate investigation</occupation>
+                    <note>American political aide, businessman, and retired public servant who served in President Richard Nixon’s administration from 1969 to 1973 
+                    </note>
                     <ref target="https://en.wikipedia.org/wiki/Dwight_Chapin">Wikipedia: Dwight Chapin</ref>
                 </person>
+                
                 <person xml:id="colson">
                     <occupation>White House Council</occupation>
                     <persName>Chuck Colson</persName>
+                    <note>Chuck Colson was Richard Nixon’s close political advisor and “hatchet man,” serving as Special Counsel and Director of the Office of Public Liaison</note>
                     <ref target="https://en.wikipedia.org/wiki/Charles_Colson">Wikipedia: Charles Colson</ref>
                 </person>
+                
                 <person xml:id="mitchell">
                     <persName>John N. Mitchell</persName>
                     <occupation>Nixon's Attorney General from 1969–1972. Involved in Watergate scandal.</occupation>
+                    <note>John N. Mitchell was a close adviser to Richard Nixon, managing his 1968 presidential campaign and later serving as Attorney General from 1969 to 1972. He resigned to lead Nixon’s 1972 reelection campaign</note>
                     <ref target="https://en.wikipedia.org/wiki/John_N._Mitchell">Wikipedia: John N. Mitchell</ref>
                 </person>
+                
                 <person xml:id="magruder">
                     <persName>Jeb Stuart Magruder</persName>
                     <occupation>political operative for Nixon, member of Committee for the Re-Election of the President (CRP), involved in Watergate scandal.</occupation>
+                    <note>American businessman, political operative, and high‑level aide to President Richard Nixon, best known for his role in the Watergate scandal</note>
                     <ref target="https://en.wikipedia.org/wiki/Jeb_Stuart_Magruder">Wikipedia: Jeb Stuart Magruder</ref>
                 </person>
+                
                 <person xml:id="segretti">
                     <persName>Donald Segretti</persName>
                     <occupation>Operative for Nixon leading sabatoge efforts against the Democrats in the Watergate scandal</occupation>
+                    <note>American attorney and political operative best known for his work as a political operative for President Richard Nixon’s Committee to Re‑Elect the President (CRP) in the early 1970s</note>
                     <ref target="https://en.wikipedia.org/wiki/Donald_Segretti">Wikipedia: Donald Segretti</ref>
                 </person>
+                
                 <person xml:id="dodd">  <!--spb:This has to be either Chris or Thomas Dodd, father and son, both of their political careers overlapped with the nixon admin but i havent found any explicit ties or interaction with or to nixon between the two-->
                     <occupation></occupation>
                     <persName></persName>
                 </person>
+                
                 <person xml:id="brewster"> <!--spb: Updated name and occupation, still unsure. I couldnt find his name in the file for context, but Charles Brewster is the most prominent "brewster" associated with the Nixon Admin. -->
                     <persName>Robert C. Brewster</persName>
                     <occupation>United States Ambassador to Ecuador</occupation>
+                    <note>Robert C. Brewster was the U.S. Ambassador to Ecuador from October 1973 to April 1976, appointed by President Richard Nixon, and later served as Inspector General of the Department of State from 1979 to 1981</note>
                     <ref target="https://en.wikipedia.org/wiki/Robert_C._Brewster">Wikipedia: Robert C. Brewster</ref>
                 </person>
+                
                 <person xml:id="mollenhoff"> 
                     <occupation>White House Council</occupation>
                     <persName>Clark R. Mollenhoff</persName>
+                    <note>Pulitzer Prize–winning American journalist, author, and attorney </note>
                     <ref target="https://en.wikipedia.org/wiki/Clark_R._Mollenhoff">Wikipedia: Clark R. Mollenhoff</ref>
                 </person>
+                
                 <person xml:id="moore">
                     <persName>Richard A. Moore</persName>
                     <occupation>Lawyer, special legal counsel to Richard Nixon</occupation>
+                    <note>American lawyer, communications executive, and diplomat who served as Special Counsel to President Richard Nixon</note>
                     <ref target="https://en.wikipedia.org/wiki/Richard_A._Moore">Wikipedia: Richard A. Moore</ref>
                 </person>
+                
                 <person xml:id="hunt"> 
                     <occupation>CIA officer</occupation>
                     <persName>Howard Hunt</persName>
                     <ref target="https://en.wikipedia.org/wiki/E._Howard_Hunt">Wikipedia: E. Howard Hunt</ref>
                 </person>
+                
                 <person xml:id="waiter"> 
                     <occupation>Waiter</occupation>
                 </person>
+                
                 <person xml:id="buckley">
                     <persName>William F. Buckley</persName>
                     <occupation>Founder of the conservative journal, <title level="j">The National Review</title> in 1955 and host of the conservative talk show <title level="j">The Firing Line</title>, 
@@ -252,53 +317,63 @@
                 <person xml:id="connally" >
                     <persName>John Connally</persName>
                     <occupation>Secretary of the Treasury</occupation>
+                    <note>prominent American politician who served as U.S. Secretary of the Treasury under President Richard Nixon from 1971 to 1972, making him one of Nixon’s key Cabinet members</note>
                     <ref target="https://en.wikipedia.org/wiki/John_Connally">Wikipedia: John Connally</ref>
                 </person> 
                 
                 <person xml:id="jfk" > <!--mrp: added jfk. Found in 313-021-->
                     <persName>John F. Kennedy</persName>
                     <occupation>35th President of the USA to 1961-1963 </occupation> 
+                    <note> 35th president of the United States, serving from 1961 until his assassination in Dallas on November 22, 1963.</note>
                     <ref target="https://en.wikipedia.org/wiki/John_F._Kennedy">Wikipedia: John F. Kennedy</ref> 
                 </person>    
                 
                 <person xml:id="long">
                     <persName> RusselL B. Long </persName> <!--spb: found in 303-009-->
                     <occupation>Chair of Senate Finance Committee</occupation>
+                    <note>Democratic U.S. Senator from Louisiana who served from 1948 until 1987, and was one of the most influential figures in the Senate during the Richard Nixon administration</note>
                     <ref target="https://en.wikipedia.org/wiki/Russell_B._Long">Wikipedia: Russell B. Long</ref>
                 </person>
                 
                 <person xml:id="rogers">
                     <persName>William Pierce Rogers </persName> <!--spb:Only mentioned by "rogers", unsure of who this is.--><!-- ebb: Found him by Googling "Rogers nixon era" -->
                     <occupation>U.S. Secretary of State for Richard Nixon</occupation>
+                    <note>55th U.S. Secretary of State under President Richard Nixon, serving from January 22, 1969, until September 3, 1973, and was also Nixon’s close political ally and a former Attorney General under Dwight D. Eisenhower</note>
                     <ref target="https://en.wikipedia.org/wiki/William_P._Rogers">Wikipedia: William P. Rogers</ref>
                 </person>
                 
                 <person xml:id="bennett">
                     <persName> Wallace F. Bennett </persName> 
                     <occupation>US Republican Senator from Utah</occupation>
+                    <note>Republican U.S. Senator from Utah who served from 1951 to 1974, was a key financial adviser to President Richard Nixon</note>
                     <ref target="https://en.wikipedia.org/wiki/Wallace_F._Bennett">Wikipedia: Wallace F. Bennett</ref>
                 </person>
                 
                 <person xml:id="schultz">
                     <persName>George Schultz</persName> <!--spb: found in 303-009-->
                     <occupation>Secretary of Labor and later Secretary of the Treasury in the Nixon administration</occupation>
+                    <note>George Shultz was Nixon’s Secretary of Labor, first OMB Director, and Secretary of the Treasury — a key economic and administrative figure in the Nixon administration whose career spanned both domestic policy and later, major foreign policy roles</note>
                     <ref target="https://en.wikipedia.org/wiki/George_Shultz">Wikipedia: George Shultz</ref>
                 </person>
                 
                 <person xml:id="tung">
                     <persName>Mao Tse-tung  </persName> <!--spb: found in 303-009-->
                     <occupation>Founder of the People's Republic of China in 1949 and Communist leader of China until his death in 1976</occupation>
+                    <note>merican economist, businessman, diplomat, and statesman who served in multiple high‑profile roles under President Richard Nixon, becoming one of only two people in U.S. history to hold four different Cabinet‑level positions </note>
                     <ref target="https://en.wikipedia.org/wiki/Mao_Zedong">Wikipedia: Mao Zedong</ref>
                 </person>
+                
                 <person xml:id="frankel">
                     <persName>Max Frankel</persName>
                     <occupation>New York Times journalist who covered Nixon's trip to China and pushed for the publication of <title level="m">The Pentagon Papers</title> (history of the Vietnam War).</occupation>
+                    <note>Max Frankel was a Pulitzer Prize–winning American journalist whose 1973 award was for his reporting on President Richard Nixon’s historic 1972 visit to China</note>
                     <ref target="https://en.wikipedia.org/wiki/Max_Frankel">Wikipedia: Max Frankel</ref>
                 </person>
               
                 <person xml:id="obrien">
                     <persName>Lawrence F. O'Brien</persName>  <!-- mentioned in 044-080 -->
                     <occupation>Chair of the Democratic National Committee. His office was the target of the Watergate break-in.</occupation>
+                    <note>American political strategist, government official, and later NBA commissioner, best known for his role as chairman of the Democratic National Committee (DNC) during the Watergate scandal that led to President Richard Nixon’s resignation</note>
                     <ref target="https://en.wikipedia.org/wiki/Larry_O%27Brien">Wikipedia: Larry O'Brien</ref>
                 </person>
             </listPerson>
