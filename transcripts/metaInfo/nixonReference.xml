@@ -193,6 +193,12 @@
                     <persName>Peter Flanigan</persName>
                     <occupation>US investment banker, aided and fundraised for Richard Nixon.</occupation>
                     <ref target="https://en.wikipedia.org/wiki/Peter_Flanigan">Wikipedia: Peter Flanigan</ref>
+                </person> 
+                
+                <person xml:id="russell">
+                    <persName>Fred J. Russell</persName>
+                    <occupation>Served as U.S Ambassador to Denmark, and Under Secretary of the Department of the Interior</occupation>
+                    <ref target="https://www.nytimes.com/1970/03/28/archives/coast-businessman-is-reported-scheduled-for-interior-position.html">Wikipedia: Fred J. Russell</ref>
                 </person>
                 
                 <person xml:id="mccord">
