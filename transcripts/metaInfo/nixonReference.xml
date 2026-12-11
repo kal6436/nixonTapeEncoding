@@ -394,17 +394,7 @@
                     <note>American political strategist, government official, and later NBA commissioner, best known for his role as chairman of the Democratic National Committee (DNC) during the Watergate scandal that led to President Richard Nixon’s resignation</note>
                     <ref target="https://en.wikipedia.org/wiki/Larry_O%27Brien">Wikipedia: Larry O'Brien</ref>
                 </person>
-                
-                <person xml:id="buckley">
-                    <persName>Bill Buckley</persName>
-                    <occupation>Influential conservative writer, journalist</occupation>
-                    <ref target="https://www.nixonfoundation.org/2008/02/buckley-nixon-and-mao-1972/"></ref>
-                </person>
-                
-                <person xml:id="kennedy">
-                    <persName>John F. Kennedy</persName> <!--spb:found 313-021, unsure if its John-->
-                </person>
-                
+
                 <person xml:id="stevenson">
                     <persName>Adlai Stevenson II</persName> 
                     <ref target="https://en.wikipedia.org/wiki/Adlai_Stevenson_II">Wikipedia: Adlai Stevenson II</ref>
