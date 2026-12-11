@@ -298,16 +298,61 @@ footer .highlight::before {
 
 /* mrp: this is reading view data */
 /* ---------- Table of contents ---------- */ 
-div.flex {
-    display: flex;
+/* ---------- Transcript rows: data (left) + reading view (right) ---------- */
+/* The two-column page needs more room than the 50rem used on other pages */
+body:has(.transcriptRow) {
+  max-width: 95rem;
+  padding: 0 1.5rem;
 }
 
-#data {
-    flex: 1;
+.transcriptRow {
+  margin: 3rem 0;
+  padding-top: 1rem;
+  border-top: 3px solid #0f0f0f;
 }
 
-#readingView {
-    flex: 2;
+.transcriptRow .flex {
+  display: flex;
+  gap: 2rem;
+  align-items: flex-start;
+}
+
+/* Left column: stays in view while you scroll through a long transcript */
+.data {
+  flex: 1 1 0;
+  min-width: 0;
+  position: sticky;
+  top: 1rem;
+  max-height: calc(100vh - 2rem);
+  overflow-y: auto;
+}
+
+.data table {
+  margin-bottom: 1rem;   /* undoes the -50px margin set on tables above */
+}
+
+.data figure.svg {
+  margin: 0;
+}
+
+/* Right column */
+.readingView {
+  flex: 1.4 1 0;
+  min-width: 0;
+}
+
+/* Narrow screens: stack the data panel UNDER the reading view.
+   flex: none matters here: in a column, a flex-basis of 0 plus overflow
+   lets the browser squash the data panel to zero height (it "disappears"). */
+@media (max-width: 60rem) {
+  .transcriptRow .flex { flex-direction: column; align-items: stretch; }
+  .data, .readingView { flex: none; }
+  .data {
+    order: 2;            /* change to -1 to put the data panel ABOVE the transcript */
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
 }
 
 #toc {
@@ -351,19 +396,13 @@ td:nth-child(2) {
 } 
 
 /* ---------- Reading view ---------- */
-#readingView {
-  border-top: 3px solid ;
-  padding-top: 1rem;
-}
-
-/* Each conversation is its own block */
-.transcript {
-  margin: 3rem 0;
-  padding-top: 2rem;
-  border-top: 1px solid;
-}
+/* (The row border is now on .transcriptRow, so .transcript needs no margin or border) */
 
 /* Editor notes */
+span.spkr { background-color: #323232;
+color: #d8d8d8;
+}
+span.tr { padding-left:.25em;}
 .note {
   display: block;
   margin: 0 0 1.5rem;
