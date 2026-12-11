@@ -297,7 +297,19 @@ footer .highlight::before {
 } 
 
 /* mrp: this is reading view data */
-/* ---------- Table of contents ---------- */
+/* ---------- Table of contents ---------- */ 
+div.flex {
+    display: flex;
+}
+
+#data {
+    flex: 1;
+}
+
+#readingView {
+    flex: 2;
+}
+
 #toc {
   margin-bottom: 3rem;
 }
