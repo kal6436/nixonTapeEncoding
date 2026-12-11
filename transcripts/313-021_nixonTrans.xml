@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<?xml-model href="transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<?xml-model href="transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
-<?xml-model href="nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
-<?xml-model href="nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
+<?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <TEI xmlns="http://www.tei-c.org/ns/1.0">
     <teiHeader>
         <fileDesc>
@@ -25,29 +25,25 @@
         </fileDesc>
         
     </teiHeader>
-    
-    
     <text>    
         <body>
-           
-              
-                
-                <label type="convo">Conversation No. 313-021</label>
+
+              <note resp="#OE">  <label type="convo">Conversation No. 313-021</label>
                 
                 <time>3:31 tp 5:11 p.m.</time>
                 <location><placeName ref="#EOB">EOB</placeName> </location>
                 <label type="participants">Participants: Nixon and Haldeman</label>
-                
-             <note resp="#OE" place="#top">  A brief discussion of <persName ref="#korry">Korry’s</persName> future with the <orgName ref="#nixAd">Nixon Administration</orgName> offers a tantalizing, but
+                </note>
+             <note resp="#OE">  A brief discussion of <persName ref="#korry">Korry’s</persName> future with the <!-- NIXON ADMIN TO orgName -->Nixon Administration offers a tantalizing, but
                     ultimately inconclusive, hint that <persName ref="#kissinger">Kissinger</persName> may have been trying to downplay the extent of his
-                    relationship with <persName ref="korry">Korry</persName> to the <persName ref="#nixon">President</persName>.<note resp="#OE">1</note> Having been informed by Chief of Staff <persName ref="#haldeman">Haldeman</persName> that
-                    the <persName ref="#kissinger">National Security Advisor</persName> was trying to have <persName ref="#Korry">Korry</persName> appointed to a position with the
-                 <orgName ref="#HEW">   Department of Health, Education, and Welfare (HEW)</orgName>, <!-- HEW INFO --> <persName ref="#nixon">Nixon</persName> denied that <persName ref="#kissinger">Kissinger</persName> was
-                    “representing” the <persName ref="#nixon">President’s</persName> wishes, <q who="#nixon">“unless <persName="#kissinger">Kissinger’s</persName> got some goddamn thing that he
+                    relationship with <persName ref="#korry">Korry</persName> to the <persName ref="#nixon">President</persName>.1 Having been informed by Chief of Staff <persName ref="#haldeman">Haldeman</persName> that
+                    the National Security Advisor was trying to have Korry appointed to a position with the
+                    Department of Health, Education, and Welfare (HEW), <!-- HEW INFO --> <persName ref="#nixon">Nixon</persName> denied that <persName ref="#kissinger">Kissinger</persName> was
+                    “representing” the <persName ref="#nixon">President’s</persName> wishes, <q who="#nixon">“unless <persName ref="#kissinger">Kissinger’s</persName> got some goddamn thing that he
                     pulled with him that he’s trying to cover up.”</q>
                     […]</note>
          <note resp="#OE"> 313-021_Clip1 (1.4m; 1:29)</note>
-            <u who="#haldeman"> He <note resp="OE"><persName ref="#kissinger">[Kissinger]</persName></note> asked for guidance on what your real wishes were on <persName ref="korry">Korry</persName>, the, you
+            <u who="#haldeman"> He <note resp="#OE"><persName ref="#kissinger">[Kissinger]</persName></note> asked for guidance on what your real wishes were on <persName ref="#korry">Korry</persName>, the, you
             know, the Ambassador to Chile.</u>
           <u who="#nixon"> <persName ref="#korry">Korry’s</persName> gone.</u>
            <u who="#haldeman">Well, he’s gone from <orgName ref="#govChile">Chile</orgName>, but <persName ref="#kissinger">Kissinger</persName>, apparently, is pushing very hard for him
@@ -57,55 +53,46 @@
             <u who="#nixon"> What in the name of God, you know?</u>
             <u who="#haldeman">Sir, we—<persName ref="#flanigan">Pete <note resp="#OE">[Flanigan]</note></persName> just wondered if <persName ref="#kissinger">Kissinger</persName> was representing your wishes in
             this, or whether it was some—</u>
-           <u who="#nixon">No, unless <persName ref="#kissinger">Kissinger</persName> has got some goddamn thing that he pulled with him <note resp="#OE"><persName ref="korry">[Korry]</persName></note> that
+           <u who="#nixon">No, unless <persName ref="#kissinger">Kissinger</persName> has got some goddamn thing that he pulled with him <note resp="#OE"><persName ref="#korry">[Korry]</persName></note> that
             he’s trying to cover up.</u>
            <u who="#haldeman"> Well, it may be—</u>
-            <note resp="#OE">1 <persName ref="kissinger">Kissinger</persName> argued that the <orgName ref="#com40">40 Committee</orgName> that he chaired as National Security Advisor (and which “authorized but
-            did not supervise” <orgName ref="govUSA">U.S.</orgName> covert actions) had abandoned any attempt to precipitate a coup d’état (Track Two) nine
-            days prior to the run-off vote in the <orgName ref="govChile">Chilean Congress</orgName> on <date>October 24, 1971</date> that would certify <persName ="allende">Allende’s</persName> victory once
-            it became clear that neither the <!--add id-->Christian Democratic Party nor the <orgName ref="govChile">Chilean</orgName> military had either the means or the
-            inclination to block <persName ref="allende">Allende</persName>. White House Years, 653-683.2</note>
-           <u who="nixon">The other thing, of course, is, you know what this is, don’t you?</u>
-           <gap reason="unclear"> [Unclear exchange]</gap> <!--?-->
-            <u who="#haldeman"> There may be more to it than that, because <persName ref="#buckley">Buckley, Bill Buckley</persName></u><note resp="#OE">2</note> <!--ADD BILL BUCKLEY to ID-->
-            —
-           <u who="#nixon">Is pushing it, too <gap reason="unclear">[unclear]—</gap></u>
-            <u who="#haldeman"><gap reason="unclear">[Unclear]—</gap></u>
-           <u who="#nixon"> Well, he <persName ="#korry"><note resp="#OE">[Korry]</note></persName> is a capable man. He’s erratic and all that sort of thing, but—</u>
+            <note resp="#OE">1 <persName ref="#kissinger">Kissinger</persName> argued that the 40 Committee that he chaired as National Security Advisor (and which “authorized but
+            did not supervise” <orgName ref="#govUSA">U.S.</orgName> covert actions) had abandoned any attempt to precipitate a coup d’état (Track Two) nine
+            days prior to the run-off vote in the <orgName ref="#govChile">Chilean Congress</orgName> on <date when="1971-10-24">October 24, 1971</date> that would certify <persName ref="#allende">Allende’s</persName> victory once
+            it became clear that neither the <!--add id-->Christian Democratic Party nor the <orgName ref="#govChile">Chilean</orgName> military had either the means or the
+            inclination to block <persName ref="#allende">Allende</persName>. White House Years, 653-683.2</note>
+           <u who="#nixon">The other thing, of course, is, you know what this is, don’t you?</u>
+           <note>[Unclear exchange]</note> <!--Is this correct-->
+           <u who="#haldeman"> There may be more to it than that, because Buckley, <persName ref="#buckley">Bill Buckley</persName></u><note resp="#OE">2</note> <!--ADD BILL BUCKLEY to ID-->
+           <u who="#nixon">Is pushing it, too <unclear>[unclear]—</unclear></u>
+            <u who="#haldeman"><unclear>[Unclear]—</unclear></u>
+           <u who="#nixon"> Well, he <persName ref="#korry">[Korry]</persName> is a capable man. He’s erratic and all that sort of thing, but—</u>
            <u who="#haldeman"> He’s not ours, though. He’s a newsman—</u>
            <u who="#nixon">Hell, no, he was—</u>
-           <u who="#haldeman"> —who was appointed by <persName ref="#kennedy">Kennedy</persName>—</u> <!--spb: probably john right?-->
-           <u who="#nixon"> He was a Look <note resp="#OE">[Magazine]</note> editor, went with<!--ADD STEVENSON to ID--> <persName ref="#stevenson">Stevenson</persName><!--unsure of this--> places.</u><note resp="OE">3</note>
-            <u who="#haldeman">Hmm. So, what your feeling is on <persName ref="#buckley">Buckley</persName> is: Reappoint him to the <orgName ref="#USIA">USIA advisory</orgName> 
+           <u who="#haldeman"> —who was appointed by <persName ref="#jfk">Kennedy</persName>—</u> <!--add kennedy, idk which one--><!--ebb: It would certainly be JFK. -->
+           <u who="#nixon"> He was a Look <note resp="#OE">[Magazine]</note> editor, went with<!--ADD STEVENSON to ID--> Stevenson places.</u><note resp="#OE">3</note>
+            <u who="#haldeman">Hmm. So, what your feeling is on <!--ADD BUCKLEY TO ID-->Buckley is: Reappoint him to the USIA advisory <!--add USIA advisory board to REFS-->
             board? His having been openly opposed to us, there’s a question of whether
             it’s—makes any sense to put him back on.</u>
-           <note respo="#OE"> […]
+           <note resp="#OE"> […]
             313-021_Clip2 (614k; 0:38)</note>
-           <u who="haldeman"> <persName ref="#kissinger">Henry</persName> may want—There may be something, if they were trying to do things—</u>
+           <u who="#haldeman"> <persName ref="#kissinger">Henry</persName> <!--FIND ADD HENRY--><!-- ebb: Almost certainly Henry Kissinger. -->may want—There may be something, if they were trying to do things—</u>
            <u who="#nixon">In a little way. No.</u>
-            <u who="#haldeman">Should I ask <persName ref="#kissinger">Henry</persName>?</u> 
-           <u who="#nixon"> Yeah. Tell him, <q who="#nixon">“<persName ref="#kissinger">Henry</persName>,<!--HENRY--> how do you really feel about this? Is this a post <gap reason="unclear">[unclear]</gap>?”</q> We
+            <u who="#haldeman">Should I ask <persName ref="#kissinger">Henry</persName>?</u> <!-- HENRY -->
+           <u who="#nixon"> Yeah. Tell him, <q who="#nixon">“Henry,<!--HENRY--> how do you really feel about this? Is this a post <unclear>[unclear]</unclear>?”</q> We
             say, <q who="#nixon">“If he <note resp="#OE"><persName ref="#korry">[Korry]</persName></note> wants to be a convert, let him be a convert.”</q> He has an influence in a certain
-            liberal area, where we have no influence in. You see my point? He’s an eclectic. <gap reason="uncear">[Unclear]</gap>.</u>
-           <u who="#haldeman">  We sure as hell don’t want him as a PAO <note resp="#OE">[public affairs officer]</note> at <orgName ref="#HEW">HEW</orgName>.</u> 
+            liberal area, where we have no influence in. You see my point? He’s an eclectic. <unclear>[Unclear]</unclear>.</u>
+            <u who="#haldeman">  We sure as hell don’t want him as a PAO <note resp="#OE">[public affairs officer]</note> at <orgName ref="#HEW">HEW</orgName>.</u> <!-- FIND AND ADD TO IDs -->
            <u who="#nixon">No. God, no!</u>
            <u who="#haldeman"> There, you’ve got to have a solid—</u>
            <u who="#nixon">  A solid, solid conservative.</u>
           <u who="#haldeman"> Conservative. Or, at least, a guy that we can control.</u>
            <note resp="#OE"> […]
-            2<persName ref="#buckley"> William F. Buckley</persName>, Editor-in-Chief, <orgName target="#natRev">National Review</orgName>, 1955-1990.   <!--NAMES HERE FOR REF-->
-            3 <persName ref="#korry">Korry</persName> had served as the European editor of Look Magazine from 1954-1960, while <persName ref="stevenson">Adlai Stevenson II</persName> (Permanent
-            Representative of the <orgName ref="#goveUSA">United States of America</orgName> to the <orgName ref="#UN">United Nations</orgName>, 1961-1965) was a frequent contributor to
+            2<persName ref="#buckley"> William F. Buckley</persName>, Editor-in-Chief, <orgName ref="#natRev">National Review</orgName>, 1955-1990.   <!--NAMES HERE FOR REF-->
+            3 <persName ref="#korry">Korry</persName> had served as the European editor of Look Magazine from 1954-1960, while <persName ref="#stevenson">Adlai Stevenson II</persName> (Permanent
+            Representative of the <orgName ref="#govUSA">United States of America</orgName> to the <orgName ref="#UN">United Nations</orgName>, 1961-1965) was a frequent contributor to
             <orgName ref="#look">Look</orgName> during the 1950s.</note>
-            
-            
-           
-           
-            
-            
-         
-         
-         
+          
         </body>
     </text>
 </TEI>

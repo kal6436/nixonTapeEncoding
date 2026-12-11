@@ -127,7 +127,7 @@
                 </person>
                 <!--kal: Found a Korry in 022-006 and need help defining --> <!--spb: Updated name and occupation-->
                 <person xml:id="korry">
-                    <occupation>American Diplomat</occupation>
+                    <occupation>American Diplomat. Appointed US Ambassador to Ethiopia in 1963 by President John F. Kennedy. Also served as Ambassador to Chile in 1967-1971. </occupation> <!-- mrp: added more to korry's occupation -->
                     <persName> Edward M. Korry</persName>
                     <ref target="https://en.wikipedia.org/wiki/Edward_M._Korry">Wikipedia: Edward M. Korry</ref>
                 </person>
@@ -242,11 +242,41 @@
                 <person xml:id="waiter"> 
                     <occupation>Waiter</occupation>
                 </person>
+                <person xml:id="buckley">
+                    <persName>William F. Buckley</persName>
+                    <occupation>Founder of the conservative journal, <title level="j">The National Review</title> in 1955 and host of the conservative talk show <title level="j">The Firing Line</title>, 
+                    but also a critic of Richard Nixon.</occupation>
+                    <ref target="https://en.wikipedia.org/wiki/William_F._Buckley_Jr.">Wikipedia: William F. Buckley</ref> 
+                </person>
                 
                 <person xml:id="connally" >
                     <persName>John Connally</persName>
                     <occupation>Secretary of the Treasury</occupation>
                     <ref target="https://en.wikipedia.org/wiki/John_Connally">Wikipedia: John Connally</ref>
+                </person> 
+                
+                <person xml:id="jfk" > <!--mrp: added jfk. Found in 313-021-->
+                    <persName>John F. Kennedy</persName>
+                    <occupation>35th President of the USA to 1961-1963 </occupation> 
+                    <ref target="https://en.wikipedia.org/wiki/John_F._Kennedy">Wikipedia: John F. Kennedy</ref> 
+                </person>    
+                
+                <person xml:id="mccracken" > <!--mrp: added mccracken. Found in 450-010-->
+                    <persName>Paul McCracken</persName>
+                    <occupation>Chairman of President Nixon's Council of Economic Advisers</occupation> 
+                    <ref target="https://en.wikipedia.org/wiki/Paul_McCracken_(economist)">Wikipedia: Paul McCracken</ref> 
+                </person>    
+                
+                <person xml:id="ldt" > <!--mrp: added Le Duc Tho. Found in 388-017-->
+                    <persName>Le Duc Tho</persName>
+                    <occupation>Negotiated ceasefire with vietnam in 1973</occupation> 
+                    <ref target="https://www.nobelprize.org/prizes/peace/1973/tho/facts/">Nobel Prize: Le Duc Tho</ref> 
+                </person>    
+                
+                <person xml:id="thieu" > <!--mrp: Nguyen Van Thieu. Found in 388-017-->
+                    <persName>Nguyen Van Thieu</persName>
+                    <occupation>During Nixon era, he is the President of South Vietnam</occupation> 
+                    <ref target="https://www.history.com/this-day-in-history/january-5/nixon-threatens-president-thieu">History.com: President Nixon Threathens President Thieu</ref> 
                 </person>
                 
                 <person xml:id="long">

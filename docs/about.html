@@ -5,36 +5,83 @@
         <meta charset="UTF-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1.0" />
         <link rel="stylesheet" type="text/css" href="style.css" />
-        <script type="text/javascript" src="script.js" defer>/**/</script>
+        <script type="text/javascript" src="script.js">/**/</script>
+        <script src="https://kit.fontawesome.com/a9792f4538.js" crossorigin="anonymous"></script>
         <!-- Fonts -->
         <!-- kal: check css, decided to import directly -->
     </head>
     <body>
         <nav>
             <div class="branding">Nixon Tape Encoding</div>
+            <hr/>
             <div class="nav">
                 <a href="index.html">Home</a>
                 <a href="about.html">About</a>
                 <a href="transcripts.html">Transcripts</a>
                 <a href="data.html">Data</a>
+                <a href="reference.html">Reference</a>
             </div>
         </nav>
         <section class="content">
             <div class="about">
                 <h1>Team</h1>
                 <ul>
-                    <li>Jennifer Baxter</li>
-                    <li>Kylie Lasky</li>
-                    <li>Mario Provenzano</li>
-                    <li>Story Buchanan</li>
+                    <li class="teamName">Jennifer Baxter, Main Encoder
+                        <ul>
+                            <li>DIGIT Major</li>
+                            <li><a href="https://github.com/jbaxter1506"><i class="fa fa-github"></i> jbaxter1506 on GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/jbaxter124/"><i class="fa fa-linkedin"></i> click for Linkedin</a></li>
+                        </ul>
+                    </li>
+                    <li class="teamName">Kylie Lasky, Team Leader
+                        <ul>
+                            <li>DIGIT Major, graduate of 28'</li>
+                            <li><a href="https://github.com/kal6436"><i class="fa fa-github"></i> kal6436 on GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/kylielasky/"><i class="fa fa-linkedin"></i> clcik for Linkedin</a></li>
+                        </ul>
+                    </li>
+                    <li class="teamName">Mario Provenzano, Schema and Quality Controller
+                        <ul>
+                            <li>DIGIT Major</li>
+                            <li><a href="https://github.com/MRP6142"><i class="fa fa-github"></i> MRP6142 on GitHub</a></li>
+                            <li><a href="https://www.linkedin.com/in/mario-provenzano-/"><i class="fa fa-linkedin"></i> click for Linkedin</a></li>
+                        </ul>
+                    </li>
+                    <li class="teamName">Story Buchanan, Reference Master
+                        <ul>
+                            <li>DIGIT Major</li>
+                            <li><a href="https://github.com/Story-B"><i class="fa fa-github"></i> Story-B on GitHub</a></li>
+                            <li><a href="LINKHERE"><i class="fa fa-linkedin"></i> click for Linkedin</a></li>
+                        </ul>
+                    </li>
                 </ul>
-                <p>Thanks as well to our professor, Dr. Beshero-Bondar, for helping us with our code and guiding our work along the way.</p>
+                <p>Thanks as well to our professor, <a href="https://www.linkedin.com/in/ebeshero/">Dr. Beshero-Bondar</a>, for helping us with our code and guiding our work along the way.</p>
                 <p>We also wanted to acknowledge the previous editors and enscribers of the transcripts we are working from. Without their work we would have had a lot of difficulty collecting accurate transcripts.</p>
                 <h2>Why Encode Transcripts?</h2>
+                <p>The main driving factor of us wanting to encode transcripts was because of the unique challenges encoding spoken words would entail. We were also curious with the infamous history of Nixon, what could we actually pull out that was so relevant to the Watergate scandal and his resignation? </p>
+                <p>Outside of our own interest we were also motivated to work hard on this project as it was a semester-long project for DIGIT 110, taught by Dr. Beshero-Bondar. We hope that future DIGIT 110 students will be able to put more love into this project by expanding on the transcripts we did not have the time to encode, and pull even more interesting connections from these recordings.</p>
             </div>
-            <div class="method">
+            <hr/>
+            <div class="about">
                 <h1>Method</h1>
+                <p>Our team was able to create this project through the use of XML, XPath, XSLT, and HTML with CSS. After we had gathered our starting transcripts from <a href="https://www.nixontapes.org/">Nixontapes.org</a> we spent hours digging into them, tagging elements and creating a consistent system to pull out who was speaking, who gets mentioned in the conversations, along with the places and organizations mentioned within.</p>
+                <pre><code> &lt;u <span class="attribute">who=</span><span class="attValue">"#nixon"</span>&gt; What happens when a record is made—a tape?&lt;/u&gt;
+                    &lt;u <span class="attribute">who=</span><span class="attValue">"#butterfield"</span>&gt;A tape is made, yes, sir.&lt;/u&gt;
+         &lt;u <span class="attribute">who=</span><span class="attValue">"#nixon"</span>&gt;And then it’s, well…&lt;/u&gt;
+         &lt;u <span class="attribute">who=</span><span class="attValue">"#butterfield"</span>&gt;There are only five people that know about it, outside of &lt;persName
+               <span class="attribute">ref=</span><span class="attValue">"#haldeman"</span>&gt;Haldeman&lt;/persName&gt;, &lt;persName&gt;Ziegler&lt;/persName&gt;, you and me. Only
+            five people in our office Secret Service &lt;supplied <span class="attribute">resp=</span><span class="attValue">"#OE"</span>
+               <span class="attribute">reason=</span><span class="attValue">"additional context"</span>&gt;[staff]&lt;/supplied&gt;—None of &lt;persName <span class="attribute">ref=</span><span class="attValue">"#taylor"</span>&gt;Taylor&lt;/persName&gt;’s
+               people.&lt;note <span class="attribute">resp=</span><span class="attValue">"#OE"</span>&gt;1 &lt;/note&gt;&lt;/u&gt;</code></pre>
+                <p>XSLT played a huge role in our ability to easily pull out interesting points of our entire collection of transcripts so we did not have to manually go through every line of speech to find our targets.</p>
+                <p>We frequently used XSLT modes so we could apply xslt:templates to multiple pieces of our encodings, such as building the table of content for <a href="transcripts.html">our transcripts</a>. See example below:</p>
+                <pre><code>&lt;xsl:template <span class="attribute">match=</span><span class="attValue">"TEI</span> <span class="attribute">mode=</span><span class="attValue">"toc"</span>&gt;&lt;xsl:template&gt;</code></pre>
+                
                 <h2>Original Sources</h2>
+                <p>All of our transcripts and audio files were collected from, <a href="https://www.nixontapes.org/">Nixontapes.org</a> we are grateful this collection exists as it was the inspiration and main resource library for us to work from.</p>
+                <figure>
+                    <img src="images/nixonTapesHeader.png" alt="navigation bar from Nixontapes.org"/>
+                </figure>
             </div>
         </section>
         <footer>
@@ -42,10 +89,11 @@
                 Nixon Tape Encoding
             </span>
             <span class="github">
-                    <a href="">Github Repository</a>
+                    <a href="https://github.com/kal6436/nixonTapeEncoding/"><i class="fa fa-github"></i> Github Repository</a>
             </span>
             </div>
             <div class="footerNav">
+                <p class="highlight">Navigation</p>
                 <a href="index.html">Home</a>
                 <a href="index.html">About</a>
                 <a href="index.html">Transcripts</a>
