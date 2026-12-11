@@ -208,7 +208,7 @@
     </xsl:template>
 
    
-    <xsl:template match="persName" mode="reading">
+    <xsl:template match="persName|placeName|orgName" mode="reading">
        <span class="mention"> <a href="reference.html#{substring-after(@ref, '#')}">
             <xsl:apply-templates mode="reading"/>
         </a></span>
