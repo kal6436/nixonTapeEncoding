@@ -2,9 +2,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Solway:wght@300;400;500;700;800&family=Special+Elite&display=swap');
 
 body {
-  max-width: 50rem;
-  margin: 0 auto;
+  margin: 0;
   padding-top: 5px;
+  display:flex;
+  flex-direction:column;
   font-family: "Solway";
   font-size: 18px;
   line-height: 1.40;
@@ -15,9 +16,12 @@ body {
 
 /* ---------- Headings ---------- */
 h1, h2, h3 {
-  font-family: "Solway";
   line-height: 1.25;
   color: #0f0f0f;
+}
+
+h1 {
+  font-family: "Special Elite", system-ui;
 }
 
 h2 {
@@ -64,6 +68,11 @@ nav {
   padding: 20px 20px 40px;
 }
 
+.content, nav {
+  max-width: 50rem;
+  margin: 0 auto;
+}
+
 /* Intro Section Styling */
 .intro {
   display: flex;
@@ -90,6 +99,10 @@ nav {
   align-items:center;
 }
 
+.toRight {
+  text-align:right;
+}
+
 .imgLeft {
   display:flex;
   flex-direction: row;
@@ -113,13 +126,14 @@ div.emphasis {
   border: none;
   padding: 12px 50px;
   border-radius: 5px;
+  margin-bottom: 40px;
 }
 
-div.emphasis {
+div.emphasis a{
   color: #ebebeb;
 }
 
-div.emphasis{
+div.emphasis a:hover{
   color: #c0d0ff;
 }
 
@@ -136,6 +150,7 @@ div.emphasis {
   display: inline-block;
   z-index:1;
   padding:0 6px;
+  margin-top:1rem;
 }
 
 .teamName::before {
@@ -157,9 +172,11 @@ pre {
   padding: 12px;
   overflow-x:auto;
 }
-
+.about code {
+  color:#646464;
+}
 code {
-  color:#333;
+  color:#929292;
 }
 
 code .attribute {
@@ -245,7 +262,8 @@ tr:hover td {
 
 /* Footer Styling */
 footer {
-  margin-top: 32px;
+  margin-top: auto;
+  width: 100%;
   padding: 16px 0px;
   border-top: 3px solid #0f0f0f;
   text-align: center;
@@ -304,6 +322,12 @@ body:has(.transcriptRow) {
   max-width: 95rem;
   padding: 0 1.5rem;
 }
+
+section:has(.transcriptRow) {
+  max-width: 95rem;
+  padding: 0 1.5rem;
+}
+
 
 .transcriptRow {
   margin: 3rem 0;
@@ -376,18 +400,18 @@ th, td {
 }
 
 th {
-  background: #e0e3cb;
+  background: #0f0f0f;
   color: #fff;
   font-weight: 600;
   letter-spacing: 0.02em;
 }
 
 tr:nth-child(even) td {
-  background: #f6f6f1;
+  background: #f1f2f6;
 }
 
 tr:hover td {
-  background: #e9eef4;
+  background: #bedbff;
 }
 
 /* Keep the date from wrapping awkwardly */
@@ -397,9 +421,9 @@ td:nth-child(2) {
 
 /* ---------- Reading view ---------- */
 /* (The row border is now on .transcriptRow, so .transcript needs no margin or border) */
-
+/* kal: dear future editor, please add unqiue colors for each speaker it will be really cool and help with the accessiblity! */
 /* Editor notes */
-span.spkr { background-color: #323232;
+span.spkr { background-color: #0f0f0f;
 color: #d8d8d8;
 }
 span.tr { padding-left:.25em;}
@@ -407,12 +431,13 @@ span.tr { padding-left:.25em;}
   display: block;
   margin: 0 0 1.5rem;
   padding: 1rem 1.25rem;
-  background: #e0e3cb;
+  background: #f1f2f6;
   border-left: 4px solid #0f0f0f;
-  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-family: "Solway", Arial, sans-serif;
   font-size: 0.9rem;
   line-height: 1.5;
   color: #666;
+  font-style: italic;
 }
 
 /* Spoken lines */
