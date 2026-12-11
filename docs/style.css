@@ -105,7 +105,7 @@ nav {
   width: 250px;
 }
 
-button {
+div.emphasis {
   font-size: 20px;
   background-color: #3c3c3c;
   cursor: pointer;
@@ -115,15 +115,15 @@ button {
   border-radius: 5px;
 }
 
-button a {
+div.emphasis {
   color: #ebebeb;
 }
 
-button:hover a{
+div.emphasis{
   color: #c0d0ff;
 }
 
-button:active {
+div.emphasis {
   transform: scale(0.95);
 }
 
