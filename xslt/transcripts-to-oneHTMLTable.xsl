@@ -188,6 +188,8 @@
     <xsl:template match="TEI" mode="reading">
         <div class="transcript">
             <xsl:apply-templates select="text" mode="reading"/>
+            <!-- PDF link -->
+            <a href="rawTranscripts/{base-uri() ! tokenize(., '/')[last()] ! substring-before(., '_nixonTrans.xml')}.pdf">PDF transcript</a>
         </div>
     </xsl:template>
 
@@ -205,13 +207,13 @@
                 </p>
     </xsl:template>
 
-    <!-- ✎ Add new reading-view templates here, e.g.
+   
     <xsl:template match="persName" mode="reading">
-        <a href="reference.html#{substring-after(@ref, '#')}">
+       <span class="mention"> <a href="reference.html#{substring-after(@ref, '#')}">
             <xsl:apply-templates mode="reading"/>
-        </a>
+        </a></span>
     </xsl:template>
-    -->
+ 
 
     <!-- ######################## end of reading view ############ -->
 
