@@ -23,6 +23,7 @@
                 <link rel="stylesheet" type="text/css" href="nixonTrialStyle.css"/>
             </head>
             <body>
+                
                 <section id="toc">
                     <h2>Contents</h2>
                     <table>

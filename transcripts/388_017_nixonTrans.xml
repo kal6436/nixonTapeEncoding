@@ -1,7 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <?xml-model href="http://www.tei-c.org/release/xml/tei/custom/schema/relaxng/tei_all.rng" type="application/xml"
-	schematypens="http://purl.oclc.org/dsdl/schematron"?>  
+	schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <?xml-model href="schemas/transcriptTei_all.rng" type="application/xml" schematypens="http://relaxng.org/ns/structure/1.0"?>
+<?xml-model href="schemas/nixonCheck.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <?xml-model href="schemas/nixonRefs-sqf.sch" type="application/xml" schematypens="http://purl.oclc.org/dsdl/schematron"?>
 <!-- ebb: Above points to the Schematron file with SQF (Schematron Quick Fix) in it. -->
 
@@ -17,33 +18,12 @@
          <sourceDesc>
             <recordingStmt>
                <recording>
-                  <date>November 8, 1972</date> 
+                  <date when="1972-11-08">November 8, 1972</date> 
                </recording>
             </recordingStmt>  
          </sourceDesc>
       </fileDesc>
   </teiHeader> 
-   <text>
-      <body>
-      <listPerson> 
-         <person>
-            <persName>Nixon</persName>
-         </person>
-         <person>
-            <persName>Haig</persName>
-         </person>
-         <person>
-            <persName>Kissinger</persName>
-         </person>
-         <person>
-            <persName>Colson</persName>
-         </person>
-         <person>
-            <persName>Butterfield</persName>
-         </person>
-      </listPerson>
-      </body>
-   </text>
   <text>
       <body>
          <div type="conversation">
@@ -68,12 +48,12 @@
             <u who="#kissinger">The 19th. But I’m sure they will permit it to be moved up to the 17th.</u>
             <u who="#nixon">Well, I’m just talking—</u>
             <u who="#kissinger">Just say that we have to—</u>
-            <u who="#nixon">—well, we’re not going to wait that long. Maybe going to Saigon will [unclear], [that’s
+            <u who="#nixon">—well, we’re not going to wait that long. Maybe going to <placeName>Saigon</placeName> will [unclear], [that’s
                going to start the wheels] [unclear] [clicking] again.</u>
             <u who="#kissinger">We’ll just say then ‘well my view is the 17th’—</u>
             <u who="#nixon">Say the 15th is what we’re going to do, the 15th. What, what reason are they urging you to
                delay the announcement?</u>
-            <u who="#kissinger">They’ll have to—They’ll want Le Duc Tho [unclear].</u>
+            <u who="#kissinger">They’ll have to—They’ll want <persName ref="#ldt">Le Duc Tho</persName> [unclear].</u>
             <u who="#nixon">Why don’t you tell them to [unclear].</u>
             <u who="#haig">Mr. President, if they say the 17th you can do it on the 17th</u>
             <u who="#nixon">[unclear] Well, fine. Why don’t, they just probably couldn’t get ready for the [time
@@ -88,7 +68,7 @@
                that’s the issue of—</u>
             <u who="#nixon">Well, for whatever reason, I’m not concerned about the delay on that thing. Screw it now,
                the election is over, and so forth. So do it on our time. I’d like to get it done in a reasonable time.
-               You’re trip’s already been announced to go to Saigon?</u>
+               You’re trip’s already been announced to go to <placeName>Saigon</placeName>?</u>
             <u who="#haig">No sir.</u>
             <u who="#nixon">That’s alright. Take your time. But I’d like to have the announcement as early as
                possible.</u>
@@ -103,11 +83,11 @@
                make any difference].</u>
             <u who="#haig"> I think time is working on our benefit, basically.</u>
             <u who="#nixon">Well let’s use the time, and use it well.</u>
-            <u who="#kissinger">I think Thieu will—</u>
+            <u who="#kissinger">I think <persName ref="#thieu">Thieu</persName> will—</u>
             <u who="#nixon">[unclear] will be damn confident all the way through the next backgrounder [unclear].</u>
-            <u who="#kissinger">Thieu will announce it towards the end of next week.</u>
-            <u who="#nixon">Look, we’ve already been down that road, already been down with Thieu. The election is
-               over. And [what] the hell, [today] that’s the way it is. If Thieu wants to play, fine, but if he
+            <u who="#kissinger"><persName ref="#thieu">Thieu</persName> will announce it towards the end of next week.</u>
+            <u who="#nixon">Look, we’ve already been down that road, already been down with <persName ref="#thieu">Thieu</persName>. The election is
+               over. And [what] the hell, [today] that’s the way it is. If <persName ref="#thieu">Thieu</persName> wants to play, fine, but if he
                doesn’t we’ll do something else. That’s all there is to it. Right? </u>
             <u who="#haig">[As far as they say they’ve got a stake], but—</u>
             <u who="#nixon">[That’s what we’re trying to plan here].</u>
@@ -116,7 +96,7 @@
                fearing the election? Now they decided it might be best to wait now that we didn’t do anything?
                They’re damned fools. And—</u>
             <u who="#kissinger">[unclear].</u>
-            <u who="#nixon"> I think they’re—I think Thieu’s probably [the natural victim]. They have some reason to
+            <u who="#nixon"> I think they’re—I think <persName ref="#thieu">Thieu</persName>’s probably [the natural victim]. They have some reason to
                prolong it—</u>
             <u who="#kissinger">They may have. They have, we have a lot of information that they [unclear] was
                [arrested].</u>

@@ -105,7 +105,7 @@ nav {
   width: 250px;
 }
 
-button {
+div.emphasis {
   font-size: 20px;
   background-color: #3c3c3c;
   cursor: pointer;
@@ -115,15 +115,15 @@ button {
   border-radius: 5px;
 }
 
-button a {
+div.emphasis {
   color: #ebebeb;
 }
 
-button:hover a{
+div.emphasis{
   color: #c0d0ff;
 }
 
-button:active {
+div.emphasis {
   transform: scale(0.95);
 }
 
@@ -213,7 +213,6 @@ table {
   width: 100%;
   table-layout: fixed;
   border-collapse: collapse;
-  font-family: "Helvetica Neue", Arial, sans-serif;
   font-size: 16px;
   line-height: 1.4;
   background: #fff;
@@ -295,4 +294,90 @@ footer .highlight::before {
   background-color: #d7d7d7;
   transform:skewX(-10deg);
   z-index: -1;
+} 
+
+/* mrp: this is reading view data */
+/* ---------- Table of contents ---------- */ 
+div.flex {
+    display: flex;
+}
+
+#data {
+    flex: 1;
+}
+
+#readingView {
+    flex: 2;
+}
+
+#toc {
+  margin-bottom: 3rem;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.95rem;
+  line-height: 1.4;
+  background: #fff;
+}
+
+th, td {
+  padding: 0.6rem 0.75rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #323232;
+}
+
+th {
+  background: #e0e3cb;
+  color: #fff;
+  font-weight: 600;
+  letter-spacing: 0.02em;
+}
+
+tr:nth-child(even) td {
+  background: #f6f6f1;
+}
+
+tr:hover td {
+  background: #e9eef4;
+}
+
+/* Keep the date from wrapping awkwardly */
+td:nth-child(2) {
+  white-space: nowrap;
+} 
+
+/* ---------- Reading view ---------- */
+#readingView {
+  border-top: 3px solid ;
+  padding-top: 1rem;
+}
+
+/* Each conversation is its own block */
+.transcript {
+  margin: 3rem 0;
+  padding-top: 2rem;
+  border-top: 1px solid;
+}
+
+/* Editor notes */
+.note {
+  display: block;
+  margin: 0 0 1.5rem;
+  padding: 1rem 1.25rem;
+  background: #e0e3cb;
+  border-left: 4px solid #0f0f0f;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: #666;
+}
+
+/* Spoken lines */
+.transcript p {
+  margin: 0 0 0.9rem;
+  max-width: 65ch;
 }

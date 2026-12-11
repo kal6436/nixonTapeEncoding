@@ -59,12 +59,12 @@
             This new system of recording meetings and phone calls was to replace the old practice of
             having a note-taker sit in on every meeting and prepare a memorandum for the
             president’s files. <persName ref="#nixon">Nixon</persName> considered this former practice too distracting, and now that he
-            had the capability of surreptitiously recording every meeting, <persName>Nixon</persName> said “I’m for
-            it”…“…let’s just…forget the note taker business.” <persName>Haldeman</persName> added “just don’t tell
+            had the capability of surreptitiously recording every meeting, <persName ref="#nixon">Nixon</persName> said “I’m for
+            it”…“…let’s just…forget the note taker business.” <persName ref="#haldeman">Haldeman</persName> added “just don’t tell
             anybody you’ve got it.”
           </note> 
             
-        <p>    [A special thanks to <persName>Ken Hughes</persName> and the Miller Center of Public Affairs for alerting us to
+        <p>    [A special thanks toKen Hughes and the Miller Center of Public Affairs for alerting us to
             this conversation and providing a draft transcript]</p>
            
          <incident><desc>  [Transcript has been edited to remove stuttering and improve readability]
@@ -83,7 +83,7 @@
             file or Bob's or anybody else's. My file.</u>
         
         
-            <u who ="#haldman"> Right.</u>
+            <u who ="#haldeman"> Right.</u>
         
         <u who="#nixon"> And my <incident><desc>[unclear]</desc></incident> today. The whole purpose, basically, is <incident><desc>[unclear-overlapping
             voices]</desc></incident> so there may be a day when we have to have this for purposes of, maybe we want
@@ -92,7 +92,7 @@
             won't have to have people in the room when I see people—</u>
         
         
-        <u who ="#haldman"> That's right. </u>
+        <u who ="#haldeman"> That's right. </u>
       
             
           <u who="#nixon"> Which is much better. I can have my personal conversations, which I want to
@@ -101,24 +101,24 @@
             them, of course. So I think it'll work fine. It's a good system.</u>
         
         
-        <u who ="#haldman"> Just don't tell anybody you've got it and don’t try to hide anything <gap
+        <u who ="#haldeman"> Just don't tell anybody you've got it and don’t try to hide anything <gap
             reason="unclear"/></u>
         
         
         <u who="#nixon"> <gap
             reason="unclear"/></u>
         
-        <u who ="#haldman"> Any time that anything gets used from it, it's on the basis of <q>your notes</q> or
-            <q>the president's notes</q>—</u>
+        <u who ="#haldeman"> Any time that anything gets used from it, it's on the basis of <q who="#nixon">your notes</q> or
+            <q who="#nixon">the president's notes</q>—</u>
         
         <u who="#nixon"> That's right.</u>
         
-        <u who ="#haldman">Or “my notes” or—</u>
+        <u who ="#haldeman">Or “my notes” or—</u>
         
         <u who="#nixon"><gap reason="unclear"/> For example, you've got nothing to use from this today. Just forget it.
             File it. Everything today will be filed.</u>
         
-        <u who ="#haldman"> Yes.</u>
+        <u who ="#haldeman"> Yes.</u>
         
         <u who="#nixon"> Fair enough?</u>
         
@@ -127,20 +127,20 @@
         <u who="#nixon"> And I think, incidentally, on those, uh, I don't know, these open office hours, shall
             we just, let's just use that and forget the note taker business.</u>
         
-        <u who ="#haldman"> Well—</u>
+        <u who ="#haldeman"> Well—</u>
         
         <u who = "#butterfield"><gap reason="unclear"/> someone should cover it.</u>
-           <u> <incident><desc>[Unclear-overlapping voices]</desc></incident></u>
+           <note> <incident><desc>[Unclear-overlapping voices]</desc></incident></note>
         
-        <u who ="#haldman"> I'd still use that. We've got—</u>
+        <u who ="#haldeman"> I'd still use that. We've got—</u>
         
         <u who = "#butterfield"> We aren't getting—</u>
         
-        <u who ="#haldman"> Look at this from <persName>McCracken</persName>. Look at this stuff and, and we're getting—</u>
+        <u who ="#haldeman"> Look at this from <persName ref="#mccracken">McCracken</persName>. Look at this stuff and, and we're getting—</u>
         
         <u who="#nixon"> Well—</u>
         
-        <u who ="#haldman"> To take these things and look at what, what comes out of them. This
+        <u who ="#haldeman"> To take these things and look at what, what comes out of them. This
           <gap
             reason="unclear"/></u>
         
