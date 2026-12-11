@@ -31,7 +31,7 @@
               <note resp="#OE">  <label type="convo">Conversation No. 313-021</label>
                 
                 <time>3:31 tp 5:11 p.m.</time>
-                <location><placeName>EOB</placeName> </location>
+                <location><placeName ref="#EOB">EOB</placeName> </location>
                 <label type="participants">Participants: Nixon and Haldeman</label>
                 </note>
              <note resp="#OE">  A brief discussion of <persName ref="#korry">Korry’s</persName> future with the <!-- NIXON ADMIN TO orgName -->Nixon Administration offers a tantalizing, but
@@ -46,12 +46,12 @@
             <u who="#haldeman"> He <note resp="#OE"><persName ref="#kissinger">[Kissinger]</persName></note> asked for guidance on what your real wishes were on <persName ref="#korry">Korry</persName>, the, you
             know, the Ambassador to Chile.</u>
           <u who="#nixon"> <persName ref="#korry">Korry’s</persName> gone.</u>
-           <u who="#haldeman">Well, he’s gone from Chile<!--give chile xml:id-->, but <persName ref="#kissinger">Kissinger</persName>, apparently, is pushing very hard for him
-            to receive some sort of other important appointment, like public affairs officer at HEW,<!-- HEW --> or
+           <u who="#haldeman">Well, he’s gone from <orgName ref="#govChile">Chile</orgName>, but <persName ref="#kissinger">Kissinger</persName>, apparently, is pushing very hard for him
+            to receive some sort of other important appointment, like public affairs officer at <orgName ref="#HEW">HEW</orgName>,<!-- HEW --> or
             something like that. And State has fought it. They said that they won’t give him any other post.
             They just don’t want him around. And—</u>
             <u who="#nixon"> What in the name of God, you know?</u>
-            <u who="#haldeman">Sir, we—<!--flanigan in id?-->Pete [Flanigan] just wondered if <persName ref="#kissinger">Kissinger</persName> was representing your wishes in
+            <u who="#haldeman">Sir, we—<persName ref="#flanigan">Pete <note resp="#OE">[Flanigan]</note></persName> just wondered if <persName ref="#kissinger">Kissinger</persName> was representing your wishes in
             this, or whether it was some—</u>
            <u who="#nixon">No, unless <persName ref="#kissinger">Kissinger</persName> has got some goddamn thing that he pulled with him <note resp="#OE"><persName ref="#korry">[Korry]</persName></note> that
             he’s trying to cover up.</u>
@@ -82,16 +82,17 @@
            <u who="#nixon"> Yeah. Tell him, <q who="#nixon">“Henry,<!--HENRY--> how do you really feel about this? Is this a post <unclear>[unclear]</unclear>?”</q> We
             say, <q who="#nixon">“If he <note resp="#OE"><persName ref="#korry">[Korry]</persName></note> wants to be a convert, let him be a convert.”</q> He has an influence in a certain
             liberal area, where we have no influence in. You see my point? He’s an eclectic. <unclear>[Unclear]</unclear>.</u>
-           <u who="#haldeman">  We sure as hell don’t want him as a PAO <note resp="#OE">[public affairs officer]</note> at HEW.</u> <!-- FIND AND ADD TO IDs -->
+            <u who="#haldeman">  We sure as hell don’t want him as a PAO <note resp="#OE">[public affairs officer]</note> at <orgName ref="#HEW">HEW</orgName>.</u> <!-- FIND AND ADD TO IDs -->
            <u who="#nixon">No. God, no!</u>
            <u who="#haldeman"> There, you’ve got to have a solid—</u>
            <u who="#nixon">  A solid, solid conservative.</u>
           <u who="#haldeman"> Conservative. Or, at least, a guy that we can control.</u>
            <note resp="#OE"> […]
-            2 William F. Buckley, Editor-in-Chief, National Review, 1955-1990.   <!--NAMES HERE FOR REF-->
-            3 Korry had served as the European editor of Look Magazine from 1954-1960, while Adlai Stevenson II (Permanent
-            Representative of the United States of America to the United Nations, 1961-1965) was a frequent contributor to
-            Look during the 1950s.</note>
+            2<persName ref="#buckley"> William F. Buckley</persName>, Editor-in-Chief, <orgName ref="#natRev">National Review</orgName>, 1955-1990.   <!--NAMES HERE FOR REF-->
+            3 <persName ref="#korry">Korry</persName> had served as the European editor of Look Magazine from 1954-1960, while <persName ref="#stevenson">Adlai Stevenson II</persName> (Permanent
+            Representative of the <orgName ref="#govUSA">United States of America</orgName> to the <orgName ref="#UN">United Nations</orgName>, 1961-1965) was a frequent contributor to
+            <orgName ref="#look">Look</orgName> during the 1950s.</note>
+          
         </body>
     </text>
 </TEI>
