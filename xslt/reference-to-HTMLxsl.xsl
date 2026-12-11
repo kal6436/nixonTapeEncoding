@@ -45,9 +45,9 @@
                    
                    <xsl:apply-templates select="$reference//listPerson[@type='transcripts']"/>
                          
-                       
+                       <xsl:apply-templates select="$reference//listOrg"/>
                             
-                        
+                        <xsl:apply-templates select="$reference//listPlace"/>
                         
                         
                         <!-- Reference content-->
@@ -90,6 +90,10 @@
       
   </xsl:template>
     
+    
+    
+    
+    
     <xsl:template match="person">
         <div class ="person" id="{@xml:id}">
             <h3>
@@ -98,6 +102,7 @@
             <p>
                 <xsl:value-of select="occupation"/>
             </p>
+            <xsl:apply-templates select="note"/>
             <xsl:apply-templates select="ref"/>
         </div>
         
@@ -109,6 +114,60 @@
                 <xsl:value-of select="."/>
             </a>
         </p>
+    </xsl:template>
+    
+    <xsl:template match="note">
+        
+        
+        <p class="note">
+            <xsl:apply-templates/>
+        </p>
+          
+        
+    </xsl:template>
+    
+    
+      
+    
+    
+    <xsl:template match="listOrg">
+        <h2>Organizations</h2>
+        <div class="organizations">
+            <xsl:apply-templates select="org"/>
+        </div>
+        
+    </xsl:template>
+    
+    
+    <xsl:template match="org">
+      <div class="organization" id="{@xml:id}">
+        <h3> 
+        <xsl:value-of select="orgName"/>
+        </h3>
+          <xsl:apply-templates select="note"/>
+          <xsl:apply-templates select="ref"/>
+        </div>
+    </xsl:template>
+    
+    
+    
+    <xsl:template match="listPlace">
+        <h2>Places</h2>
+        <div class="places">
+            <xsl:apply-templates select="place"/>
+            
+        </div>
+        
+    </xsl:template>
+    
+    <xsl:template match="place">
+        <div class="place" id="{@xml:id}">
+        <h3>
+        <xsl:value-of select="placeName"/>
+        </h3>
+            <xsl:apply-templates select="note"/>
+            <xsl:apply-templates select="ref"/>
+        </div>
     </xsl:template>
     
     <!-- Reference templates  -->
