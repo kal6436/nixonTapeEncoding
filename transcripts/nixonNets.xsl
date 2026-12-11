@@ -17,7 +17,7 @@
 
     <xsl:output method="html" html-version="5" indent="yes"/>
 
-    <xsl:variable name="transcripts" as="document-node()+"
+    <xsl:variable name="nixonColl" as="document-node()+"
         select="collection('../transcripts/?select=*.xml')"/>
 
     <!-- Set to true() to ignore <persName> in editorial notes/paragraphs when counting
@@ -253,7 +253,7 @@
                         only mentioned. An arrow runs from a speaker to each person that speaker
                         names, and thicker arrows mean more mentions.</p>
 
-                    <xsl:for-each select="$transcripts">
+                    <xsl:for-each select="$nixonColl">
                         <!-- oldest first; the 388-17 file has no @when, so it sorts to the top -->
                         <xsl:sort select="string((descendant::recording/date/@when)[1])"/>
 
