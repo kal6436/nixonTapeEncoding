@@ -49,13 +49,13 @@
                     <note resp="#ebb">The original editors of the Nixon Transcripts whoever they are.
                         Does this belong in the listOrg?</note>
                 </person>
-                <org xml:id="IIS">
-                    <orgName>Impeachment 
-                        Inquiry Staff</orgName>
-                </org>
+              
 
             </listPerson>
-
+            <!-- i moved <org xml:id="IIS">
+                    <orgName>Impeachment 
+                        Inquiry Staff</orgName>
+               to listOrg </org>--> 
 
             <listPerson type="transcripts">
                 <person xml:id="nixon">
@@ -320,15 +320,9 @@
                     <ref target="https://en.wikipedia.org/wiki/Larry_O%27Brien">Wikipedia: Larry O'Brien</ref>
                 </person>
                 
-                <person xml:id="buckley">
-                    <persName>Bill Buckley</persName>
-                    <occupation>Influential conservative writer, journalist</occupation>
-                    <ref target="https://www.nixonfoundation.org/2008/02/buckley-nixon-and-mao-1972/"></ref>
-                </person>
+               
                 
-                <person xml:id="kennedy">
-                    <persName>John F. Kennedy</persName> <!--spb:found 313-021, unsure if its John-->
-                </person>
+               
                 
                 <person xml:id="stevenson">
                     <persName>Adlai Stevenson II</persName> 
@@ -337,6 +331,12 @@
                 
             </listPerson>
             <listOrg>
+                <org xml:id="IIS"> <!--moved from listPerson-->
+                    <orgName>Impeachment 
+                        Inquiry Staff</orgName>
+                </org>
+                
+                
                 <org xml:id="USSS">
                     <!--kal: will need to figure out the xml:id="" for this org-->
                     <orgName>The United States Secret Service</orgName>
@@ -414,17 +414,17 @@
                     <ref target="https://en.wikipedia.org/wiki/United_States_Department_of_State">Wikipedia: United States Department of State     </ref>
                 </org>
                 
-                <org>
-                    <orgName xml:id="nixAd">Nixon Administration</orgName>
+                <org  xml:id="nixAd">
+                    <orgName>Nixon Administration</orgName>
                     <ref target="https://millercenter.org/president/nixon/richard-nixon-administration">Miller Center: Richard Nixon - Administration </ref>
                 </org>
-                <org>
-                    <orgName xml:id="HEW"> Department of Health, Education, and Welfare</orgName>
+                <org xml:id="HEW">
+                    <orgName> Department of Health, Education, and Welfare</orgName>
                     <ref target="https://simple.wikipedia.org/wiki/United_States_Department_of_Health,_Education,_and_Welfare">Wikipedia: United States Department of Health, Education, and Welfare</ref>
                 </org>
                 
-                <org>
-                    <orgName xml:id="com40">40 Committee</orgName>
+                <org  xml:id="com40">
+                    <orgName>40 Committee</orgName>
                     <ref target="https://www.cia.gov/readingroom/docs/CIA-RDP09T00207R001000020065-2.pdf">Washington Star: Inside the '40 Committee'</ref>
                 </org>
                 
