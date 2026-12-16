@@ -23,7 +23,7 @@
                     <meta charset="UTF-8"/>
                     <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
                     <link rel="stylesheet" type="text/css" href="style.css"/>
-                    <script type="text/javascript" src="script.js">/**/</script>
+                    <script src="script.js"></script>
                     <script src="https://kit.fontawesome.com/a9792f4538.js" crossorigin="anonymous"></script>
                 </head>
                 
@@ -40,6 +40,7 @@
                     </nav>
                     
                     <section class="content">
+                        <button onclick="topFunction()" id="toTopBtn" title="Go to top">Back to Top</button>
                         
                         <h1>Reference</h1>
                    
@@ -57,23 +58,25 @@
                     
                     
                     <footer>
-                        <div>
-                            <span class="branding">
+                        <div><span class="branding">
                                 Nixon Tape Encoding
-                            </span>
+                        </span>
                             <span class="github">
-                                <a href="https://github.com/kal6436/nixonTapeEncoding/">
-                                    <i class="fa fa-github"></i> Github Repository
-                                </a>
+                                <a href="https://github.com/kal6436/nixonTapeEncoding/"><i class="fa fa-github"></i> Github Repository</a>
+                            </span>
+                            <span class="copyright">
+                                This work is marked <a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/><img src="https://mirrors.creativecommons.org/presskit/icons/zero.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"/>
+                            </span>
+                            <span class="disclosure">
+                                <a href="https://www.aihonestybadge.com" target="_blank" rel="noopener"><img src="https://www.aihonestybadge.com/badges/ai-assisted-small.svg" alt="AI Assisted" height="20"/></a>
                             </span>
                         </div>
-                        
                         <div class="footerNav">
                             <p class="highlight">Navigation</p>
                             <a href="index.html">Home</a>
-                            <a href="about.html">About</a>
-                            <a href="transcripts.html">Transcripts</a>
-                            <a href="reference.html">Reference</a>
+                            <a href="index.html">About</a>
+                            <a href="index.html">Transcripts</a>
+                            <a href="index.html">Data</a>
                         </div>
                     </footer>
                 </body>
